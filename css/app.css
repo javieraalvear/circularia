@@ -166,13 +166,16 @@ canvas.chart-canvas-wrap,.chart-canvas-wrap canvas{max-width:none}
 .i-hero{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;background:#070A09;color:#F6F8F6;--text:#F6F8F6;--bg:#070A09;--focus:#00ED88}
 .i-hero canvas{position:absolute;inset:0;width:100%;height:100%}
 .i-in{position:relative;height:100%;padding:28px max(4vw,20px) 40px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
-.i-in>svg{height:34px;width:auto}
+.i-top{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.i-top svg{height:34px;width:auto}
 .i-hero h1{font:500 clamp(42px,6.2vw,92px)/.98 var(--font-sans);letter-spacing:-.045em;max-width:11ch;text-wrap:balance}
 .i-hero p{font-size:18px;line-height:1.5;max-width:46ch;margin:24px 0 28px;color:#DDE4DF}
 .i-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
 .i-act .btn{min-height:54px;padding:0 28px;font-size:17px}
 .i-hero .btn{background:var(--synthetic-green);border-color:var(--synthetic-green);color:var(--carbon)}
 .i-hero .btn:hover{background:#F6F8F6;border-color:#F6F8F6}
+.i-hero .i-top .btn{display:inline-flex;align-items:center;background:var(--carbon);border-color:#F6F8F6;color:#F6F8F6;text-decoration:none}
+.i-hero .i-top .btn:hover{background:#F6F8F6;color:var(--carbon)}
 .i-act a{color:inherit;text-underline-offset:5px;padding:12px 0}
 .i-hero canvas{touch-action:pan-y}
 .i-px{position:absolute;right:max(4vw,20px);bottom:40px;width:min(280px,40vw);font-size:15px}

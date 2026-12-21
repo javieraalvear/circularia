@@ -25,7 +25,7 @@ void main(){vec2 g=floor(gl_FragCoord.xy/cell),u=(g+.5)*cell/R;float asp=R.x/R.y
  float m;
  if(form==0.)m=smoothstep(1.02,.42,abs(u.y-.5)*1.75+(.25-.25*u.x))*smoothstep(.42,.75,length(vec2(u.x*.8,(1.-u.y)*1.15)));
  else if(asp>1.)m=smoothstep(.44,.82,u.x+.34*max(0.,u.y-.5)+(fbm(p*3.)-.5)*.35)*smoothstep(.98,.84,u.y)*smoothstep(.02,.34,u.y);
- else m=smoothstep(.5,.72,u.y+(fbm(p*3.)-.5)*.2)*smoothstep(.97,.84,u.y);
+ else m=smoothstep(.62,.8,u.y+(fbm(p*3.)-.5)*.2)*smoothstep(.97,.84,u.y);
  v=v*m+tr*(.35+.35*ring)*(form==2.?mix(.35,1.,smoothstep(0.,.5,m)):1.);
  gl_FragColor=vec4(mix(INK,ramp(v),smoothstep(.06,.24,v)),1);}`,
 /* A: trazabilidad, transformación, impacto, flujo (0 a 1). reeds: estrías. fit: tamaño del símbolo */
