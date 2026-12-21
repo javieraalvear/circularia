@@ -222,10 +222,12 @@ html.flow #bmap{position:static;height:auto;margin-top:24px}
 .path li:not(.cur) svg{color:transparent;stroke:var(--mineral);stroke-width:1.5}
 
 /* ---- 16 equipo ---- */
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:auto}
-.team .ph{aspect-ratio:1;max-height:240px;background:var(--graphite);display:flex;align-items:flex-end;padding:18px;font-size:72px;font-weight:500;letter-spacing:-.04em;color:var(--synthetic-green);position:relative;overflow:hidden}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:auto}
+.team .tag{margin-top:18px}
+.team h3{margin-top:12px!important}
+.team .ph{aspect-ratio:1;max-height:200px;background:var(--graphite);display:flex;align-items:flex-end;padding:18px;font-size:72px;font-weight:500;letter-spacing:-.04em;color:var(--synthetic-green);position:relative;overflow:hidden}
 .team h3{font-size:30px;font-weight:500;margin-top:18px}
-.team .role{margin-top:6px}
+.team .role{margin-top:6px;font-size:19px;line-height:1.35}
 
 /* ---- 17 raíces ---- */
 .root{border-top:2px solid var(--synthetic-green);padding-top:20px}
@@ -602,9 +604,10 @@ html.flow .dimk{flex-wrap:wrap;gap:14px}
   <div class="over">
     <p class="quote" style="font-size:38px;margin:0;max-width:1300px">Si repensamos la manera de producir desde nuestra realidad regional, transformamos la industria. Con un ejercicio responsable, ético y sostenible, <mark>Latinoamérica será el referente global de desarrollo.</mark></p>
     <div class="team">
-      <div><div class="ph" aria-hidden="true">N</div><h3>Natalia</h3><p class="role"><span class="flag">rol y trayectoria por completar</span></p></div>
-      <div><div class="ph" aria-hidden="true">J</div><h3>Javiera</h3><p class="role"><span class="flag">rol y trayectoria por completar</span></p></div>
-      <div><div class="ph" aria-hidden="true">C</div><h3>Clara</h3><p class="role"><span class="flag">rol y trayectoria por completar</span></p></div>
+      <div><div class="ph" aria-hidden="true">N</div><span class="tag">Socia fundadora</span><h3>Natalia Yáñez G.</h3><p class="role muted">Diseñadora y académica</p></div>
+      <div><div class="ph" aria-hidden="true">J</div><span class="tag">Socia fundadora</span><h3>Javiera Alvear S.</h3><p class="role muted">Diseñadora y académica</p></div>
+      <div><div class="ph" aria-hidden="true">C</div><span class="tag">Socia fundadora</span><h3>Clara Zucchino</h3><p class="role muted">Abogada</p></div>
+      <div><div class="ph" aria-hidden="true">F</div><span class="tag" style="visibility:hidden" aria-hidden="true">Equipo</span><h3>Fabián Elgueta</h3><p class="role muted">Diseñador y desarrollador de producto</p></div>
     </div>
   </div>
 </section>
