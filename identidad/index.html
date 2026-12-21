@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Identidad visual Circularia</title>
-<meta name="claude:search" content="Presentación de la identidad visual de Circularia, plataforma tecnológica para productos de moda. Muestra el símbolo, tres territorios visuales, color, tipografía, cuatro familias de visualización de datos y aplicaciones, sobre fondo negro con un objeto de vidrio verde en 3D. Permite mover deslizadores que cambian el material y comparar huellas de producto. Manual de marca, brand book, guía de estilo.">
+<meta name="claude:search" content="Presentación de la identidad visual de Circularia, plataforma tecnológica para productos de moda. Muestra el símbolo, tres territorios visuales, color, tipografía, cuatro familias de visualización de datos y aplicaciones, sobre fondo negro con campos de píxeles de color que reaccionan al puntero. Permite cambiar el tamaño del píxel, mover propiedades del vidrio estriado, probar una foto propia y comparar huellas de producto. Manual de marca, brand book, guía de estilo.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=STIX+Two+Text:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
@@ -70,7 +70,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .terr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2px}
 .poster{position:relative;aspect-ratio:4/5;overflow:hidden;background:#000;color:var(--white);container-type:inline-size}
 .poster canvas{position:absolute;inset:0;width:100%;height:100%}
-.poster>div{position:absolute;inset:0;padding:6cqw;display:flex;flex-direction:column;justify-content:space-between}
+.poster>div{pointer-events:none;position:absolute;inset:0;padding:6cqw;display:flex;flex-direction:column;justify-content:space-between}
 .poster .t{font-size:11.5cqw;line-height:.95;letter-spacing:-.045em;font-weight:500}
 .app{position:relative;overflow:hidden;background:var(--graphite);container-type:inline-size;min-height:420px}
 .notes{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:24px 40px;padding:28px 0 0}
@@ -78,6 +78,8 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .notes p{font-size:15.5px}.notes b{display:block;color:var(--white);font-weight:500}.white .notes b{color:var(--carbon)}
 .tband{padding-block:clamp(40px,5vw,72px)}
 
+.px{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:15px}.px label{flex:none}.px output{font:14px var(--mono);color:var(--mut);width:52px;text-align:right;white-space:nowrap}
+.file{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #7C8781;font-weight:500;font-size:15px;cursor:pointer}.file:hover{border-color:var(--carbon)}.file:focus-within{outline:2px solid var(--carbon);outline-offset:3px}.file input{position:absolute;opacity:0;width:1px;height:1px}
 .pass{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
 .pass .l{position:relative;overflow:hidden}.pass .l canvas{position:absolute;inset:0;width:100%;height:100%}
 .pass .r{background:var(--white);color:var(--carbon);padding:clamp(18px,4.4cqw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
@@ -90,11 +92,10 @@ dl.kv{font-size:15px}dl.kv div{display:flex;justify-content:space-between;gap:14
 .dash .top{display:flex;justify-content:space-between;gap:20px;align-items:end}
 .dash canvas{width:100%;height:100%}
 
-.spread{position:absolute;inset:0;background:#fff;color:var(--carbon);display:grid;grid-template-columns:1fr 1fr}
-.spread>div{padding:clamp(18px,4cqw,38px);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
-.spread>div+div{border-left:1px solid #C9D0CB}
-.spread .q{font:400 clamp(25px,5cqw,46px)/1.04 var(--serif);letter-spacing:-.025em}
-.spread p{font:16px/1.42 var(--serif);color:var(--carbon)}
+.spread{position:absolute;inset:0;background:#fff;color:var(--carbon);display:grid;grid-template:minmax(0,1fr) auto/1fr 1fr;gap:clamp(14px,2.6cqw,26px) 28px;padding-bottom:clamp(16px,3cqw,30px)}
+.spread canvas{grid-column:1/-1;width:100%;height:100%}
+.spread .q{font:400 clamp(23px,4.2cqw,40px)/1.04 var(--font-serif,var(--serif));letter-spacing:-.025em;padding-left:clamp(16px,3cqw,30px)}
+.spread p{font:16px/1.42 var(--serif);color:var(--carbon);padding-right:clamp(16px,3cqw,30px)}
 
 /* color */
 .sw{display:grid;grid-template-columns:2.7fr 1.5fr 1.2fr 1.6fr 1.5fr 1fr 1.2fr;gap:0}
@@ -153,6 +154,7 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 .card .stack{display:grid;gap:22px;justify-items:center;width:100%}
 .rep .o{width:min(66%,290px);aspect-ratio:.72;background:#fff;color:var(--carbon);position:relative;overflow:hidden;box-shadow:18px 26px 44px #07130e44}
 .rep canvas{position:absolute;inset:47% 0 0;width:100%;height:53%}
+.poster canvas,.hero canvas,.marks canvas,.app canvas{touch-action:pan-y}
 
 .rule{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
 .rule li{border-top:1px solid var(--line);padding:18px 0 26px}.rule b{font-weight:500;font-size:18px;display:block}
@@ -188,18 +190,18 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
  <header><svg class="lock" viewBox="0 0 524.9 88" role="img" aria-label="Circularia"><use href="#lk"/></svg>
  <nav aria-label="Secciones"><a href="#simbolo">Símbolo</a><a href="#materia">Materia</a><a href="#territorios">Territorios</a><a href="#color">Color</a><a href="#datos">Datos</a><a href="#uso">Aplicaciones</a></nav></header>
  <div class="foot"><h1>Entra una forma, sale&nbsp;otra</h1>
- <p>Identidad visual de Circularia. Un sólido que se transforma mientras avanza, igual que un producto a lo largo de su ciclo de vida.</p></div>
+ <p>Identidad visual de Circularia. Los datos de un producto forman la imagen, y la imagen responde cuando te acercas.</p></div>
 </div>
 </section>
 
 <section class="band" id="simbolo"><div class="in">
-<div class="head"><h2>El símbolo son seis cortes de un mismo sólido</h2>
-<p>Empieza como un cuadrado, la materia que entra. Gira, se reduce y se redondea en cada etapa hasta salir como círculo. No es una C ni un ciclo de flechas: es una transformación vista de frente. El logotipo repite la idea en sus dos íes, la primera con punto cuadrado y la segunda con punto redondo.</p></div>
+<div class="head"><h2>El símbolo es una forma en seis etapas</h2>
+<p>Empieza como un cuadrado, la materia que entra. Gira, se reduce y se redondea en cada etapa hasta salir como círculo. No es una C ni un ciclo de flechas: es una transformación completa en una sola figura. El logotipo repite la idea en sus dos íes, la primera con punto cuadrado y la segunda con punto redondo.</p></div>
 <div class="cuts" id="cuts"></div>
 <div class="marks">
  <figure><div class="box" style="background:var(--green);color:var(--carbon)"><svg viewBox="0 0 100 100"><use href="#m6"/></svg></div><figcaption><b>Marca plana</b>Interfaz, documentos, sellos, bordado y todo lo pequeño.</figcaption></figure>
- <figure><div class="box"><canvas id="cMark" aria-label="Marca refractiva en vidrio"></canvas></div><figcaption><b>Marca refractiva</b>Comunicación, portadas, video y espacios. Es el mismo sólido, en vidrio.</figcaption></figure>
- <figure><div class="box" style="background:var(--carbon);box-shadow:inset 0 0 0 1px var(--line)"><svg id="gen" viewBox="-4 -4 108 108" style="width:66%"></svg></div><figcaption><b>Marca generativa</b>Los datos de cada producto dibujan su propia versión.</figcaption></figure>
+ <figure><div class="box"><canvas id="cMark" aria-label="Símbolo plano visto a través de vidrio estriado"></canvas></div><figcaption><b>Marca refractiva</b>Comunicación, portadas y video. La misma marca plana, vista a través de vidrio estriado. Pasa el puntero.</figcaption></figure>
+ <figure><div class="box" style="background:var(--carbon);box-shadow:inset 0 0 0 1px var(--line)"><svg id="gen" viewBox="-4 -4 108 108" style="width:66%"></svg></div><figcaption><b>Marca generativa</b>Cada anillo es una etapa. Su color es la huella y los píxeles que faltan son lo que no se sabe.</figcaption></figure>
 </div>
 <div class="locks">
  <div style="background:var(--white);color:var(--carbon)"><svg style="width:min(100%,430px)" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div>
@@ -210,8 +212,8 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 </div></section>
 
 <section class="band graph" id="materia"><div class="in">
-<div class="head"><h2>El vidrio dice algo del dato</h2><p>Cada propiedad óptica tiene un único significado. Si un objeto se ve turbio, falta información. Mueve los controles y observa el sólido.</p></div>
-<div class="gram"><canvas id="cGram" aria-label="Sólido de vidrio que responde a los controles"></canvas>
+<div class="head"><h2>El vidrio dice algo del dato</h2><p>Un vidrio estriado delante de la marca. Cada propiedad óptica tiene un único significado: si se ve turbio, falta información. Mueve los controles.</p></div>
+<div class="gram"><canvas id="cGram" aria-label="Símbolo tras un vidrio estriado que responde a los controles"></canvas>
 <div id="ctl"></div></div>
 </div></section>
 
@@ -219,29 +221,31 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 <section class="band" style="padding-bottom:clamp(24px,3vw,40px)"><div class="in"><div class="head" style="margin:0"><h2>Tres territorios dentro del mismo sistema</h2><p>El símbolo, la tipografía y los nombres de color no cambian. Cambia qué lleva la voz: el material, el dato o el texto.</p></div></div></section>
 
 <section class="band tband"><div class="in"><div class="terr">
- <div class="poster"><canvas id="cT1" aria-hidden="true"></canvas><div><div class="t">Synthetic<br>Matter</div><svg style="width:42cqw" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div></div>
+ <div class="poster" style="background:var(--carbon)"><canvas id="cT1" aria-hidden="true" style="inset:33% 0 0;height:67%"></canvas><div><div class="t">Synthetic<br>Matter<svg style="width:30cqw;margin-top:4cqw" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div></div></div>
  <div class="app"><div class="pass"><div class="l"><canvas id="cT1b" aria-hidden="true"></canvas></div><div class="r"><div><div class="n">Chaqueta denim</div><div class="mono" style="margin-top:10px">CRC-0417 / lote 22</div></div>
  <dl class="kv"><div><dt>Huella</dt><dd>21,4 kg CO₂e</dd></div><div><dt>Agua</dt><dd>7.900 L</dd></div><div><dt>Trazabilidad</dt><dd>53 %</dd></div><div class="hide"><dt>Procesos</dt><dd>9</dd></div></dl></div></div></div>
 </div>
-<div class="notes"><h3>Materia sintética</h3><p><b>Qué transmite</b>Laboratorio de materiales. Es sensual, precisa y difícil de confundir con otra marca del rubro.</p><p><b>Dónde rinde</b>Sitio, lanzamientos, ferias, portadas y video.</p><p><b>Qué cuidar</b>Requiere producción 3D constante. Nunca se pone texto sobre la zona refractada.</p></div>
+<div class="notes"><h3>Materia sintética</h3><p><b>Qué transmite</b>Laboratorio de materiales. Es sensual y precisa, sin objetos ni volumen: solo luz, color y vidrio.</p><p><b>Dónde rinde</b>Sitio, lanzamientos, ferias, portadas y video.</p><p><b>Qué cuidar</b>El texto va sobre fondo plano, nunca sobre las estrías.</p></div>
 </div></section>
 
 <section class="band tband"><div class="in"><div class="terr">
  <div class="poster"><canvas id="cT2" aria-hidden="true"></canvas><div><div class="t">Data<br>Fields</div><svg style="width:42cqw" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div></div>
  <div class="app"><div class="dash"><div class="top"><div><div class="big">−38 %</div></div><p style="max-width:22ch;font-size:16px;color:var(--white)">de agua por prenda al cambiar el teñido, en tres temporadas</p></div><canvas id="cT2b" aria-hidden="true"></canvas><div class="ends"><span>2024, invierno</span><span>2025, invierno</span></div></div></div>
 </div>
-<div class="notes"><h3>Campos de datos</h3><p><b>Qué transmite</b>Inteligencia en funcionamiento. La gráfica sale de una medición y no de una ilustración.</p><p><b>Dónde rinde</b>Plataforma, reportes en vivo, redes y animación.</p><p><b>Qué cuidar</b>Sin cifra ni escala al lado se vuelve un fondo decorativo. Siempre va con su lectura.</p></div>
+<div class="px"><label for="r-px">Tamaño del píxel</label><input type="range" id="r-px" min="4" max="64" value="16"><output id="o-px" for="r-px"></output></div>
+<div class="notes"><h3>Campos de datos</h3><p><b>Qué transmite</b>Inteligencia en funcionamiento. El campo responde al puntero, y el tamaño del píxel es la resolución del dato: más chico, más detalle.</p><p><b>Dónde rinde</b>Plataforma, reportes en vivo, redes y animación.</p><p><b>Qué cuidar</b>Sin cifra ni escala al lado se vuelve un fondo decorativo. Siempre va con su lectura.</p></div>
 </div></section>
 
 <section class="band tband white"><div class="in"><div class="terr">
- <div class="poster" style="background:#fff"><canvas id="cT3" aria-hidden="true"></canvas><div style="color:var(--carbon)"><div class="t serif" style="font-weight:400;font-size:13cqw;letter-spacing:-.05em">Computational Editorial<svg style="width:30cqw;margin-top:5cqw" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div></div></div>
- <div class="app" style="outline:1px solid var(--line);outline-offset:-1px"><div class="spread"><div><div class="q">Una prenda es también un expediente</div><p>Cada pieza del molde consume tela, genera merma y tiene un origen. Leerlas por separado permite decidir dónde intervenir primero.</p><div class="mono hide">Informe 01, p. 12</div></div><div><svg id="molde" viewBox="0 0 300 340" style="width:100%;flex:1;min-height:0" aria-label="Molde de una chaqueta con el consumo de tela por pieza"></svg><div class="mono">Chaqueta, talla M. 1,82 m² de tela</div></div></div></div>
+ <div class="poster" style="background:#fff"><canvas id="cT3" aria-hidden="true" style="inset:33% 0 0;height:67%"></canvas><div style="color:var(--carbon)"><div class="t serif" style="font-weight:400;font-size:13cqw;letter-spacing:-.05em">Computational Editorial<svg style="width:30cqw;margin-top:4cqw" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div></div></div>
+ <div class="app" style="outline:1px solid var(--line);outline-offset:-1px"><div class="spread"><canvas id="cT3b" aria-label="Imagen con seis franjas estriadas, una por etapa"></canvas><div class="q">Una prenda es también un expediente</div><p>Las franjas son las seis etapas de una chaqueta, de arriba abajo: materia, producción, transporte, uso, reúso y fin de vida. La más larga, producción, suma 9,8 kg CO₂e.</p></div></div>
 </div>
-<div class="notes"><h3>Editorial computacional</h3><p><b>Qué transmite</b>Criterio e investigación. Habla el idioma de la moda sin perder rigor técnico.</p><p><b>Dónde rinde</b>Informes, artículos, propuestas comerciales y clases.</p><p><b>Qué cuidar</b>Depende de buena fotografía y buen texto. Por sí sola se parece a una revista.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:16px"><label class="file" for="foto">Probar con tu foto<input type="file" id="foto" accept="image/*"></label><p style="font-size:15px" id="fotoTxt">La imagen de muestra está hecha con código. La foto que elijas se procesa solo en tu navegador.</p></div>
+<div class="notes"><h3>Editorial computacional</h3><p><b>Qué transmite</b>Criterio e investigación. Una imagen orgánica atravesada por datos: cada franja estriada es una etapa y su largo es la huella.</p><p><b>Dónde rinde</b>Informes, artículos, propuestas comerciales y clases.</p><p><b>Qué cuidar</b>Necesita fotografía propia, con foco suave y pocos colores. Las franjas siempre muestran cifras reales.</p></div>
 </div></section>
 </div>
 
-<section class="band" style="background:var(--green);color:var(--carbon)"><div class="in"><div class="head" style="margin:0"><h2>Recomiendo liderar con materia sintética</h2><div><p style="color:var(--carbon);font-size:18px">Es el territorio más propio y el único que nace del símbolo. Los otros dos no se descartan, toman un rol: campos de datos es el lenguaje de la plataforma y editorial computacional es la voz de los informes. El resto de esta guía ya está construido así.</p></div></div></div></section>
+<section class="band" style="background:var(--green);color:var(--carbon)"><div class="in"><div class="head" style="margin:0"><h2>Data Fields lidera la marca</h2><div><p style="color:var(--carbon);font-size:18px">Sus colores comunican una escala y no una decoración, y al moverse muestran que hay información viva detrás. Editorial computacional es la voz de los informes y las campañas. Materia sintética queda como recurso puntual, siempre plano, para la marca refractiva.</p></div></div></div></section>
 
 <section class="band" id="color"><div class="in">
 <div class="head"><h2>Un color de marca, otros para entender</h2><p>La marca es casi monocromática. Los datos tienen paletas aparte, para que el verde siga significando Circularia y no «serie 1». La razón junto a cada muestra es su contraste con Carbon.</p></div>
@@ -271,7 +275,7 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 
 <article class="fam"><header><h3>Redes</h3><p>Quién le entrega a quién. Una línea continua es un vínculo verificado y una segmentada es uno declarado sin respaldo. El nodo vacío es un proveedor sin identificar.</p></header><div class="scroll"><svg id="net" height="400" role="img" aria-label="Red de proveedores de una chaqueta denim"></svg></div></article>
 
-<article class="fam" style="padding-bottom:0"><header><h3>ADN de producto</h3><p>El símbolo de Circularia dibujado con los datos de una prenda. Cada combinación de datos produce una forma distinta, y se aprende a leer una sola vez.</p></header>
+<article class="fam" style="padding-bottom:0"><header><h3>ADN de producto</h3><p>El símbolo de Circularia dibujado con los datos de una prenda, en la misma escala de color de los campos. Cada combinación de datos produce una forma distinta, y se aprende a leer una sola vez.</p></header>
 <div class="dna"><svg id="dna" viewBox="-6 -6 112 112" role="img"></svg><div><div class="pick" id="pick"></div><dl id="kv"></dl></div></div></article>
 </div></section>
 
@@ -291,16 +295,17 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 <section class="band"><div class="in">
 <div class="head"><h2>Reglas que sostienen el sistema</h2></div>
 <ul class="rule">
-<li><b>El efecto significa algo</b><p>Blur es incertidumbre, transparencia es trazabilidad. Si no hay dato detrás, no hay efecto.</p></li>
-<li><b>El dato nunca se difumina</b><p>El objeto puede ser complejo. La cifra va nítida, sobre fondo plano y con unidad.</p></li>
-<li><b>El vidrio es objeto, no tarjeta</b><p>Los contenedores son planos, de esquinas rectas, sin borde brillante ni sombra.</p></li>
+<li><b>El efecto significa algo</b><p>El color es magnitud, el píxel es resolución, la franja es una cifra. Si no hay dato detrás, no hay efecto.</p></li>
+<li><b>La cifra siempre es nítida</b><p>La imagen puede ser compleja. El número va sobre fondo plano y con su unidad.</p></li>
+<li><b>El vidrio es plano</b><p>Sin sólidos ni volumen 3D. Es una superficie estriada, nunca un objeto ni una tarjeta.</p></li>
 <li><b>El verde es escaso</b><p>Marca, foco y logro. En las pantallas de la plataforma no debería superar una décima parte de la superficie.</p></li>
 <li><b>La sostenibilidad no se ilustra</b><p>Sin hojas, flechas circulares, papel kraft ni verdes botánicos. Se demuestra con cifras.</p></li>
-<li><b>Lo desconocido se muestra</b><p>Lo que falta se dibuja, como nodo vacío o como anillo gris y difuso. Es parte de la credibilidad de la marca.</p></li>
+<li><b>Lo desconocido se muestra</b><p>Lo que falta se dibuja, como nodo vacío o como píxeles que faltan. Es parte de la credibilidad de la marca.</p></li>
 </ul>
 <div class="end"><svg viewBox="0 0 524.9 88" role="img" aria-label="Circularia"><use href="#lk"/></svg></div>
 </div></section>
 <div class="tip" id="tip" role="status"></div>
+<script src="materia.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -312,6 +317,8 @@ const shape=(s,r,a,cx,cy)=>{const P=(x,y)=>(cx+x*Math.cos(a)-y*Math.sin(a)).toFi
 $('cuts').innerHTML=STG.map((n,i)=>{const t=i/5,s=50+(MK.s1-50)*t**MK.g,r=Math.max(.01,s*t**MK.rg);
  return `<div><svg viewBox="0 0 100 100"><path d="${shape(s,r,MK.tw*t*Math.PI/180,50,50)}" fill="${i%2?'none':'#F6F8F6'}" stroke="#F6F8F6" stroke-width="1"/></svg>${n}</div>`}).join('');
 
+const SEQ=Materia.SEQ,hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const ramp=v=>{v=Math.max(0,Math.min(.9999,v))*6;const i=v|0,a=hex(SEQ[i]),b=hex(SEQ[i+1]);return a.map((x,k)=>Math.round(lerp(x,b[k],v-i)))};
 /* ---------- ADN de producto ---------- */
 const PROD=[
  {n:'Chaqueta denim',tot:21.4,imp:[5.2,9.8,1.1,3.4,.5,1.4],tr:[.7,.45,.9,.3,.8,.7],proc:9,km:14200,circ:.42,mat:'Algodón 98 %, elastano 2 %'},
@@ -326,31 +333,29 @@ function dna(p){const sum=p.imp.reduce((a,b)=>a+b),dr=lerp(1,11,p.km/20000),rg=l
   return{L,core:ok?L[5].s:0}};
  let lo=0,hi=90;for(let i=0;i<14;i++){const m=(lo+hi)/2;build(m).core>4+c5(p,sum)*22?lo=m:hi=m}return build(lo).L}
 function c5(p,s){return p.imp[5]/s}
-let uid=0;
-function drawDna(p,lab){const L=dna(p),u='d'+uid++;let o='<defs>'+[1,2,3].map(i=>`<filter id="${u}${i}" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="${i*.55}"/></filter>`).join('')+'</defs>';
- L.forEach((c,k)=>{const tr=p.tr[k],d=shape(c.s,c.r,c.a,c.cx,c.cy)+(L[k+1]?shape(L[k+1].s+.9,Math.min(L[k+1].s+.9,L[k+1].r+.9),L[k+1].a,L[k+1].cx,L[k+1].cy):'');
-  const g=[0,237,136],f=[157,168,162],m=f.map((v,i)=>Math.round(lerp(v,g[i],Math.min(1,tr*1.25-.15<0?0:tr*1.25-.15)))),b=tr<.35?3:tr<.55?2:tr<.75?1:0;
-  o+=`<path fill-rule="evenodd" d="${d}" fill="rgb(${m})" fill-opacity="${lerp(.62,.3,tr)+(k%2?.0:.28)*tr}" ${b?`filter="url(#${u}${b})"`:`stroke="#00ED88" stroke-width=".45"`} ${lab?`data-tip="${STG[k]}: ${String(p.imp[k]).replace('.',',')} kg CO₂e, trazabilidad ${Math.round(tr*100)} %"`:''}/>`});
- return o}
+/* color = huella de la etapa (0 a 10 kg). Cada píxel ausente = parte sin trazabilidad */
+const noise=(i,j,k)=>{const v=Math.sin(i*12.9898+j*78.233+k*37.7)*43758.5453;return v-Math.floor(v)};
+function drawDna(p,lab){const L=dna(p),C=2.5,N=40;let o='',holes='';
+ L.forEach((c,k)=>{const n=L[k+1],d=shape(c.s,c.r,c.a,c.cx,c.cy)+(n?shape(n.s+1,Math.min(n.s+1,n.r+1),n.a,n.cx,n.cy):'');
+  o+=`<path fill-rule="evenodd" d="${d}" fill="rgb(${ramp(.14+Math.sqrt(p.imp[k]/10)*.84)})" ${lab?`data-tip="${STG[k]}: ${String(p.imp[k]).replace('.',',')} kg CO₂e, trazabilidad ${Math.round(p.tr[k]*100)} %"`:''}/>`});
+ for(let j=0;j<N;j++)for(let i=0;i<N;i++){const x=(i+.5)*C,y=(j+.5)*C;let k=-1;L.forEach((c,q)=>{if(inside(c.s,c.r,c.a,c.cx,c.cy,x,y)<0)k=q});
+  if(k>=0&&noise(i,j,k)>.12+p.tr[k]*.88)holes+=`M${i*C} ${j*C}h${C}v${C}h-${C}z`}
+ return o+`<path d="${holes}" fill="#070A09" pointer-events="none" shape-rendering="crispEdges"/>`}
 const nf=v=>v.toLocaleString('es-CL');
 function show(i){const p=PROD[i];$('dna').innerHTML=drawDna(p,1);$('dna').setAttribute('aria-label','Huella de '+p.n);
  $('pick').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
  const tr=p.imp.reduce((a,v,k)=>a+v*p.tr[k],0)/p.tot;
- $('kv').innerHTML=[['Huella total',nf(p.tot)+' kg CO₂e','Mientras más aporta una etapa, más ancho es su anillo. Materia va afuera y fin de vida al centro.'],['Trazabilidad',Math.round(tr*100)+' %','Anillo verde y nítido: verificado. Gris y difuso: sin respaldo.'],['Procesos',p.proc,'Cada proceso suma 9° de giro.'],['Distancia recorrida',nf(p.km)+' km','Desplaza el centro.'],['Circularidad',Math.round(p.circ*100)+' %','Mientras más alta, antes se redondea la forma.'],['Material',p.mat,'']].map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd>${r[2]?`<small>${r[2]}</small>`:''}</div>`).join('')}
+ $('kv').innerHTML=[['Huella total',nf(p.tot)+' kg CO₂e','Mientras más aporta una etapa, más ancho y más claro es su anillo. Materia va afuera y fin de vida al centro.'],['Trazabilidad',Math.round(tr*100)+' %','Cada píxel que falta es información sin respaldo.'],['Procesos',p.proc,'Cada proceso suma 9° de giro.'],['Distancia recorrida',nf(p.km)+' km','Desplaza el centro.'],['Circularidad',Math.round(p.circ*100)+' %','Mientras más alta, antes se redondea la forma.'],['Material',p.mat,'']].map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd>${r[2]?`<small>${r[2]}</small>`:''}</div>`).join('')}
 $('pick').innerHTML=PROD.map((p,i)=>`<button type="button" id="prod${i}"><svg viewBox="-4 -4 108 108" style="background:#070A09">${drawDna(p)}</svg>${p.n}</button>`).join('');
 PROD.forEach((p,i)=>$('prod'+i).addEventListener('click',()=>show(i)));show(0);
-$('gen').innerHTML=drawDna(PROD[1]);$('tagm').innerHTML=drawDna(PROD[1]);
+$('gen').innerHTML=drawDna(PROD[0]);$('tagm').innerHTML=drawDna(PROD[1]);
 
 /* ---------- color ---------- */
-const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),lum=h=>hex(h).map(v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
+const lum=h=>hex(h).map(v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
 const con=(a,b)=>{const x=lum(a),y=lum(b);return((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(1).replace('.',',')};
 $('sw').innerHTML=[['Carbon','#070A09','Fondo principal'],['Graphite','#151A18','Superficies'],['Mineral','#DDE4DF','Texto secundario'],['White','#F6F8F6','Información principal'],['Synthetic Green','#00ED88','Marca, foco, logro'],['Acid','#B8F229','Énfasis puntual'],['Deep Green','#003F31','Profundidad']].map(([n,h,u])=>`<div style="background:${h};color:${lum(h)>.2?'#070A09':'#F6F8F6'};${n==='Carbon'?'box-shadow:inset 0 0 0 1px #2B322F':''}"><b>${n}</b><span>${u}<br><span class="mono">${h}${n==='Carbon'?'':'<br>'+con(h,'#070A09')+':1'}</span></span></div>`).join('');
-const SEQ=['#0B2C36','#0B5468','#0A7F9C','#0AA99B','#2FCB74','#9BE03C','#F4F06A'],DIV=['#A184FF','#7A60CC','#554A80','#3E4542','#1E6B4E','#12A06B','#00DB80'];
+const DIV=['#A184FF','#7A60CC','#554A80','#3E4542','#1E6B4E','#12A06B','#00DB80'];
 $('rs').innerHTML=SEQ.map(c=>`<i style="background:${c}"></i>`).join('');$('rd').innerHTML=DIV.map(c=>`<i style="background:${c}"></i>`).join('');
-const ramp=v=>{v=Math.max(0,Math.min(.9999,v))*6;const i=v|0,a=hex(SEQ[i]),b=hex(SEQ[i+1]);return a.map((x,k)=>Math.round(lerp(x,b[k],v-i)))};
-
-/* ---------- molde ---------- */
-$('molde').innerHTML=[['M20 20h62c4 18 16 26 30 26v104H20z','Espalda','0,46',40,100],['M136 20h38c-4 34 10 52 34 56v74h-72z','Delantero','0,58',150,120],['M226 60c10-34 44-34 56 0l-6 96h-44z','Manga','0,52',236,120],['M20 182h140l-10 26H30z','Cuello','0,09',62,200],['M20 232h190v24H20z','Pretina','0,08',90,248],['M20 280h54v44H47l-27-12z','Bolsillo','0,05',28,302],['M96 280h54v44h-54z','Vista','0,04',106,302]].map(([d,n,v,x,y])=>`<path d="${d}" fill="${n==='Delantero'?'#070A09':'none'}" stroke="#070A09" stroke-width="1.2"/><path d="${d}" fill="none" stroke="#070A09" stroke-width=".5" stroke-dasharray="3 2.5" transform="translate(${x} ${y}) scale(.93) translate(${-x} ${-y})"/><text x="${x}" y="${y}" font-size="11" style="fill:${n==='Delantero'?'#F6F8F6':'#070A09'}">${n}<tspan ${/Cuello|Pretina/.test(n)?'dx="7"':`x="${x}" dy="13"`} style="font-family:var(--mono)">${v}</tspan></text>`).join('');
 
 /* ---------- ciclo de vida ---------- */
 function life(){const el=$('life'),W=Math.max(680,$('lifeS').clientWidth),p=PROD[0],mx=9.8,cy=150,seg=W/6;el.setAttribute('width',W);el.setAttribute('viewBox',`0 0 ${W} 330`);el.style.maxWidth='none';
@@ -387,108 +392,37 @@ function field(){const c=$('cField'),[w,h]=size(c),g=c.getContext('2d'),nx=40,ny
 /* ---------- tooltip ---------- */
 const tip=$('tip');addEventListener('pointermove',e=>{const t=e.target.closest?.('[data-tip]');if(!t){tip.style.display='none';return}tip.textContent=t.dataset.tip;tip.style.display='block';tip.style.left=Math.min(innerWidth-tip.offsetWidth-8,e.clientX+14)+'px';tip.style.top=(e.clientY-tip.offsetHeight-12)+'px'});
 
-/* ---------- WebGL: un solo contexto para todos los lienzos ---------- */
-const HEAD=`precision highp float;uniform vec2 R;uniform float T;uniform vec4 A;uniform vec4 B;uniform vec3 O;
-float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
-float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+1.),f.x),f.y);}
-float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*ns(p);p=p*2.03+7.1;a*=.5;}return s;}
-`;
-/* A: trazabilidad, refracción, densidad, flujo. B: giro x, giro y, zoom, fondo. O: desplazamiento x,y y longitud */
-const GLASS=HEAD+`
-mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
-float L;
-float map(vec3 p){float t=clamp((p.z+L)/(2.*L),0.,1.);float s=mix(1.,.2,pow(t,.9)),r=max(.07,s*pow(t,.8));
- vec2 q=p.xy-vec2(.16,.16)*t;q=rot(-1.2566*t)*q;vec2 d=abs(q)-(s-r);float e=length(max(d,0.))+min(max(d.x,d.y),0.)-r;
- vec2 w=vec2(e,abs(p.z)-L)+.05;return (min(max(w.x,w.y),0.)+length(max(w,0.))-.05)*.62;}
-vec3 nor(vec3 p){vec2 e=vec2(.002,0);return normalize(vec3(map(p+e.xyy)-map(p-e.xyy),map(p+e.yxy)-map(p-e.yxy),map(p+e.yyx)-map(p-e.yyx)));}
-mat3 M;
-float box(vec2 p,vec2 c,vec2 s,float b){vec2 d=abs(p-c)-s;return smoothstep(b,-b,max(d.x,d.y));}
-vec3 env(vec3 d){float a=atan(d.x,-d.z),y=d.y;vec3 c=vec3(.004,.009,.007);
- c+=vec3(.93,1.,.96)*2.4*box(vec2(a,y),vec2(-1.35,.25),vec2(.13,.62),.05);
- c+=vec3(.0,.93,.53)*1.5*box(vec2(a,y),vec2(1.0,.1),vec2(.42,.5),.3);
- c+=vec3(.72,.95,.16)*1.3*box(vec2(a,y),vec2(2.3,.35),vec2(.12,.5),.1);
- c+=vec3(.0,.5,.42)*.9*box(vec2(a,y),vec2(-2.4,-.1),vec2(.5,.35),.35);
- c+=vec3(.0,.42,.26)*.75*box(vec2(a,y),vec2(.1,-.05),vec2(.3,.25),.45);
- c+=vec3(.8,1.,.9)*1.1*smoothstep(.72,.96,y);c+=vec3(0.,.25,.19)*smoothstep(-.3,-1.,y);return c;}
-vec3 back(vec3 o,vec3 d){vec3 c=env(d);if(d.z<-.05){float t=(-2.6-o.z)/d.z;vec2 u=(o+d*t).xy;float f=exp(-dot(u,u)*.05);
-  vec2 g=fract(u*4.)-.5;float v=fbm(floor(u*4.)*.13+T*.05);float r=.05+.2*smoothstep(.38,.72,v);
-  c+=B.w*f*smoothstep(r,r-.05,length(g))*mix(vec3(.05,.2,.16),vec3(.1,.95,.6),smoothstep(.42,.7,v))*.8;}return c;}
-void main(){vec2 u=(gl_FragCoord.xy-.5*R)/min(R.x,R.y*1.15)*2.;u-=O.xy;L=O.z;
- mat3 X=mat3(1,0,0,0,cos(B.x),-sin(B.x),0,sin(B.x),cos(B.x)),Y=mat3(cos(B.y),0,sin(B.y),0,1,0,-sin(B.y),0,cos(B.y));M=Y*X;
- vec3 ro=vec3(0,0,5.2),rd=normalize(vec3(u/B.z,-2.6));vec3 o=ro*M,d=rd*M;
- float tr=A.x,ior=mix(1.02,1.7,A.y);vec3 col=back(ro,rd)-env(rd);col*=smoothstep(-.95,.35,gl_FragCoord.y/R.y*2.-1.+max(0.,u.x*.25))*(1.-smoothstep(.72,.95,gl_FragCoord.y/R.y)*step(1.2,R.x/R.y));
- float t=2.8;bool hit=false;for(int i=0;i<72;i++){float h=map(o+d*t);if(h<.0012){hit=true;break;}t+=h;if(t>8.)break;}
- if(hit){vec3 p=o+d*t,n=nor(p);float k=clamp((p.z+L)/(2.*L),0.,1.);
-  float rough=(1.-tr);vec2 jj=vec2(h21(gl_FragCoord.xy),h21(gl_FragCoord.yx+3.7))-.5;vec3 nj=normalize(n+rough*rough*.55*vec3(jj,h21(gl_FragCoord.xy+9.)-.5));
-  float fr=.04+.96*pow(1.-max(dot(-d,n),0.),5.);
-  vec3 refl=env(M*reflect(d,nj));
-  vec3 q=p,e=refract(d,nj,1./ior);float path=0.;q+=e*.03;
-  vec3 xo=e;for(int b=0;b<2;b++){float s=0.;for(int i=0;i<36;i++){float h=-map(q+e*s);if(h<.0015)break;s+=max(h,.004);}q+=e*s;path+=s;vec3 m=-nor(q);xo=refract(e,m,ior);if(dot(xo,xo)>.01)break;e=reflect(e,m);q+=e*.03;xo=e;}
-  vec3 w=M*xo,qq=M*q;float ds=.045*A.y;vec3 tr3=vec3(back(qq,normalize(w+vec3(ds,0,0))).r,back(qq,w).g,back(qq,normalize(w-vec3(ds,ds,0))).b);
-  vec3 ab=mix(vec3(.5,.08,.2),vec3(3.6,.45,1.5),A.z);vec3 g=tr3*exp(-ab*path);
-  g+=vec3(0.,.32,.2)*(1.-exp(-path*A.z*.9))*.55;
-  float dif=.35+.65*max(dot(M*n,normalize(vec3(-.5,.7,.6))),0.);vec3 fog=vec3(.52,.57,.54)*dif*(.55+.25*fbm(p.xy*3.+p.z*2.));
-  g=mix(g,fog,smoothstep(.0,1.,rough)*.9);
-  col=mix(g,refl,fr*mix(1.,.35,rough))+refl*.05*tr;
-  float ln=abs(fract(k*5.+.5)-.5)/5.;float px=smoothstep(.006,.001,ln)*step(.01,k)*step(k,.99);
-  col+=px*mix(vec3(.5),vec3(.45,1.,.75),tr)*.42;
-  float pl=fract(T*.13);float pu=exp(-pow((k-pl*1.3+.15)*16.,2.));col+=A.w*pu*vec3(.5,1.,.6)*(.35+fr)*1.1;
- }
- col=col/(1.+col*.28);col=pow(max(col,0.),vec3(.4545*1.06));col+=(h21(gl_FragCoord.xy+fract(T))-.5)*.012;gl_FragColor=vec4(max(col,vec3(.0275,.039,.035)),1);}`;
-/* tela: pliegues iluminados en gris, como un escaneo */
-const CLOTH=HEAD+`
-float H(vec2 p){vec2 q=vec2(fbm(p*.9+A.x),fbm(p*.9+4.3+A.x));vec2 r=p*vec2(1.5,.55)+q*2.3;float a=sin(r.x*3.3+q.y*5.)*.5+.5;return pow(a,1.4)*.55+fbm(r*1.6)*.5+.12*sin(r.x*9.+q.x*7.);}
-void main(){vec2 u=gl_FragCoord.xy/R.y;vec2 p=u*B.z;float e=.012;float h=H(p);vec3 n=normalize(vec3(H(p-vec2(e,0))-H(p+vec2(e,0)),H(p-vec2(0,e))-H(p+vec2(0,e)),e*2.6));
- vec3 l=normalize(vec3(-.7,.45,.5));float d=max(dot(n,l),0.);float s=pow(max(dot(reflect(-l,n),vec3(0,0,1)),0.),14.);
- float v=.03+.62*d*d+.75*s+.12*h;v*=smoothstep(-.1,.65,h);
- float wv=(sin(gl_FragCoord.x*2.1)*sin(gl_FragCoord.y*2.1));v+=wv*.035*v+(h21(gl_FragCoord.xy)-.5)*.05;
- float top=gl_FragCoord.y/R.y;float edge=B.w;float m=edge>0.?smoothstep(edge+.002,edge-.002,top-.05*sin(u.x*4.+1.)-.03*h):1.;
- vec3 c=vec3(pow(clamp(v,0.,1.),.72))*vec3(.985,1.,.99);gl_FragColor=vec4(mix(vec3(1),c,m),1);}`;
-/* campo de pixeles */
-const FIELD=HEAD+`uniform vec3 S[7];
-vec3 ramp(float v){v=clamp(v,0.,.9999)*6.;vec3 c=S[0];for(int i=0;i<6;i++){c=mix(c,S[i+1],clamp(v-float(i),0.,1.));}return c;}
-void main(){float cell=R.x/A.x;vec2 g=floor(gl_FragCoord.xy/cell),f=fract(gl_FragCoord.xy/cell);vec2 p=g/A.x;
- float big=floor(fbm(p*3.+T*.03+A.y)*2.99);if(big<1.&&A.w>0.){g=floor(g/3.)*3.;p=g/A.x;}
- vec2 w=vec2(fbm(p*2.2+T*.035+A.y),fbm(p*2.2+5.+T*.03));float v=fbm(p*vec2(2.4,1.7)+w*1.9+A.y);v=smoothstep(.24,.76,v);
- float y=g.y*cell/R.y,x=p.x;if(B.x>0.){v=v*.5+.62*(1.-x)-.05;}else{v=v*smoothstep(1.02,.42,abs(y-.5)*1.75+(.25-.25*x))*smoothstep(.42,.75,length(vec2(x*.8,(1.-y)*1.15)));}
- vec3 c=ramp(v);if(B.x<=0.)c=mix(vec3(.0275,.039,.035),c,smoothstep(.06,.24,v));gl_FragColor=vec4(c,1);}`;
-const glc=document.createElement('canvas'),gl=glc.getContext('webgl',{antialias:false,preserveDrawingBuffer:true});
-const progs={};
-if(gl){const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
- for(const[n,s]of Object.entries({GLASS,CLOTH,FIELD})){const p=gl.createProgram();[[gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}'],[gl.FRAGMENT_SHADER,s]].forEach(([k,c])=>{const h=gl.createShader(k);gl.shaderSource(h,c);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))console.error(n,gl.getShaderInfoLog(h));gl.attachShader(p,h)});gl.bindAttribLocation(p,0,'a');gl.linkProgram(p);progs[n]=p}
- gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0)}
-function paint(c,n,t,A,B,O,cap=9e5){const d=Math.min(devicePixelRatio||1,2),W=c.clientWidth,H=c.clientHeight;if(!W||!H)return;const k=Math.min(d,Math.sqrt(cap/(W*H))),w=Math.round(W*k),h=Math.round(H*k);if(c.width!==w||c.height!==h){c.width=w;c.height=h}
- const x=c.getContext('2d');if(!gl||gl.isContextLost()){if(n==='GLASS'){x.fillStyle='#070A09';x.fillRect(0,0,w,h);const s=Math.min(w,h)*.7;x.translate((w-s)/2,(h-s)/2);x.scale(s/100,s/100);x.fillStyle='#00ED88';x.fill(new Path2D(document.querySelector('#m6 path').getAttribute('d')),'evenodd');x.setTransform(1,0,0,1,0,0)}return}
- if(glc.width<w||glc.height<h){glc.width=Math.max(glc.width,w);glc.height=Math.max(glc.height,h)}
- const p=progs[n];gl.useProgram(p);gl.viewport(0,0,w,h);const U=i=>gl.getUniformLocation(p,i);gl.uniform2f(U('R'),w,h);gl.uniform1f(U('T'),t);gl.uniform4fv(U('A'),A);gl.uniform4fv(U('B'),B);if(O)gl.uniform3fv(U('O'),O);
- if(n==='FIELD')gl.uniform3fv(U('S[0]'),SEQ.flatMap(h=>hex(h).map(v=>v/255)));
- gl.drawArrays(gl.TRIANGLES,0,3);x.drawImage(glc,0,glc.height-h,w,h,0,0,w,h)}
-
 /* ---------- controles de materia ---------- */
-const P={tr:92,rf:62,de:35,fl:60},CT=[['tr','Trazabilidad','Transparencia. Con menos respaldo, el material se vuelve opaco.'],['rf','Transformación','Refracción. A más procesos, más se desvía lo que hay detrás.'],['de','Impacto','Densidad. Un impacto alto absorbe la luz y oscurece el color.'],['fl','Flujo de información','Luz. Un pulso recorre el sólido cuando entran datos.']];
+const P={tr:92,rf:62,de:35,fl:60},CT=[['tr','Trazabilidad','Transparencia. Con menos respaldo, el vidrio se vuelve opaco.'],['rf','Transformación','Refracción. A más procesos, más se desvía lo que hay detrás.'],['de','Impacto','Densidad. Un impacto alto absorbe la luz y oscurece el color.'],['fl','Flujo de información','Luz. Un pulso cruza la marca cuando entran datos.']];
 $('ctl').innerHTML=CT.map(([k,n,d])=>`<div class="ctl"><label for="r-${k}">${n}<output id="o-${k}"></output></label><p>${d}</p><input type="range" id="r-${k}" min="0" max="100"></div>`).join('');
 const sync=()=>CT.forEach(([k])=>{const r=$('r-'+k);r.value=P[k];r.style.setProperty('--v',P[k]+'%');$('o-'+k).textContent=P[k]});
 CT.forEach(([k])=>$('r-'+k).addEventListener('input',e=>{P[k]=+e.target.value;sync();if(calm)one('cGram')}));
 window.claude?.hot?.snapshot?.(()=>P);window.claude?.hot?.ready?.(d=>{Object.assign(P,d||{});sync()});sync();
 
 /* ---------- escenas ---------- */
-const wide=()=>innerWidth>860;let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});let sx=0,sy=0;
+let px=16,foto=null;const sp=()=>{$('o-px').textContent=px+' px';$('r-px').style.setProperty('--v',(px-4)/.6+'%')};
+$('r-px').addEventListener('input',e=>{px=+e.target.value;sp();one('cT2');one('cT2b')});sp();
+const BARS=PROD[0].imp.map(v=>.06+v/9.8*.56),COD='CO2H2O0417214/#_X'.split('');
+const scan=(id,t,o)=>{const c=$(id);Materia.paint(c,'SCAN',t,{bars:BARS,rows:11,seed:1,photo:foto?1:0,pasp:foto?foto.width/foto.height:1,src:foto||Materia.mark(),cap:7e5,...o});Materia.glyphs(c,calm?1:t,COD,o.seed||1)};
+const film=(id,t,o)=>Materia.paint($(id),'FILM',t,{src:Materia.mark(),reeds:15,fit:.8,seed:0,...o});
 const V={
- cHero:t=>{sx+=(mx-sx)*.04;sy+=(my-sy)*.04;paint($('cHero'),'GLASS',t,[.97,.6,.34,.8],[-.62+sy*.3+Math.sin(t*.21)*.08,.72+sx*.5+Math.sin(t*.16)*.16,wide()?1.3:1.05,1],wide()?[.62,.12,1.25]:[.12,.4,1.25],1.15e6)},
- cMark:t=>paint($('cMark'),'GLASS',t,[1,.4,.12,.6],[-.3+Math.sin(t*.3)*.16,.34+Math.cos(t*.3)*.16,1.5,1.6],[0,0,.75],4e5),
- cGram:t=>paint($('cGram'),'GLASS',t,[P.tr/100,P.rf/100,P.de/100,P.fl/100],[-.55,.75+Math.sin(t*.2)*.25,1.2,1.3],[0,0,1.2],6e5),
- cT1:t=>paint($('cT1'),'GLASS',t,[.98,.85,.42,.3],[.5,-.55+Math.sin(t*.15)*.12,1.32,0],[.3,.02,1.3],6e5),
- cT1b:t=>paint($('cT1b'),'GLASS',t,[.6,.6,.75,.3],[-.3+Math.sin(t*.2)*.1,.5,1.5,.6],[0,0,1],4e5),
- cT2:t=>paint($('cT2'),'FIELD',t,[34,2.4,0,1],[0,0,0,0],0,2e5),
- cT2b:t=>paint($('cT2b'),'FIELD',t,[56,7,0,0],[1,0,0,0],0,2e5),
- cT3:t=>paint($('cT3'),'CLOTH',t,[1.7,0,0,0],[0,0,2.2,.55],0,9e5),
- cRep:t=>paint($('cRep'),'CLOTH',t,[5.2,0,0,0],[0,0,1.7,0],0,4e5)};
-const still=['cT3','cRep'],one=id=>V[id](8),on=new Set();
+ cHero:t=>Materia.paint($('cHero'),'FIELD',t,{cell:innerWidth>860?22:14,form:2,seed:3.1,cap:5e5}),
+ cMark:t=>film('cMark',t,{A:[1,.55,.1,.3]}),
+ cGram:t=>film('cGram',t,{A:[P.tr/100,P.rf/100,P.de/100,P.fl/100],reeds:17,fit:.84}),
+ cT1:t=>film('cT1',t,{A:[1,.9,.25,.3],fit:.86,reeds:15,seed:5}),
+ cT1b:t=>film('cT1b',t,{A:[.6,.6,.45,.2],fit:.82,reeds:12,seed:2}),
+ cT2:t=>Materia.paint($('cT2'),'FIELD',t,{cell:px,form:0,seed:2.4,cap:5e5}),
+ cT2b:t=>Materia.paint($('cT2b'),'FIELD',t,{cell:px*.7,form:1,seed:7,cap:5e5}),
+ cT3:t=>scan('cT3',t,{}),
+ cT3b:t=>scan('cT3b',t,{rows:8}),
+ cRep:t=>scan('cRep',t,{seed:4})};
+const one=id=>V[id](8+performance.now()/1000),on=new Set();
+$('foto').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const b=await createImageBitmap(f),k=Math.min(1,1600/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext('2d').drawImage(b,0,0,c.width,c.height);foto=c;$('fotoTxt').textContent='Usando '+f.name+'. No se sube a ningún servidor.'}catch{$('fotoTxt').textContent='No se pudo leer esa imagen. Prueba con JPG o PNG.'}one('cT3');one('cT3b');one('cRep')});
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?on.add(e.target.id):on.delete(e.target.id)));
 const all=()=>{life();net();field();Object.keys(V).forEach(one)};
-Object.keys(V).forEach(i=>{if(!still.includes(i))io.observe($(i))});
-let rt;const ro=new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(all,120)});all();ro.observe(document.body.querySelector('.in'));ro.observe($('lifeS'));
-if(!calm&&gl){let last=0;const f=n=>{requestAnimationFrame(f);if(document.hidden||n-last<30)return;last=n;on.forEach(i=>V[i](8+n/1000))};requestAnimationFrame(f)}
+Object.keys(V).forEach(i=>{const c=$(i);io.observe(c);Materia.follow(i==='cHero'?c.closest('.hero'):c,c,calm?()=>one(i):null)});
+let rt;const ro=new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(all,120)});document.fonts.ready.then(all);all();ro.observe(document.body.querySelector('.in'));ro.observe($('lifeS'));
+if(!calm&&Materia.ok){let last=0;const f=n=>{requestAnimationFrame(f);if(document.hidden||n-last<30)return;last=n;on.forEach(one)};requestAnimationFrame(f)}
 }
 
 </script>
