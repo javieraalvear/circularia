@@ -6,9 +6,11 @@
 <title>Circularia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&family=Geist:wght@400;500&family=STIX+Two+Text:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23070A09'/%3E%3Cpath fill='%2300ED88' fill-rule='evenodd' d='m4'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='-1%20-1%208%208'%3E%3Crect%20x='-1'%20y='-1'%20width='8'%20height='8'%20fill='%23000'/%3E%3Cg%20fill='%23C8F400'%3E%3Cpath%20d='M2.33%200H4V1H2V.33A.33%20.33%200%200%201%202.33%200Z'/%3E%3Cpath%20d='M1.33%201H2V2H1V1.33A.33%20.33%200%200%201%201.33%201Z'/%3E%3Cpath%20d='M4%201H5V2H4Z'/%3E%3Cpath%20d='M0%202H1V4H.33A.33%20.33%200%200%201%200%203.67Z'/%3E%3Cpath%20d='M5%202H6V3A1%201%200%200%201%205%204Z'/%3E%3Cpath%20d='M1%204H2V5H1.33A.33%20.33%200%200%201%201%204.67Z'/%3E%3Cpath%20d='M2%205H4A1%201%200%200%201%203%206H2Z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="stylesheet" href="../identidad/tokens.css">
+<style>/* identidad 2026: negro, lime, blanco, gris, amarillo · Bai Jamjuree */
+:root{--carbon:#000000;--graphite:#141414;--mineral:#A6A6A6;--white:#FFFFFF;--synthetic-green:#C8F400;--acid:#FAFF22;--deep-green:#2B3400;--ok:#C8F400;--lime:#C8F400;--seq-1:#000000;--seq-2:#161616;--seq-3:#3A3A3A;--seq-4:#6F7D22;--seq-5:#A6A6A6;--seq-6:#C8F400;--seq-7:#FAFF22;--yellow:#FAFF22;--gray:#A6A6A6;--font-sans:'Bai Jamjuree','Helvetica Neue',Arial,sans-serif;--font-serif:'Bai Jamjuree','Helvetica Neue',Arial,sans-serif;--font-mono:'Bai Jamjuree','Helvetica Neue',Arial,sans-serif}</style>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -16,22 +18,31 @@ html,body{background:var(--carbon);color:var(--white);font-family:var(--font-san
 a{color:inherit}
 
 /* ---- página: índice fijo a la izquierda y secciones que se recorren con scroll ---- */
-.page{display:grid;grid-template-columns:248px minmax(0,1fr)}
+.page{display:block}
 #deck{min-width:0}
-.s{position:relative;min-height:min(100vh,960px);background:var(--carbon);color:var(--white);overflow:hidden;padding:104px clamp(28px,5.5vw,96px);display:flex;flex-direction:column}
+.s{position:relative;background:var(--carbon);color:var(--white);overflow:hidden;padding:80px clamp(40px,7vw,128px);display:flex;flex-direction:column}
 .s.light{background:var(--white);color:var(--carbon)}
 .s > canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .s > .over{position:relative;z-index:1;flex:1;display:flex;flex-direction:column}
-.s.auto{min-height:0}
+.s.title{min-height:100vh;padding-top:64px;padding-bottom:72px}
+.s.ask,.s.close{min-height:78vh}
+.s.title + .s{padding-top:128px}
+#fuentes{padding-bottom:120px}
+.s.ask .tbd{max-width:min(100%,680px)}
 
 /* índice */
-.toc{position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid rgba(221,228,223,.12);padding:28px 20px 28px 24px;background:var(--carbon);z-index:10;display:flex;flex-direction:column;gap:28px;scrollbar-width:thin}
+.toc{position:fixed;left:0;top:0;bottom:0;width:316px;overflow-y:auto;padding:28px 52px 28px 24px;background:rgba(0,0,0,.96);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-right:1px solid rgba(255,255,255,.12);z-index:30;display:flex;flex-direction:column;gap:28px;scrollbar-width:none;transform:translateX(-288px);transition:transform .4s cubic-bezier(.3,.7,.2,1),box-shadow .4s}
+.toc::after{content:'Índice';position:fixed;top:0;right:0;bottom:0;width:28px;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font:400 11px/1 var(--font-mono);letter-spacing:.24em;text-transform:uppercase;color:var(--mineral);border-left:1px solid rgba(255,255,255,.12);transition:opacity .25s}
+.toc > *{opacity:0;transition:opacity .25s}
+.toc:hover,.toc:focus-within{transform:none;box-shadow:30px 0 80px rgba(0,0,0,.55)}
+.toc:hover > *,.toc:focus-within > *{opacity:1}
+.toc:hover::after,.toc:focus-within::after{opacity:0}
 .toc-logo svg{width:150px;display:block;color:var(--white)}
 .toc ol{list-style:none;display:grid;gap:2px;counter-reset:t}
 .toc a{display:grid;grid-template-columns:28px 1fr;gap:6px;align-items:baseline;padding:7px 8px;text-decoration:none;font-size:14px;line-height:1.3;color:var(--mineral);border-left:2px solid transparent;transition:color .2s,border-color .2s,background .2s}
-.toc a span{font:400 11px/1 var(--font-mono);color:rgba(221,228,223,.5)}
-.toc a:hover{color:var(--white);background:rgba(221,228,223,.05)}
-.toc a.on{color:var(--white);border-left-color:var(--synthetic-green);background:rgba(0,237,136,.07)}
+.toc a span{font:400 11px/1 var(--font-mono);color:rgba(255,255,255,.5)}
+.toc a:hover{color:var(--white);background:rgba(255,255,255,.05)}
+.toc a.on{color:var(--white);border-left-color:var(--synthetic-green);background:rgba(200,244,0,.07)}
 .toc a.on span{color:var(--synthetic-green)}
 .toc a:focus-visible,.topbar button:focus-visible{outline:2px solid var(--synthetic-green);outline-offset:2px}
 .topbar{display:none}
@@ -54,7 +65,7 @@ h2 em,h1 em{font-style:normal;color:var(--synthetic-green)}
 .small{font-size:17px;line-height:1.45}
 .muted{color:var(--mineral);opacity:.72}
 .light .muted{color:#3E4542;opacity:1}
-.src{font:400 13px/1.45 var(--font-mono);color:var(--mineral);opacity:.6;margin-top:auto;padding-top:24px}
+.src{font:400 13px/1.45 var(--font-mono);color:var(--mineral);opacity:.6;padding-top:32px}
 .light .src{color:#3E4542;opacity:1}
 .cols{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:var(--g,40px)}
 .grow{flex:1;min-height:0}
@@ -66,10 +77,10 @@ p,li,dd,td{text-wrap:pretty}
 .cols.align>.ben,.cols.align.rev>*{padding-bottom:36px}
 .cols.align>*>.tag,.cols.align>*>.i{justify-self:start;align-self:start}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.tag{display:inline-block;font:400 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 8px;background:rgba(0,237,136,.12);color:var(--synthetic-green)}
+.tag{display:inline-block;font:400 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 8px;background:rgba(200,244,0,.12);color:var(--synthetic-green)}
 .light .tag{background:rgba(0,63,49,.08);color:var(--deep-green)}
-.rule{border-top:1px solid rgba(221,228,223,.18)}
-.light .rule{border-color:rgba(7,10,9,.14)}
+.rule{border-top:1px solid rgba(255,255,255,.18)}
+.light .rule{border-color:rgba(0,0,0,.14)}
 
 /* por completar: visible a propósito */
 .tbd{border:1.5px dashed var(--acid);padding:22px 24px;position:relative;color:var(--mineral)}
@@ -88,14 +99,14 @@ p,li,dd,td{text-wrap:pretty}
 .title .lead{font-size:30px;color:var(--white);margin-top:28px}
 .hash{display:flex;gap:28px;flex-wrap:wrap;font:400 16px/1 var(--font-mono);letter-spacing:.04em;margin-top:56px}
 .hash span::before{content:'#';color:var(--synthetic-green);margin-right:4px}
-.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,10,9,.86) 0%,rgba(7,10,9,.6) 46%,rgba(7,10,9,0) 78%);z-index:0;pointer-events:none}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.86) 0%,rgba(0,0,0,.6) 46%,rgba(0,0,0,0) 78%);z-index:0;pointer-events:none}
 
 /* ---- 2 qué es ---- */
 .big{font-size:clamp(34px,4.4vw,70px);line-height:1.06;font-weight:500;letter-spacing:-.03em;max-width:1300px}
 .big .d{color:var(--synthetic-green)}
 
 /* ---- 3 dato ---- */
-.stat80{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,4vw,64px);align-items:end;margin-top:auto}
+.stat80{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,4vw,64px);align-items:end}
 .stat80 .n{font-size:clamp(140px,19vw,320px);line-height:.78;font-weight:500;letter-spacing:-.06em;color:var(--synthetic-green)}
 .stat80 p{font-size:clamp(24px,2.7vw,44px);line-height:1.12;letter-spacing:-.02em;max-width:640px;padding-bottom:6px}
 .bar80{display:flex;height:22px;gap:3px;margin-top:56px}
@@ -109,14 +120,14 @@ p,li,dd,td{text-wrap:pretty}
 .prob p b{color:var(--white);font-weight:500}
 
 /* ---- 5 enunciado ---- */
-.quote{font-family:var(--font-serif);font-size:clamp(26px,3.1vw,48px);line-height:1.22;max-width:1240px;margin-top:auto;margin-bottom:auto}
-.quote mark{background:linear-gradient(transparent 58%,rgba(0,237,136,.45) 58%);color:inherit}
+.quote{font-family:var(--font-serif);font-size:clamp(26px,3.1vw,48px);line-height:1.22;max-width:1240px}
+.quote mark{background:none;color:var(--lime)}
 
 /* ---- 6 por qué ahora ---- */
 .now h3{font:400 15px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--synthetic-green);margin-bottom:10px}
 .now .q{font-size:24px;line-height:1.25;font-weight:500;min-height:62px}
 .now .rows{margin-top:22px;display:grid;gap:0}
-.now .r{padding:12px 0;border-top:1px solid rgba(221,228,223,.18);display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:baseline}
+.now .r{padding:12px 0;border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:baseline}
 .now .r .v{font-size:38px;line-height:1;font-weight:500;letter-spacing:-.03em}
 .now .r .v small{font-size:18px;letter-spacing:0;font-weight:400}
 .now .r p{font-size:17px;line-height:1.4;color:var(--mineral)}
@@ -133,11 +144,11 @@ p,li,dd,td{text-wrap:pretty}
 
 /* esquema de tres dimensiones: vidrio que respira de cuadrado a círculo */
 .glass{position:relative;width:520px;height:540px;justify-self:center}
-.g-glow{position:absolute;inset:60px;background:radial-gradient(closest-side,rgba(0,237,136,.16),transparent);filter:blur(30px)}
+.g-glow{position:absolute;inset:60px;background:radial-gradient(closest-side,rgba(200,244,0,.16),transparent);filter:blur(30px)}
 .g{position:absolute;width:290px;height:290px;border-radius:30%;
-  border:1px solid rgba(246,248,246,.22);box-shadow:inset 0 1px 0 rgba(246,248,246,.28),inset 0 -30px 60px rgba(7,10,9,.25),0 20px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -30px 60px rgba(0,0,0,.25),0 20px 60px rgba(0,0,0,.35);
   -webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);overflow:hidden}
-.g::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(246,248,246,.07) 0 2px,transparent 2px 9px);mix-blend-mode:overlay}
+.g::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 2px,transparent 2px 9px);mix-blend-mode:overlay}
 .g.eco{left:40px;top:20px;background:linear-gradient(140deg,rgba(181,142,0,.55),rgba(181,142,0,.12) 70%);animation:gEco 16s ease-in-out infinite}
 .g.amb{left:190px;top:110px;background:linear-gradient(200deg,rgba(10,163,194,.55),rgba(10,163,194,.12) 70%);animation:gAmb 19s ease-in-out infinite}
 .g.soc{left:40px;top:210px;background:linear-gradient(20deg,rgba(143,107,242,.6),rgba(143,107,242,.12) 70%);animation:gSoc 22s ease-in-out infinite}
@@ -147,7 +158,7 @@ p,li,dd,td{text-wrap:pretty}
 .gl,.gi{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;color:var(--white);z-index:2;pointer-events:none}
 .gl{font:400 15px/1 var(--font-mono);letter-spacing:.1em;text-transform:uppercase}
 .gi{font:italic 400 23px/1 var(--font-serif)}
-.sol .glass .gm{position:absolute;left:237px;top:237px;width:50px;height:50px;max-height:none;color:var(--synthetic-green);z-index:2;filter:drop-shadow(0 0 12px rgba(0,237,136,.5))}
+.sol .glass .gm{position:absolute;left:237px;top:237px;width:50px;height:50px;max-height:none;color:var(--synthetic-green);z-index:2;filter:drop-shadow(0 0 12px rgba(200,244,0,.5))}
 @media (prefers-reduced-motion:reduce){.g{animation:none}}
 /* ---- 8 producto ---- */
 .prod{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;flex:1;align-items:center}
@@ -160,9 +171,9 @@ p,li,dd,td{text-wrap:pretty}
 .prod .live{display:inline-flex;gap:10px;align-items:center;margin-top:26px;font:400 16px/1 var(--font-mono);color:var(--synthetic-green);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
 
 /* ---- 9 beneficios ---- */
-.ben{border-top:1px solid rgba(7,10,9,.18);padding-top:16px}
+.ben{border-top:1px solid rgba(255,255,255,.18);padding-top:16px}
 .ben h3{font-size:24px;line-height:1.12;font-weight:500;margin:14px 0 10px;letter-spacing:-.01em}
-.ben p{font-size:16.5px;line-height:1.45;color:#3E4542}
+.ben p{font-size:16.5px;line-height:1.45;color:var(--mineral)}
 
 /* ---- 10 mercado ---- */
 .mkt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:64px;flex:1;align-items:center}
@@ -170,7 +181,7 @@ p,li,dd,td{text-wrap:pretty}
 .nest div{position:absolute;left:50%;bottom:0;transform:translateX(-50%);border:1.5px solid;display:flex;justify-content:center;padding-top:18px;font:400 15px/1 var(--font-mono);letter-spacing:.08em}
 .nest .a{width:540px;height:540px;border-color:var(--seq-3);border-radius:28px}
 .nest .b{width:380px;height:380px;border-color:var(--seq-5);border-radius:80px}
-.nest .c{width:220px;height:220px;border-color:var(--synthetic-green);border-radius:50%;background:rgba(0,237,136,.08)}
+.nest .c{width:220px;height:220px;border-color:var(--synthetic-green);border-radius:50%;background:rgba(200,244,0,.08)}
 .mkt dl{display:grid;gap:22px}
 .mkt dt{font:400 15px/1 var(--font-mono);letter-spacing:.08em;color:var(--synthetic-green);margin-bottom:8px}
 .mkt dd{font-size:21px;line-height:1.4}
@@ -178,19 +189,19 @@ p,li,dd,td{text-wrap:pretty}
 
 /* ---- 11 competencia ---- */
 table.cmp{width:100%;border-collapse:collapse;font-size:21px;margin-top:8px}
-.cmp th{font:400 14px/1.3 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:0 12px 16px;vertical-align:bottom;color:#3E4542;font-weight:400}
+.cmp th{font:400 14px/1.3 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:0 12px 16px;vertical-align:bottom;color:var(--mineral);font-weight:400}
 .cmp th:first-child{text-align:left}
-.cmp th.us{color:var(--carbon)}
+.cmp th.us{color:var(--white)}
 .cmp th.us svg{width:200px;display:block;margin:0 auto}
-.cmp td{padding:13px 12px;border-top:1px solid rgba(7,10,9,.14);text-align:center;width:16%}
+.cmp td{padding:13px 12px;border-top:1px solid rgba(255,255,255,.16);text-align:center;width:16%}
 .cmp td:first-child{text-align:left;width:auto}
-.cmp td.us{background:rgba(0,63,49,.07)}
+.cmp td.us{background:rgba(200,244,0,.06)}
 .cmp .y{color:var(--ok);font-family:var(--font-mono);font-size:18px}
-.cmp .n{color:#6B726F;font-family:var(--font-mono);font-size:18px}
-.cmp .p{color:#3E4542;font-size:17px}
+.cmp .n{color:rgba(255,255,255,.55);font-family:var(--font-mono);font-size:18px}
+.cmp .p{color:var(--mineral);font-size:17px}
 
 /* ---- 12 benchmark ---- */
-.reg{border-top:1px solid rgba(221,228,223,.18);padding-top:18px}
+.reg{border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
 .reg h3{font:400 15px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mineral);margin-bottom:18px}
 .reg ul{list-style:none;display:grid;gap:10px;font-size:26px;font-weight:500;letter-spacing:-.01em}
 .reg.us{border-color:var(--synthetic-green)}
@@ -206,33 +217,33 @@ table.cmp{width:100%;border-collapse:collapse;font-size:21px;margin-top:8px}
 .bm.seen #bmap .ln{animation:bmDraw 1.1s cubic-bezier(.3,.7,.2,1) both}
 @keyframes bmDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 #bmap .hub{fill:var(--synthetic-green)}
-#bmap .chip rect{fill:var(--carbon);stroke:rgba(221,228,223,.28)}
+#bmap .chip rect{fill:var(--carbon);stroke:rgba(255,255,255,.28)}
 #bmap .chip text{font:500 20px var(--font-sans);fill:var(--white);letter-spacing:-.01em}
 #bmap .cap{font:400 13px var(--font-mono);letter-spacing:.1em;fill:var(--mineral);opacity:.7}
-#bmap .us rect{stroke:var(--synthetic-green);fill:rgba(0,237,136,.1)}
+#bmap .us rect{stroke:var(--synthetic-green);fill:rgba(200,244,0,.1)}
 #bmap .us text{fill:var(--synthetic-green)}
-#bmap .home{color:var(--synthetic-green);filter:drop-shadow(0 0 10px rgba(0,237,136,.7))}
+#bmap .home{color:var(--synthetic-green);filter:drop-shadow(0 0 10px rgba(200,244,0,.7))}
 #bmap .pulse{fill:none;stroke:var(--synthetic-green);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:bmPulse 2.4s ease-out infinite}
 @keyframes bmPulse{from{transform:scale(.4);opacity:.9}to{transform:scale(2.4);opacity:0}}
 @media (prefers-reduced-motion:reduce){.bm.seen #bmap .ln,#bmap .pulse{animation:none}}
 /* ---- lean canvas ---- */
-.lc{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));grid-template-areas:"soc soc act act val val rel rel seg seg" "soc soc rec rec ven ven can can ear ear" "cos cos cos cos cos ing ing ing ing ing";gap:1px;background:rgba(7,10,9,.16);border:1px solid rgba(7,10,9,.16);margin-top:40px}
-.lc-b{background:var(--white);padding:20px 18px 22px}
-.lc-b h3{font:400 12px/1.2 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--deep-green);margin-bottom:14px}
-.lc-b ul,.lc-b ol{list-style:none;display:grid;gap:9px;font-size:14.5px;line-height:1.42;color:#2A302D}
+.lc{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));margin-top:8px!important;grid-template-areas:"soc soc act act val val rel rel seg seg" "soc soc rec rec ven ven can can ear ear" "cos cos cos cos cos ing ing ing ing ing";gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);margin-top:40px}
+.lc-b{background:var(--carbon);padding:20px 18px 22px}
+.lc-b h3{font:400 12px/1.2 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--synthetic-green);margin-bottom:14px}
+.lc-b ul,.lc-b ol{list-style:none;display:grid;gap:9px;font-size:14.5px;line-height:1.42;color:var(--mineral)}
 .lc-b ol{counter-reset:n}
 .lc-b ol li{counter-increment:n;display:grid;grid-template-columns:22px 1fr}
-.lc-b ol li::before{content:counter(n);font:400 12px/1.6 var(--font-mono);color:var(--deep-green)}
+.lc-b ol li::before{content:counter(n);font:400 12px/1.6 var(--font-mono);color:var(--synthetic-green)}
 .lc-b ul li{padding-left:14px;position:relative}
-.lc-b ul li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--deep-green)}
-.lc-b b{font-weight:500;color:var(--carbon)}
+.lc-b ul li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--synthetic-green)}
+.lc-b b{font-weight:500;color:var(--white)}
 .lc-b .lc-2{grid-template-columns:1fr 1fr;column-gap:28px}
-.lc-v{background:#E3F6EC}
-.lc-v p{font-size:17px;line-height:1.5;color:#2A302D}
+.lc-v{background:#0C1A14}
+.lc-v p{font-size:17px;line-height:1.5;color:var(--mineral)}
 .lc-pr{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;font:400 12px/1 var(--font-mono);letter-spacing:.04em}
-.lc-pr span{border:1px solid rgba(0,63,49,.35);padding:7px 9px;color:var(--deep-green)}
-.lc-n{font-size:13.5px;line-height:1.45;color:#3E4542;margin-top:14px}
-.lc-f{font:400 13px/1.4 var(--font-mono);color:#3E4542;margin-top:18px}
+.lc-pr span{border:1px solid rgba(200,244,0,.4);padding:7px 9px;color:var(--synthetic-green)}
+.lc-n{font-size:13.5px;line-height:1.45;color:var(--mineral);opacity:.8;margin-top:14px}
+.lc-f{font:400 13px/1.4 var(--font-mono);color:var(--mineral);opacity:.7;margin-top:18px}
 @media (max-width:1100px){.lc{grid-template-columns:1fr 1fr;grid-template-areas:"val val" "seg ear" "act rec" "rel can" "ven soc" "cos cos" "ing ing"}}
 @media (max-width:860px){.lc{grid-template-columns:1fr;grid-template-areas:"val" "seg" "ear" "ven" "act" "rec" "rel" "can" "soc" "cos" "ing"}.lc-b .lc-2{grid-template-columns:1fr}}
 /* ---- 13 salida al mercado ---- */
@@ -245,8 +256,10 @@ table.cmp{width:100%;border-collapse:collapse;font-size:21px;margin-top:8px}
 .path li:not(.cur) svg{color:transparent;stroke:var(--mineral);stroke-width:1.5}
 
 /* ---- 16 equipo ---- */
-.team{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:auto}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:64px}
 .team .tag{margin-top:18px}
+.team .ph.ph-img{padding:0}
+.team .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block;filter:grayscale(1);transform:scale(1.04)}
 .team h3{margin-top:12px!important}
 .team .ph{aspect-ratio:1;max-height:200px;background:var(--graphite);display:flex;align-items:flex-end;padding:18px;font-size:72px;font-weight:500;letter-spacing:-.04em;color:var(--synthetic-green);position:relative;overflow:hidden}
 .team h3{font-size:30px;font-weight:500;margin-top:18px}
@@ -266,16 +279,18 @@ table.cmp{width:100%;border-collapse:collapse;font-size:21px;margin-top:8px}
 
 /* ---- 20 fuentes ---- */
 .refs{list-style:none;display:grid;gap:14px;font-size:18px;line-height:1.45;columns:2}
-.refs li{display:grid;grid-template-columns:170px 1fr;gap:18px;padding-top:14px;border-top:1px solid rgba(7,10,9,.14)}
-.refs li span{font-family:var(--font-mono);font-size:14px;color:var(--deep-green);padding-top:3px}
+.refs li{display:grid;grid-template-columns:170px 1fr;gap:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16)}
+.refs li span{font-family:var(--font-mono);font-size:14px;color:var(--synthetic-green);padding-top:3px}
 
 /* ---- pantallas medianas: índice desplegable arriba ---- */
 @media (max-width:1100px){
 .page{display:block}
-.topbar{display:flex;position:sticky;top:0;z-index:20;align-items:center;justify-content:space-between;padding:12px clamp(16px,4vw,32px);background:rgba(7,10,9,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid rgba(221,228,223,.12)}
+.topbar{display:flex;position:sticky;top:0;z-index:20;align-items:center;justify-content:space-between;padding:12px clamp(16px,4vw,32px);background:rgba(0,0,0,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.12)}
 .topbar svg{width:120px;display:block;color:var(--white)}
-.topbar button{font:400 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--white);background:none;border:1px solid rgba(221,228,223,.3);padding:10px 14px;cursor:pointer}
-.toc{position:fixed;inset:57px 0 0 0;height:auto;display:none;border:0}
+.topbar button{font:400 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--white);background:none;border:1px solid rgba(255,255,255,.3);padding:10px 14px;cursor:pointer}
+.toc{position:fixed;inset:57px 0 0 0;width:auto;height:auto;display:none;border:0;transform:none;box-shadow:none;padding:24px}
+.toc::after{display:none}
+.toc > *{opacity:1}
 .toc .toc-logo{display:none}
 body.toc-open .toc{display:flex}
 body.toc-open{overflow:hidden}
@@ -301,7 +316,7 @@ h2{font-size:34px}
 .title .lk{width:240px}
 .title .lead{font-size:20px}
 .hash{gap:12px 18px;font-size:13px;margin-top:32px}
-.shade{background:linear-gradient(0deg,rgba(7,10,9,.92) 0%,rgba(7,10,9,.6) 55%,rgba(7,10,9,0) 85%)}
+.shade{background:linear-gradient(0deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.6) 55%,rgba(0,0,0,0) 85%)}
 .big{font-size:36px}
 .stat80 .n{font-size:140px}
 .stat80 p{font-size:26px}
@@ -342,8 +357,8 @@ table.cmp{min-width:640px;font-size:16px}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="m6" viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M0.00 0.00L100.00 0.00L100.00 0.00L100.00 100.00L100.00 100.00L0.00 100.00L0.00 100.00L0.00 0.00L0.00 0.00ZM33.33 2.03L89.95 16.57A11.14 11.14 0 0 1 97.97 30.13L83.43 86.75A11.14 11.14 0 0 1 69.87 94.77L13.25 80.23A11.14 11.14 0 0 1 5.23 66.67L19.77 10.05A11.14 11.14 0 0 1 33.33 2.03ZM54.05 10.72L83.21 26.75A15.39 15.39 0 0 1 89.28 47.65L73.25 76.81A15.39 15.39 0 0 1 52.35 82.88L23.19 66.85A15.39 15.39 0 0 1 17.12 45.95L33.15 16.79A15.39 15.39 0 0 1 54.05 10.72ZM65.41 22.09L77.20 33.16A16.02 16.02 0 0 1 77.91 55.81L66.84 67.60A16.02 16.02 0 0 1 44.19 68.31L32.40 57.24A16.02 16.02 0 0 1 31.69 34.59L42.76 22.80A16.02 16.02 0 0 1 65.41 22.09ZM68.86 32.51L71.74 37.05A13.77 13.77 0 0 1 67.49 56.06L62.95 58.94A13.77 13.77 0 0 1 43.94 54.69L41.06 50.15A13.77 13.77 0 0 1 45.31 31.14L49.85 28.26A13.77 13.77 0 0 1 68.86 32.51ZM66.56 39.22L66.56 39.22A9.00 9.00 0 0 1 60.78 50.56L60.78 50.56A9.00 9.00 0 0 1 49.44 44.78L49.44 44.78A9.00 9.00 0 0 1 55.22 33.44L55.22 33.44A9.00 9.00 0 0 1 66.56 39.22Z"/></symbol>
-<symbol id="lk" viewBox="0 -82 524.9 88"><path fill="currentColor" fill-rule="evenodd" transform="translate(2 -76) scale(.77)" d="M0.00 0.00L100.00 0.00L100.00 0.00L100.00 100.00L100.00 100.00L0.00 100.00L0.00 100.00L0.00 0.00L0.00 0.00ZM33.33 2.03L89.95 16.57A11.14 11.14 0 0 1 97.97 30.13L83.43 86.75A11.14 11.14 0 0 1 69.87 94.77L13.25 80.23A11.14 11.14 0 0 1 5.23 66.67L19.77 10.05A11.14 11.14 0 0 1 33.33 2.03ZM54.05 10.72L83.21 26.75A15.39 15.39 0 0 1 89.28 47.65L73.25 76.81A15.39 15.39 0 0 1 52.35 82.88L23.19 66.85A15.39 15.39 0 0 1 17.12 45.95L33.15 16.79A15.39 15.39 0 0 1 54.05 10.72ZM65.41 22.09L77.20 33.16A16.02 16.02 0 0 1 77.91 55.81L66.84 67.60A16.02 16.02 0 0 1 44.19 68.31L32.40 57.24A16.02 16.02 0 0 1 31.69 34.59L42.76 22.80A16.02 16.02 0 0 1 65.41 22.09ZM68.86 32.51L71.74 37.05A13.77 13.77 0 0 1 67.49 56.06L62.95 58.94A13.77 13.77 0 0 1 43.94 54.69L41.06 50.15A13.77 13.77 0 0 1 45.31 31.14L49.85 28.26A13.77 13.77 0 0 1 68.86 32.51ZM66.56 39.22L66.56 39.22A9.00 9.00 0 0 1 60.78 50.56L60.78 50.56A9.00 9.00 0 0 1 49.44 44.78L49.44 44.78A9.00 9.00 0 0 1 55.22 33.44L55.22 33.44A9.00 9.00 0 0 1 66.56 39.22Z"/><path fill="currentColor" transform="translate(98 0)" d="M36.80 1.60L36.80 1.60Q27.20 1.60 19.90-2.85Q12.60-7.30 8.50-15.60Q4.40-23.90 4.40-35.40L4.40-35.40Q4.40-46.80 8.45-55.15Q12.50-63.50 19.80-68.05Q27.10-72.60 36.90-72.60L36.90-72.60Q50.10-72.60 57.40-66Q64.70-59.40 66.90-47.70L66.90-47.70L55.60-47.10Q54.20-54.40 49.60-58.55Q45-62.70 36.90-62.70L36.90-62.70Q30.40-62.70 25.65-59.40Q20.90-56.10 18.25-50Q15.60-43.90 15.60-35.40L15.60-35.40Q15.60-26.90 18.25-20.80Q20.90-14.70 25.70-11.50Q30.50-8.30 36.80-8.30L36.80-8.30Q45.40-8.30 50.15-12.85Q54.90-17.40 56.10-25.40L56.10-25.40L67.40-24.80Q66.10-16.70 62.20-10.80Q58.30-4.90 51.90-1.65Q45.50 1.60 36.80 1.60ZM85.90 0L75.30 0L75.30-53.20L85.90-53.20L85.90 0ZM74.35 -72.5h12.51v12.51h-12.51ZM108 0L97.40 0L97.40-53.20L107.10-53.20L107.50-39.10L106.60-39.40Q107.70-46.60 111.05-49.90Q114.40-53.20 120.10-53.20L120.10-53.20L125.20-53.20L125.20-43.70L120.10-43.70Q116.10-43.70 113.40-42.40Q110.70-41.10 109.35-38.40Q108-35.70 108-31.40L108-31.40L108 0ZM155.20 1.20L155.20 1.20Q147.60 1.20 141.90-2.20Q136.20-5.60 133.10-11.90Q130-18.20 130-26.60L130-26.60Q130-35 133.10-41.25Q136.20-47.50 141.90-50.95Q147.60-54.40 155.20-54.40L155.20-54.40Q161.70-54.40 166.75-52.15Q171.80-49.90 174.95-45.60Q178.10-41.30 179-35.10L179-35.10L167.90-34.50Q167.10-39.70 163.70-42.45Q160.30-45.20 155.20-45.20L155.20-45.20Q148.50-45.20 144.75-40.25Q141-35.30 141-26.60L141-26.60Q141-17.90 144.75-12.95Q148.50-8 155.20-8L155.20-8Q160.30-8 163.70-10.85Q167.10-13.70 167.90-19.50L167.90-19.50L179-18.90Q178.10-12.80 174.95-8.30Q171.80-3.80 166.75-1.30Q161.70 1.20 155.20 1.20ZM203.60 1.20L203.60 1.20Q195.60 1.20 190.85-4.15Q186.10-9.50 186.10-19L186.10-19L186.10-53.20L196.70-53.20L196.70-21.70Q196.70-14.50 199.20-11.10Q201.70-7.70 206.80-7.70L206.80-7.70Q212.60-7.70 215.85-11.45Q219.10-15.20 219.10-22L219.10-22L219.10-53.20L229.70-53.20L229.70 0L219.80 0L219.60-13.90L221.10-13.30Q219.70-6.30 215.20-2.55Q210.70 1.20 203.60 1.20ZM259.70 0L252.80 0Q247.60 0 244.40-2.70Q241.20-5.40 241.20-11.30L241.20-11.30L241.20-71L251.80-71L251.80-12.30Q251.80-10.50 252.75-9.60Q253.70-8.70 255.50-8.70L255.50-8.70L259.70-8.70L259.70 0ZM280.80 1.20L280.80 1.20Q272.50 1.20 267.55-2.60Q262.60-6.40 262.60-13.30L262.60-13.30Q262.60-20.20 266.75-24.05Q270.90-27.90 279.60-29.60L279.60-29.60L297.90-33.10Q297.90-39.30 295.00-42.35Q292.10-45.40 286.40-45.40L286.40-45.40Q281.30-45.40 278.40-43.15Q275.50-40.90 274.40-36.50L274.40-36.50L263.50-37.20Q265.00-45.20 270.95-49.80Q276.90-54.40 286.40-54.40L286.40-54.40Q297.20-54.40 302.85-48.65Q308.50-42.90 308.50-32.50L308.50-32.50L308.50-11.80Q308.50-9.90 309.15-9.15Q309.80-8.40 311.30-8.40L311.30-8.40L313.20-8.40L313.20 0Q312.70 0.10 311.60 0.20Q310.50 0.30 309.30 0.30L309.30 0.30Q305.90 0.30 303.45-0.80Q301.00-1.90 299.80-4.45Q298.60-7 298.60-11.30L298.60-11.30L299.70-10.80Q298.90-7.30 296.25-4.60Q293.60-1.90 289.55-0.35Q285.50 1.20 280.80 1.20ZM282.50-7.20L282.50-7.20Q287.30-7.20 290.70-9.05Q294.10-10.90 296.00-14.20Q297.90-17.50 297.90-21.70L297.90-21.70L297.90-25.10L282.30-22.10Q277.50-21.20 275.55-19.25Q273.60-17.30 273.60-14.30L273.60-14.30Q273.60-10.90 275.95-9.05Q278.30-7.20 282.50-7.20ZM329.50 0L318.90 0L318.90-53.20L328.60-53.20L329.00-39.10L328.10-39.40Q329.20-46.60 332.55-49.90Q335.90-53.20 341.60-53.20L341.60-53.20L346.70-53.20L346.70-43.70L341.60-43.70Q337.60-43.70 334.90-42.40Q332.20-41.10 330.85-38.40Q329.50-35.70 329.50-31.40L329.50-31.40L329.50 0ZM365.40 0L354.80 0L354.80-53.20L365.40-53.20L365.40 0ZM353.35 -66.25a6.75 6.75 0 1 0 13.51 0a6.75 6.75 0 1 0 -13.51 0ZM391.80 1.20L391.80 1.20Q383.50 1.20 378.55-2.60Q373.60-6.40 373.60-13.30L373.60-13.30Q373.60-20.20 377.75-24.05Q381.90-27.90 390.60-29.60L390.60-29.60L408.90-33.10Q408.90-39.30 406.00-42.35Q403.10-45.40 397.40-45.40L397.40-45.40Q392.30-45.40 389.40-43.15Q386.50-40.90 385.40-36.50L385.40-36.50L374.50-37.20Q376.00-45.20 381.95-49.80Q387.90-54.40 397.40-54.40L397.40-54.40Q408.20-54.40 413.85-48.65Q419.50-42.90 419.50-32.50L419.50-32.50L419.50-11.80Q419.50-9.90 420.15-9.15Q420.80-8.40 422.30-8.40L422.30-8.40L424.20-8.40L424.20 0Q423.70 0.10 422.60 0.20Q421.50 0.30 420.30 0.30L420.30 0.30Q416.90 0.30 414.45-0.80Q412.00-1.90 410.80-4.45Q409.60-7 409.60-11.30L409.60-11.30L410.70-10.80Q409.90-7.30 407.25-4.60Q404.60-1.90 400.55-0.35Q396.50 1.20 391.80 1.20ZM393.50-7.20L393.50-7.20Q398.30-7.20 401.70-9.05Q405.10-10.90 407.00-14.20Q408.90-17.50 408.90-21.70L408.90-21.70L408.90-25.10L393.30-22.10Q388.50-21.20 386.55-19.25Q384.60-17.30 384.60-14.30L384.60-14.30Q384.60-10.90 386.95-9.05Q389.30-7.20 393.50-7.20Z"/></symbol>
+<symbol id="m6" viewBox="0 0 6 6"><g fill="currentColor"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g></symbol>
+<symbol id="lk" viewBox="0 0 2576 469"><g transform="scale(78.1667)" style="fill:var(--sym,#C8F400)"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g><g fill="currentColor" fill-rule="evenodd"><path d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(582 0)" d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M1467 146H1492V275L1512 299H1568L1588 275V146H1613V286L1580 325H1500L1467 286Z"/><path d="M1696 146H1721V299H1813V325H1696Z"/><path d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/><path transform="translate(1070 0)" d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(1415 0)" d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path transform="translate(556 0)" d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/></g></symbol>
 </defs></svg>
 
 <header class="topbar"><a href="#inicio" aria-label="Circularia, ir al inicio"><svg viewBox="0 0 524.9 88" aria-hidden="true"><use href="#lk"/></svg></a><button type="button" id="tocBtn" aria-expanded="false" aria-controls="toc">Índice</button></header>
@@ -368,9 +383,9 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 2 · QUÉ ES -->
 <section class="s" id="que-es" data-toc="Qué es Circularia" aria-label="Qué es Circularia">
-  <div class="kick"><span><b>01</b>Circularia</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>01</b>Circularia</span></div>
   <div class="over">
-    <p class="big" style="margin-top:auto;margin-bottom:auto">Una plataforma tecnológica que <span class="d">mitiga, previene y disminuye</span> el impacto ambiental, social y económico a lo largo del ciclo de vida del producto.</p>
+    <p class="big" style="margin:0">Una plataforma tecnológica que <span class="d">mitiga, previene y disminuye</span> el impacto ambiental, social y económico a lo largo del ciclo de vida del producto.</p>
     <div class="cols rule" style="--c:3;padding-top:24px">
       <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Para</span><br>empresas productoras, partiendo por la moda y el sector textil.</p>
       <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Dónde</span><br>Chile y Latinoamérica, con su regulación y sus cadenas de abastecimiento.</p>
@@ -381,7 +396,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 3 · PROBLEMA: DATO -->
 <section class="s" id="problema" data-toc="El 80 % del impacto se define en el diseño" aria-label="El impacto se decide en el diseño">
-  <div class="kick"><span><b>02</b>Problema</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
     <div class="stat80">
       <div class="n">80%</div>
@@ -398,7 +413,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 4 · PROBLEMA: CUATRO FALLAS -->
 <section class="s" id="cuatro-problemas" data-toc="Lógicas lineales y poca información" aria-label="Cuatro problemas">
-  <div class="kick"><span><b>02</b>Problema</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
     <h2>Las empresas diseñan con lógicas <em>lineales</em> y poca información</h2>
     <div class="cols grow align" style="--c:4;margin-top:56px;align-content:start">
@@ -411,8 +426,8 @@ table.cmp{min-width:640px;font-size:16px}
 </section>
 
 <!-- 5 · ENUNCIADO -->
-<section class="s light sobre-blanco" id="enunciado" data-toc="El problema" aria-label="El problema">
-  <div class="kick"><span><b>02</b>Problema</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+<section class="s" id="enunciado" data-toc="El problema" aria-label="El problema">
+  <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
     <p class="quote">No existe una herramienta tecnológica que ayude a las empresas productoras a <mark>tomar mejores decisiones estratégicas</mark>: optimizar recursos, aumentar la rentabilidad, reducir costos y riesgos regulatorios y reputacionales. Es decir, a transitar <mark>desde el diseño</mark> hacia un modelo circular, eficiente y competitivo.</p>
   </div>
@@ -420,7 +435,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 6 · POR QUÉ AHORA -->
 <section class="s now" id="por-que-ahora" data-toc="Por qué ahora: un punto de inflexión" aria-label="Por qué ahora">
-  <div class="kick"><span><b>03</b>Por qué ahora</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>03</b>Por qué ahora</span></div>
   <div class="over">
     <h2>La industria textil enfrenta un <em>punto de inflexión</em></h2>
     <div class="cols" style="--c:3;--g:56px;margin-top:32px">
@@ -456,7 +471,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 7 · SOLUCIÓN -->
 <section class="s" id="solucion" data-toc="Solución: sostenibilidad al decidir" aria-label="Solución">
-  <div class="kick"><span><b>04</b>Solución</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>04</b>Solución</span></div>
   <div class="over">
     <div class="sol">
       <div>
@@ -481,7 +496,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 8 · PRODUCTO -->
 <section class="s" id="producto" data-toc="Producto: 9 ejes, 4 etapas" aria-label="Producto">
-  <div class="kick"><span><b>05</b>Producto</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>05</b>Producto</span></div>
   <div class="over">
     <div class="prod">
       <svg id="axes" viewBox="0 0 600 600" role="img" aria-label="Estructura de la evaluación: nueve ejes de impacto en tres dimensiones, medidos en cuatro etapas del ciclo de vida"></svg>
@@ -507,8 +522,8 @@ table.cmp{min-width:640px;font-size:16px}
 </section>
 
 <!-- 9 · BENEFICIOS -->
-<section class="s light sobre-blanco" id="beneficios" data-toc="Beneficios" aria-label="Beneficios">
-  <div class="kick"><span><b>05</b>Beneficios</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+<section class="s" id="beneficios" data-toc="Beneficios" aria-label="Beneficios">
+  <div class="kick"><span><b>05</b>Beneficios</span></div>
   <div class="over">
     <h2>Sostenibilidad que también es <em>negocio</em></h2>
     <div class="cols align" style="--c:4;--g:36px 40px;margin-top:44px">
@@ -526,7 +541,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 10 · MERCADO -->
 <section class="s" id="mercado" data-toc="Mercado" aria-label="Mercado">
-  <div class="kick"><span><b>06</b>Mercado</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>06</b>Mercado</span></div>
   <div class="over">
     <div class="mkt">
       <div class="nest" role="img" aria-label="Mercado total, disponible y alcanzable, uno dentro del otro"><div class="a">TAM</div><div class="b">SAM</div><div class="c">SOM</div></div>
@@ -544,8 +559,8 @@ table.cmp{min-width:640px;font-size:16px}
 </section>
 
 <!-- 11 · COMPETENCIA -->
-<section class="s light sobre-blanco" id="competencia" data-toc="Lo que nos diferencia" aria-label="Competencia">
-  <div class="kick"><span><b>07</b>Competencia</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+<section class="s" id="competencia" data-toc="Lo que nos diferencia" aria-label="Competencia">
+  <div class="kick"><span><b>07</b>Competencia</span></div>
   <div class="over">
     <h2>Lo que nos <em>diferencia</em></h2>
     <div class="cmp-wrap">
@@ -567,7 +582,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 12 · BENCHMARK -->
 <section class="s bm" id="competidores" data-toc="Competidores y sustitutos" aria-label="Mapeo de competidores y sustitutos">
-  <div class="kick"><span><b>07</b>Competidores y sustitutos</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>07</b>Competidores y sustitutos</span></div>
   <div class="over">
     <h2>Las herramientas existentes vienen, sobre todo, <em>del norte</em></h2>
   </div>
@@ -576,7 +591,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 14 · MODELO DE NEGOCIO -->
 <section class="s" id="modelo" data-toc="Modelo de negocio" aria-label="Modelo de negocio">
-  <div class="kick"><span><b>08</b>Modelo de negocio</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>08</b>Modelo de negocio</span></div>
   <div class="over">
     <h2>Software como servicio, con <em>ingresos recurrentes</em></h2>
     <p class="lead">Una suscripción por niveles es la base. Alrededor, servicios que acompañan la adopción y crecen con el volumen de productos de cada empresa.</p>
@@ -587,7 +602,7 @@ table.cmp{min-width:640px;font-size:16px}
       <div class="prob"><span class="i">Servicio</span><h3>Consultoría especializada</h3><p>Análisis de datos en profundidad y reportes de cumplimiento regulatorio.</p></div>
       <div class="prob"><span class="i">Extras</span><h3>Add-ons</h3><p>Escaneo de etiquetas y rediseño con IA a partir de una fotografía.</p></div>
     </div>
-    <div class="tbd" style="margin-top:auto"><ul style="grid-template-columns:1fr 1fr 1fr;gap:10px 32px">
+    <div class="tbd" style="margin-top:48px"><ul style="grid-template-columns:1fr 1fr 1fr;gap:10px 32px">
       <li>Precio de cada nivel de suscripción</li>
       <li>Disposición a pagar, según las entrevistas</li>
       <li>Costo de adquisición y valor por cliente</li>
@@ -596,10 +611,9 @@ table.cmp{min-width:640px;font-size:16px}
 </section>
 
 <!-- 14b · LEAN CANVAS -->
-<section class="s light sobre-blanco auto" id="lean-canvas" data-toc="Lean Canvas" aria-label="Lean Canvas">
-  <div class="kick"><span><b>08</b>Lean Canvas</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+<section class="s" id="lean-canvas" data-toc="Lean Canvas" aria-label="Lean Canvas">
+  <div class="kick"><span><b>08</b>Lean Canvas</span></div>
   <div class="over">
-    <h2>El modelo <em>completo</em>, en una página</h2>
     <div class="lc">
       <div class="lc-b" style="grid-area:soc"><h3>Socios clave</h3><ul>
         <li><b>Gremios:</b> Cámara de Comercio de Santiago, ASIPLA, Moda Chile, Chile Diseño y Federación del Calzado</li>
@@ -676,7 +690,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 13 · SALIDA AL MERCADO -->
 <section class="s" id="salida" data-toc="Salida al mercado" aria-label="Salida al mercado y escalamiento">
-  <div class="kick"><span><b>09</b>Salida al mercado</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>09</b>Salida al mercado</span></div>
   <div class="over">
     <h2>Empezamos por la moda y <em>escalamos</em> a otras industrias creativas</h2>
     <ol class="path" style="margin-top:56px">
@@ -701,7 +715,7 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 15 · FINANZAS E HITOS -->
 <section class="s" id="finanzas" data-toc="Finanzas e hitos" aria-label="Finanzas e hitos">
-  <div class="kick"><span><b>10</b>Finanzas e hitos</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>10</b>Finanzas e hitos</span></div>
   <div class="over">
     <h2>Dónde estamos y <em>hacia dónde vamos</em></h2>
     <div class="cols" style="--c:2;--g:72px;margin-top:52px">
@@ -726,11 +740,11 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 16 · EQUIPO -->
 <section class="s" id="equipo" data-toc="Equipo" aria-label="Equipo">
-  <div class="kick"><span><b>11</b>Equipo</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>11</b>Equipo</span></div>
   <div class="over">
     <p class="quote" style="font-size:38px;margin:0;max-width:1300px">Si repensamos la manera de producir desde nuestra realidad regional, transformamos la industria. Con un ejercicio responsable, ético y sostenible, <mark>Latinoamérica será el referente global de desarrollo.</mark></p>
     <div class="team">
-      <div><div class="ph" aria-hidden="true">N</div><span class="tag">Socia fundadora</span><h3>Natalia Yáñez G.</h3><p class="role muted">Diseñadora y académica</p></div>
+      <div><div class="ph ph-img"><img src="img/natalia.jpg" alt="Natalia Yáñez G." loading="lazy"></div><span class="tag">Socia fundadora</span><h3>Natalia Yáñez G.</h3><p class="role muted">Diseñadora y académica</p></div>
       <div><div class="ph" aria-hidden="true">J</div><span class="tag">Socia fundadora</span><h3>Javiera Alvear S.</h3><p class="role muted">Diseñadora y académica</p></div>
       <div><div class="ph" aria-hidden="true">C</div><span class="tag">Socia fundadora</span><h3>Clara Zucchino</h3><p class="role muted">Abogada</p></div>
       <div><div class="ph" aria-hidden="true">F</div><span class="tag" style="visibility:hidden" aria-hidden="true">Equipo</span><h3>Fabián Elgueta</h3><p class="role muted">Diseñador y desarrollador de producto</p></div>
@@ -740,10 +754,10 @@ table.cmp{min-width:640px;font-size:16px}
 
 <!-- 17 · RAÍCES -->
 <section class="s" id="raices" data-toc="Raíces en el Sur Global" aria-label="Raíces en el Sur Global">
-  <div class="kick"><span><b>11</b>Nuestra identidad</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>11</b>Nuestra identidad</span></div>
   <div class="over">
     <h2>Raíces en el <em>Sur Global</em></h2>
-    <div class="cols align" style="--c:3;--g:56px;--r:2;margin-top:auto;margin-bottom:auto">
+    <div class="cols align" style="--c:3;--g:56px;--r:2;margin-top:48px">
       <div class="root"><h3>Contexto latinoamericano</h3><p>Regulación local y regional, cadenas de abastecimiento propias y mercados emergentes con lógicas lineales distintas a las de Europa.</p></div>
       <div class="root"><h3>Sistemas vivos como referencia</h3><p>Un enfoque circular inspirado en los ecosistemas de la región: nada se pierde, todo se transforma.</p></div>
       <div class="root"><h3>Tecnología con propósito</h3><p>IA al servicio de decisiones humanas y sistémicas. No reemplaza el criterio: lo potencia y lo integra.</p></div>
@@ -754,10 +768,10 @@ table.cmp{min-width:640px;font-size:16px}
 <!-- 18 · SOLICITUD -->
 <section class="s ask" id="buscamos" data-toc="Lo que buscamos" aria-label="Lo que buscamos">
   <canvas data-field data-form="0" data-seed="7.4" aria-hidden="true" style="left:58%;width:42%"></canvas>
-  <div class="kick"><span><b>12</b>Lo que buscamos</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+  <div class="kick"><span><b>12</b>Lo que buscamos</span></div>
   <div class="over" style="max-width:820px">
     <h2>¿Incorporarías una herramienta como <em>Circularia</em> en tu empresa?</h2>
-    <div class="tbd" style="margin-top:auto"><ul>
+    <div class="tbd" style="margin-top:48px"><ul>
       <li>Monto que buscamos y tipo de apoyo: inversión, piloto o alianza</li>
       <li>Uso de los fondos: producto, IA, equipo, comercial</li>
       <li>Qué hitos se logran con ese monto y en qué plazo</li>
@@ -777,8 +791,8 @@ table.cmp{min-width:640px;font-size:16px}
 </section>
 
 <!-- 20 · FUENTES -->
-<section class="s light sobre-blanco" id="fuentes" data-toc="Fuentes" aria-label="Fuentes">
-  <div class="kick"><span><b>Anexo</b>Fuentes</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#m6"/></svg></div>
+<section class="s" id="fuentes" data-toc="Fuentes" aria-label="Fuentes">
+  <div class="kick"><span><b>Anexo</b>Fuentes</span></div>
   <div class="over">
     <h2 style="font-size:44px;margin-bottom:36px">Fuentes</h2>
     <ul class="refs">
@@ -811,13 +825,13 @@ table.cmp{min-width:640px;font-size:16px}
     const col={a:'var(--dim-ambiental)',e:'var(--dim-economico)',s:'var(--dim-social)'};
     const st=['Diseño','Producción','Consumo','Posconsumo'], cx=300, cy=300;
     let h='';
-    st.forEach((s,k)=>{ const r=70+k*52;       h+=`<rect x="${cx-r}" y="${cy-r}" width="${2*r}" height="${2*r}" rx="${(k/3)*r}" fill="none" stroke="rgba(221,228,223,.22)" stroke-width="1"/>`;
-      h+=`<text x="${cx+4}" y="${cy-r+16}" font-family="Geist Mono, monospace" font-size="12" fill="rgba(221,228,223,.65)">${s.toUpperCase()}</text>`; });
+    st.forEach((s,k)=>{ const r=70+k*52;       h+=`<rect x="${cx-r}" y="${cy-r}" width="${2*r}" height="${2*r}" rx="${(k/3)*r}" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1"/>`;
+      h+=`<text x="${cx+4}" y="${cy-r+16}" font-family="Bai Jamjuree, sans-serif" font-size="12" fill="rgba(255,255,255,.65)">${s.toUpperCase()}</text>`; });
     ax.forEach(([l,d],k)=>{ const a=-Math.PI/2+k*2*Math.PI/9, x1=cx+Math.cos(a)*40, y1=cy+Math.sin(a)*40, x2=cx+Math.cos(a)*226, y2=cy+Math.sin(a)*226;
       const lx=cx+Math.cos(a)*252, ly=cy+Math.sin(a)*252, anc=Math.abs(Math.cos(a))<.2?'middle':(Math.cos(a)>0?'start':'end');
       h+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col[d]}" stroke-width="2"/><rect x="${x2-5}" y="${y2-5}" width="10" height="10" fill="${col[d]}"/>`;
-      h+=`<text x="${lx}" y="${ly+5}" text-anchor="${anc}" font-family="Geist, sans-serif" font-size="19" fill="#F6F8F6">${l}</text>`; });
-    h+=`<use href="#m6" x="${cx-22}" y="${cy-22}" width="44" height="44" color="#00ED88"/>`;
+      h+=`<text x="${lx}" y="${ly+5}" text-anchor="${anc}" font-family="Bai Jamjuree, sans-serif" font-size="19" fill="#FFFFFF">${l}</text>`; });
+    h+=`<use href="#m6" x="${cx-22}" y="${cy-22}" width="44" height="44" color="#C8F400"/>`;
     svg.setAttribute('viewBox','-120 -10 840 620'); svg.innerHTML=h;
   })();
 
@@ -892,7 +906,8 @@ table.cmp{min-width:640px;font-size:16px}
   const seen=new Set();
   const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target)));
   fields.forEach(c=>{ io.observe(c); if(M) Materia.follow(c.parentNode,c,calm?()=>draw(c):null); });
-  function draw(c,t){ if(!M) return; Materia.paint(c,'FIELD',t??(8+performance.now()/1000),{cell:c.closest('.ask')?18:24,form:+c.dataset.form,seed:+c.dataset.seed,cap:5e5}); }
+  const SEQ_PITCH=['#000000','#161616','#3A3A3A','#6F7D22','#A2CC00','#C8F400','#FAFF22'];
+  function draw(c,t){ if(!M) return; Materia.paint(c,'FIELD',t??(8+performance.now()/1000),{cell:c.closest('.ask')?18:24,form:+c.dataset.form,seed:+c.dataset.seed,cap:5e5,seq:SEQ_PITCH,ink:[0,0,0],inkset:1}); }
   function paintAll(){ fields.forEach(c=>draw(c)); }
   let last=0;
   function loop(now){ requestAnimationFrame(loop); if(document.hidden||now-last<30) return; last=now; seen.forEach(c=>draw(c,8+now/1000)); }

@@ -12,7 +12,9 @@ float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*ns(p);p=p*2.03+7.1;a
 vec3 ramp(float v){v=clamp(v,0.,.9999)*6.;vec3 c=S[0];for(int i=0;i<6;i++)c=mix(c,S[i+1],clamp(v-float(i),0.,1.));return c;}
 /* rastro del puntero: x, y (0 a 1) y fuerza */
 float trail(vec2 u,float r){float s=0.;vec2 a=vec2(R.x/R.y,1.);for(int i=0;i<10;i++){vec2 d=(u-P[i].xy)*a;s+=P[i].z*exp(-dot(d,d)/(r*r));}return s;}
-const vec3 INK=vec3(.0275,.039,.035);
+uniform vec3 ink;uniform float inkset;
+#define INK mix(vec3(.0275,.039,.035),ink,inkset)
+
 `;
 const FRAG={
 /* cell: lado del píxel. form: 0 masa libre, 1 comparación izquierda a derecha, 2 portada con texto abajo a la izquierda */
@@ -104,8 +106,8 @@ function paint(c,n,t,o={}){const W=c.clientWidth,H=c.clientHeight;if(!W||!H)retu
  if(c.width!==w||c.height!==h){c.width=w;c.height=h}const x=c.getContext('2d');
  if(!gl||gl.isContextLost()){const g=x.createLinearGradient(0,h,w,0);['#070A09','#0B5468','#0AA99B','#9BE03C'].forEach((s,i)=>g.addColorStop(i/3,s));x.fillStyle=g;x.fillRect(0,0,w,h);return}
  if(glc.width<w||glc.height<h){glc.width=Math.max(glc.width,w);glc.height=Math.max(glc.height,h)}
- const p=program(n);gl.useProgram(p.p);gl.viewport(0,0,w,h);gl.uniform2f(p.u('R'),w,h);gl.uniform1f(p.u('T'),t);gl.uniform3fv(p.u('S[0]'),SEQF);gl.uniform3fv(p.u('P[0]'),c._trail?c._trail():none);
- for(const[q,v]of Object.entries(o)){if(q==='src'||q==='cap')continue;if(q==='bars')gl.uniform1fv(p.u('bars[0]'),v);else if(Array.isArray(v))gl['uniform'+v.length+'fv'](p.u(q),v);else gl.uniform1f(p.u(q),q==='cell'?v*k:v)}
+ const p=program(n);gl.useProgram(p.p);gl.viewport(0,0,w,h);gl.uniform2f(p.u('R'),w,h);gl.uniform1f(p.u('T'),t);gl.uniform3fv(p.u('S[0]'),o.seq?o.seq.flatMap(rgb):SEQF);gl.uniform3fv(p.u('P[0]'),c._trail?c._trail():none);
+ for(const[q,v]of Object.entries(o)){if(q==='src'||q==='cap'||q==='seq')continue;if(q==='bars')gl.uniform1fv(p.u('bars[0]'),v);else if(Array.isArray(v))gl['uniform'+v.length+'fv'](p.u(q),v);else gl.uniform1f(p.u(q),q==='cell'?v*k:v)}
  if(o.src)texture(o.src);gl.drawArrays(gl.TRIANGLES,0,3);x.drawImage(glc,0,glc.height-h,w,h,0,0,w,h)}
 
 /* guarda los últimos puntos del puntero sobre el área y los deja apagarse */
