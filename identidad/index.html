@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Identidad visual Circularia</title>
-<meta name="claude:search" content="Presentación de la identidad visual de Circularia, plataforma tecnológica para productos de moda. Muestra el símbolo, tres territorios visuales, color, tipografía, cuatro familias de visualización de datos y aplicaciones, sobre fondo negro con campos de píxeles de color que reaccionan al puntero. Permite cambiar el tamaño del píxel, mover propiedades del vidrio estriado, probar una foto propia y comparar huellas de producto. Manual de marca, brand book, guía de estilo.">
+<meta name="claude:search" content="Presentación de la identidad visual de Circularia, plataforma tecnológica para productos de moda. Muestra el símbolo de píxeles, tres territorios visuales, la paleta negro, lime y amarillo, la tipografía Scope y Bai Jamjuree, cuatro familias de visualización de datos y aplicaciones, sobre fondo negro con campos de píxeles de color que reaccionan al puntero. Permite cambiar el tamaño del píxel, mover propiedades del vidrio estriado, probar una foto propia y comparar huellas de producto. Manual de marca, brand book, guía de estilo.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=STIX+Two+Text:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--carbon:#070A09;--graphite:#151A18;--line:#2B322F;--mineral:#DDE4DF;--mut:#9DA8A2;--white:#F6F8F6;--green:#00ED88;--acid:#B8F229;--deep:#003F31;
+:root{color-scheme:dark;--carbon:#000000;--graphite:#141414;--line:#262626;--mineral:#B8B8B8;--mut:#8C8C8C;--white:#FFFFFF;--green:#C8F400;--acid:#FAFF22;--deep:#1C2200;--gray:#A6A6A6;--sym-bg:#CECECE;
 --env:#0AA3C2;--eco:#B58E00;--soc:#8F6BF2;--risk:#FF8A3D;--crit:#FF4D7A;
---sans:'Geist','Helvetica Neue',Arial,sans-serif;--serif:'STIX Two Text','Times New Roman',serif;--mono:'Geist Mono',ui-monospace,Menlo,monospace}
+--sans:'Bai Jamjuree','Helvetica Neue',Arial,sans-serif;--serif:var(--sans);--mono:var(--sans)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
 body{margin:0;background:var(--carbon);color:var(--white);font:16px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -26,7 +26,7 @@ a{color:inherit}
 .band{padding:clamp(72px,9vw,136px) max(5vw,16px)}
 .in{max-width:1320px;margin:auto}
 .head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(36px,5vw,72px)}
-.white{background:var(--white);color:var(--carbon);--line:#C9D0CB;--mut:#56605B}.white p{color:#2C3431}
+.white{background:var(--white);color:var(--carbon);--line:#D9D9D9;--mut:#5C5C5C}.white p{color:#2B2B2B}
 .graph{background:var(--graphite)}
 
 /* portada */
@@ -41,7 +41,7 @@ a{color:inherit}
 .hero .foot p{max-width:34ch;font-size:17px;color:var(--white)}
 
 /* simbolo */
-.cuts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-bottom:2px}
+.cuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-bottom:2px}
 .cuts div{padding:22px 0 26px;border-right:1px solid var(--line);text-align:center}.cuts div:last-child{border:0}
 .cuts svg{width:62%;margin:0 auto 16px;overflow:visible}
 .marks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
@@ -61,8 +61,8 @@ figcaption{padding:14px 20px 0 0;color:var(--mineral)}figcaption b{display:block
 .ctl output{font:15px var(--mono);color:var(--green)}
 .ctl p{font-size:15px;color:var(--mut)}
 input[type=range]{appearance:none;width:100%;height:44px;background:none;margin:0;cursor:pointer}
-input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--green) var(--v,50%),#3a433f var(--v,50%))}
-input[type=range]::-moz-range-track{height:2px;background:#3a433f}input[type=range]::-moz-range-progress{height:2px;background:var(--green)}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--green) var(--v,50%),#333333 var(--v,50%))}
+input[type=range]::-moz-range-track{height:2px;background:#333333}input[type=range]::-moz-range-progress{height:2px;background:var(--green)}
 input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;margin-top:-9px;border-radius:50%;background:var(--white);border:0}
 input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--white);border:0}
 
@@ -79,13 +79,13 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .tband{padding-block:clamp(40px,5vw,72px)}
 
 .px{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:15px}.px label{flex:none}.px output{font:14px var(--mono);color:var(--mut);width:52px;text-align:right;white-space:nowrap}
-.file{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #7C8781;font-weight:500;font-size:15px;cursor:pointer}.file:hover{border-color:var(--carbon)}.file:focus-within{outline:2px solid var(--carbon);outline-offset:3px}.file input{position:absolute;opacity:0;width:1px;height:1px}
+.file{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #808080;font-weight:500;font-size:15px;cursor:pointer}.file:hover{border-color:var(--carbon)}.file:focus-within{outline:2px solid var(--carbon);outline-offset:3px}.file input{position:absolute;opacity:0;width:1px;height:1px}
 .pass{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
 .pass .l{position:relative;overflow:hidden}.pass .l canvas{position:absolute;inset:0;width:100%;height:100%}
 .pass .r{background:var(--white);color:var(--carbon);padding:clamp(18px,4.4cqw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
-.pass .r .mono{color:#56605B}
+.pass .r .mono{color:#5C5C5C}
 .pass .n{font-size:clamp(28px,6cqw,54px);line-height:1;letter-spacing:-.04em;font-weight:500}
-dl.kv{font-size:15px}dl.kv div{display:flex;justify-content:space-between;gap:14px;border-top:1px solid #C9D0CB;padding:9px 0}dl.kv dd{font-family:var(--mono);font-size:14px;text-align:right}
+dl.kv{font-size:15px}dl.kv div{display:flex;justify-content:space-between;gap:14px;border-top:1px solid #D9D9D9;padding:9px 0}dl.kv dd{font-family:var(--mono);font-size:14px;text-align:right}
 
 .dash{position:absolute;inset:0;background:var(--carbon);display:grid;grid-template-rows:auto 1fr auto;padding:clamp(18px,4cqw,38px);gap:20px}
 .dash .big{font-size:clamp(52px,15cqw,132px);line-height:.85;letter-spacing:-.06em;font-weight:500;white-space:nowrap}
@@ -98,8 +98,8 @@ dl.kv{font-size:15px}dl.kv div{display:flex;justify-content:space-between;gap:14
 .spread p{font:16px/1.42 var(--serif);color:var(--carbon);padding-right:clamp(16px,3cqw,30px)}
 
 /* color */
-.sw{display:grid;grid-template-columns:2.7fr 1.5fr 1.2fr 1.6fr 1.5fr 1fr 1.2fr;gap:0}
-.sw div{height:clamp(220px,26vw,360px);padding:16px;display:flex;flex-direction:column;justify-content:space-between;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.sw{display:grid;grid-template-columns:2.4fr 2fr 1.6fr 1.4fr .9fr 1.1fr;gap:10px}
+.sw div{height:clamp(220px,26vw,360px);padding:16px;border-radius:16px;display:flex;flex-direction:column;justify-content:space-between;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
 .sw .mono{color:inherit}.sw b{font-weight:500;font-size:17px}
 .dpal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(24px,5vw,72px);margin-top:72px}
 .ramp{display:flex;margin:16px 0 8px}.ramp i{flex:1;height:64px}
@@ -146,13 +146,13 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 .ui .g{background:var(--carbon);display:grid;place-items:center;padding:20px}
 .ui .g svg{width:100%;max-width:600px}
 .tag,.card,.rep{position:relative;height:clamp(420px,44vw,580px);overflow:hidden;display:grid;place-items:center}
-.tag{grid-column:span 4;background:#C9D0CB}.card{grid-column:span 4;background:var(--deep)}.rep{grid-column:span 4;background:#E7ECE8}
-.tag .o{width:min(56%,220px);aspect-ratio:.5;background:var(--carbon);color:var(--white);padding:18px;display:flex;flex-direction:column;justify-content:space-between;position:relative;box-shadow:18px 26px 40px #07130e55}
-.tag .o:before{content:"";width:13px;height:13px;border-radius:50%;background:#C9D0CB;position:absolute;left:50%;margin-left:-6px;top:14px}
+.tag{grid-column:span 4;background:#D9D9D9}.card{grid-column:span 4;background:var(--deep)}.rep{grid-column:span 4;background:#EDEDED}
+.tag .o{width:min(56%,220px);aspect-ratio:.5;background:var(--carbon);color:var(--white);padding:18px;display:flex;flex-direction:column;justify-content:space-between;position:relative;box-shadow:18px 26px 40px #00000055}
+.tag .o:before{content:"";width:13px;height:13px;border-radius:50%;background:#D9D9D9;position:absolute;left:50%;margin-left:-6px;top:14px}
 .tag .o:after{content:"";position:absolute;left:50%;bottom:calc(100% - 20px);width:1.5px;height:400px;background:var(--carbon)}
 .card .o{width:min(80%,340px);aspect-ratio:1.65;padding:22px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:14px 22px 40px #0006}
 .card .stack{display:grid;gap:22px;justify-items:center;width:100%}
-.rep .o{width:min(66%,290px);aspect-ratio:.72;background:#fff;color:var(--carbon);position:relative;overflow:hidden;box-shadow:18px 26px 44px #07130e44}
+.rep .o{width:min(66%,290px);aspect-ratio:.72;background:#fff;color:var(--carbon);position:relative;overflow:hidden;box-shadow:18px 26px 44px #00000044}
 .rep canvas{position:absolute;inset:47% 0 0;width:100%;height:53%}
 .poster canvas,.hero canvas,.marks canvas,.app canvas{touch-action:pan-y}
 
@@ -178,16 +178,16 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="m6" viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M0.00 0.00L100.00 0.00L100.00 0.00L100.00 100.00L100.00 100.00L0.00 100.00L0.00 100.00L0.00 0.00L0.00 0.00ZM33.33 2.03L89.95 16.57A11.14 11.14 0 0 1 97.97 30.13L83.43 86.75A11.14 11.14 0 0 1 69.87 94.77L13.25 80.23A11.14 11.14 0 0 1 5.23 66.67L19.77 10.05A11.14 11.14 0 0 1 33.33 2.03ZM54.05 10.72L83.21 26.75A15.39 15.39 0 0 1 89.28 47.65L73.25 76.81A15.39 15.39 0 0 1 52.35 82.88L23.19 66.85A15.39 15.39 0 0 1 17.12 45.95L33.15 16.79A15.39 15.39 0 0 1 54.05 10.72ZM65.41 22.09L77.20 33.16A16.02 16.02 0 0 1 77.91 55.81L66.84 67.60A16.02 16.02 0 0 1 44.19 68.31L32.40 57.24A16.02 16.02 0 0 1 31.69 34.59L42.76 22.80A16.02 16.02 0 0 1 65.41 22.09ZM68.86 32.51L71.74 37.05A13.77 13.77 0 0 1 67.49 56.06L62.95 58.94A13.77 13.77 0 0 1 43.94 54.69L41.06 50.15A13.77 13.77 0 0 1 45.31 31.14L49.85 28.26A13.77 13.77 0 0 1 68.86 32.51ZM66.56 39.22L66.56 39.22A9.00 9.00 0 0 1 60.78 50.56L60.78 50.56A9.00 9.00 0 0 1 49.44 44.78L49.44 44.78A9.00 9.00 0 0 1 55.22 33.44L55.22 33.44A9.00 9.00 0 0 1 66.56 39.22Z"/></symbol>
-<symbol id="m4" viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M0.00 0.00L100.00 0.00L100.00 0.00L100.00 100.00L100.00 100.00L0.00 100.00L0.00 100.00L0.00 0.00L0.00 0.00ZM46.14 5.29L86.23 21.49A15.35 15.35 0 0 1 94.71 41.47L78.51 81.56A15.35 15.35 0 0 1 58.53 90.04L18.44 73.85A15.35 15.35 0 0 1 9.96 53.86L26.15 13.77A15.35 15.35 0 0 1 46.14 5.29ZM66.97 22.70L76.86 32.25A17.95 17.95 0 0 1 77.30 57.63L67.75 67.53A17.95 17.95 0 0 1 42.37 67.97L32.47 58.42A17.95 17.95 0 0 1 32.03 33.03L41.58 23.14A17.95 17.95 0 0 1 66.97 22.70ZM68.88 37.71L68.88 37.71A13.00 13.00 0 0 1 62.29 54.88L62.29 54.88A13.00 13.00 0 0 1 45.12 48.29L45.12 48.29A13.00 13.00 0 0 1 51.71 31.12L51.71 31.12A13.00 13.00 0 0 1 68.88 37.71Z"/></symbol>
-<symbol id="wd" viewBox="0 -82 425.9 88"><path fill="currentColor" d="M36.80 1.60L36.80 1.60Q27.20 1.60 19.90-2.85Q12.60-7.30 8.50-15.60Q4.40-23.90 4.40-35.40L4.40-35.40Q4.40-46.80 8.45-55.15Q12.50-63.50 19.80-68.05Q27.10-72.60 36.90-72.60L36.90-72.60Q50.10-72.60 57.40-66Q64.70-59.40 66.90-47.70L66.90-47.70L55.60-47.10Q54.20-54.40 49.60-58.55Q45-62.70 36.90-62.70L36.90-62.70Q30.40-62.70 25.65-59.40Q20.90-56.10 18.25-50Q15.60-43.90 15.60-35.40L15.60-35.40Q15.60-26.90 18.25-20.80Q20.90-14.70 25.70-11.50Q30.50-8.30 36.80-8.30L36.80-8.30Q45.40-8.30 50.15-12.85Q54.90-17.40 56.10-25.40L56.10-25.40L67.40-24.80Q66.10-16.70 62.20-10.80Q58.30-4.90 51.90-1.65Q45.50 1.60 36.80 1.60ZM85.90 0L75.30 0L75.30-53.20L85.90-53.20L85.90 0ZM74.35 -72.5h12.51v12.51h-12.51ZM108 0L97.40 0L97.40-53.20L107.10-53.20L107.50-39.10L106.60-39.40Q107.70-46.60 111.05-49.90Q114.40-53.20 120.10-53.20L120.10-53.20L125.20-53.20L125.20-43.70L120.10-43.70Q116.10-43.70 113.40-42.40Q110.70-41.10 109.35-38.40Q108-35.70 108-31.40L108-31.40L108 0ZM155.20 1.20L155.20 1.20Q147.60 1.20 141.90-2.20Q136.20-5.60 133.10-11.90Q130-18.20 130-26.60L130-26.60Q130-35 133.10-41.25Q136.20-47.50 141.90-50.95Q147.60-54.40 155.20-54.40L155.20-54.40Q161.70-54.40 166.75-52.15Q171.80-49.90 174.95-45.60Q178.10-41.30 179-35.10L179-35.10L167.90-34.50Q167.10-39.70 163.70-42.45Q160.30-45.20 155.20-45.20L155.20-45.20Q148.50-45.20 144.75-40.25Q141-35.30 141-26.60L141-26.60Q141-17.90 144.75-12.95Q148.50-8 155.20-8L155.20-8Q160.30-8 163.70-10.85Q167.10-13.70 167.90-19.50L167.90-19.50L179-18.90Q178.10-12.80 174.95-8.30Q171.80-3.80 166.75-1.30Q161.70 1.20 155.20 1.20ZM203.60 1.20L203.60 1.20Q195.60 1.20 190.85-4.15Q186.10-9.50 186.10-19L186.10-19L186.10-53.20L196.70-53.20L196.70-21.70Q196.70-14.50 199.20-11.10Q201.70-7.70 206.80-7.70L206.80-7.70Q212.60-7.70 215.85-11.45Q219.10-15.20 219.10-22L219.10-22L219.10-53.20L229.70-53.20L229.70 0L219.80 0L219.60-13.90L221.10-13.30Q219.70-6.30 215.20-2.55Q210.70 1.20 203.60 1.20ZM259.70 0L252.80 0Q247.60 0 244.40-2.70Q241.20-5.40 241.20-11.30L241.20-11.30L241.20-71L251.80-71L251.80-12.30Q251.80-10.50 252.75-9.60Q253.70-8.70 255.50-8.70L255.50-8.70L259.70-8.70L259.70 0ZM280.80 1.20L280.80 1.20Q272.50 1.20 267.55-2.60Q262.60-6.40 262.60-13.30L262.60-13.30Q262.60-20.20 266.75-24.05Q270.90-27.90 279.60-29.60L279.60-29.60L297.90-33.10Q297.90-39.30 295.00-42.35Q292.10-45.40 286.40-45.40L286.40-45.40Q281.30-45.40 278.40-43.15Q275.50-40.90 274.40-36.50L274.40-36.50L263.50-37.20Q265.00-45.20 270.95-49.80Q276.90-54.40 286.40-54.40L286.40-54.40Q297.20-54.40 302.85-48.65Q308.50-42.90 308.50-32.50L308.50-32.50L308.50-11.80Q308.50-9.90 309.15-9.15Q309.80-8.40 311.30-8.40L311.30-8.40L313.20-8.40L313.20 0Q312.70 0.10 311.60 0.20Q310.50 0.30 309.30 0.30L309.30 0.30Q305.90 0.30 303.45-0.80Q301.00-1.90 299.80-4.45Q298.60-7 298.60-11.30L298.60-11.30L299.70-10.80Q298.90-7.30 296.25-4.60Q293.60-1.90 289.55-0.35Q285.50 1.20 280.80 1.20ZM282.50-7.20L282.50-7.20Q287.30-7.20 290.70-9.05Q294.10-10.90 296.00-14.20Q297.90-17.50 297.90-21.70L297.90-21.70L297.90-25.10L282.30-22.10Q277.50-21.20 275.55-19.25Q273.60-17.30 273.60-14.30L273.60-14.30Q273.60-10.90 275.95-9.05Q278.30-7.20 282.50-7.20ZM329.50 0L318.90 0L318.90-53.20L328.60-53.20L329.00-39.10L328.10-39.40Q329.20-46.60 332.55-49.90Q335.90-53.20 341.60-53.20L341.60-53.20L346.70-53.20L346.70-43.70L341.60-43.70Q337.60-43.70 334.90-42.40Q332.20-41.10 330.85-38.40Q329.50-35.70 329.50-31.40L329.50-31.40L329.50 0ZM365.40 0L354.80 0L354.80-53.20L365.40-53.20L365.40 0ZM353.35 -66.25a6.75 6.75 0 1 0 13.51 0a6.75 6.75 0 1 0 -13.51 0ZM391.80 1.20L391.80 1.20Q383.50 1.20 378.55-2.60Q373.60-6.40 373.60-13.30L373.60-13.30Q373.60-20.20 377.75-24.05Q381.90-27.90 390.60-29.60L390.60-29.60L408.90-33.10Q408.90-39.30 406.00-42.35Q403.10-45.40 397.40-45.40L397.40-45.40Q392.30-45.40 389.40-43.15Q386.50-40.90 385.40-36.50L385.40-36.50L374.50-37.20Q376.00-45.20 381.95-49.80Q387.90-54.40 397.40-54.40L397.40-54.40Q408.20-54.40 413.85-48.65Q419.50-42.90 419.50-32.50L419.50-32.50L419.50-11.80Q419.50-9.90 420.15-9.15Q420.80-8.40 422.30-8.40L422.30-8.40L424.20-8.40L424.20 0Q423.70 0.10 422.60 0.20Q421.50 0.30 420.30 0.30L420.30 0.30Q416.90 0.30 414.45-0.80Q412.00-1.90 410.80-4.45Q409.60-7 409.60-11.30L409.60-11.30L410.70-10.80Q409.90-7.30 407.25-4.60Q404.60-1.90 400.55-0.35Q396.50 1.20 391.80 1.20ZM393.50-7.20L393.50-7.20Q398.30-7.20 401.70-9.05Q405.10-10.90 407.00-14.20Q408.90-17.50 408.90-21.70L408.90-21.70L408.90-25.10L393.30-22.10Q388.50-21.20 386.55-19.25Q384.60-17.30 384.60-14.30L384.60-14.30Q384.60-10.90 386.95-9.05Q389.30-7.20 393.50-7.20Z"/></symbol>
-<symbol id="lk" viewBox="0 -82 524.9 88"><path fill="currentColor" fill-rule="evenodd" transform="translate(2 -76) scale(.77)" d="M0.00 0.00L100.00 0.00L100.00 0.00L100.00 100.00L100.00 100.00L0.00 100.00L0.00 100.00L0.00 0.00L0.00 0.00ZM33.33 2.03L89.95 16.57A11.14 11.14 0 0 1 97.97 30.13L83.43 86.75A11.14 11.14 0 0 1 69.87 94.77L13.25 80.23A11.14 11.14 0 0 1 5.23 66.67L19.77 10.05A11.14 11.14 0 0 1 33.33 2.03ZM54.05 10.72L83.21 26.75A15.39 15.39 0 0 1 89.28 47.65L73.25 76.81A15.39 15.39 0 0 1 52.35 82.88L23.19 66.85A15.39 15.39 0 0 1 17.12 45.95L33.15 16.79A15.39 15.39 0 0 1 54.05 10.72ZM65.41 22.09L77.20 33.16A16.02 16.02 0 0 1 77.91 55.81L66.84 67.60A16.02 16.02 0 0 1 44.19 68.31L32.40 57.24A16.02 16.02 0 0 1 31.69 34.59L42.76 22.80A16.02 16.02 0 0 1 65.41 22.09ZM68.86 32.51L71.74 37.05A13.77 13.77 0 0 1 67.49 56.06L62.95 58.94A13.77 13.77 0 0 1 43.94 54.69L41.06 50.15A13.77 13.77 0 0 1 45.31 31.14L49.85 28.26A13.77 13.77 0 0 1 68.86 32.51ZM66.56 39.22L66.56 39.22A9.00 9.00 0 0 1 60.78 50.56L60.78 50.56A9.00 9.00 0 0 1 49.44 44.78L49.44 44.78A9.00 9.00 0 0 1 55.22 33.44L55.22 33.44A9.00 9.00 0 0 1 66.56 39.22Z"/><path fill="currentColor" transform="translate(98 0)" d="M36.80 1.60L36.80 1.60Q27.20 1.60 19.90-2.85Q12.60-7.30 8.50-15.60Q4.40-23.90 4.40-35.40L4.40-35.40Q4.40-46.80 8.45-55.15Q12.50-63.50 19.80-68.05Q27.10-72.60 36.90-72.60L36.90-72.60Q50.10-72.60 57.40-66Q64.70-59.40 66.90-47.70L66.90-47.70L55.60-47.10Q54.20-54.40 49.60-58.55Q45-62.70 36.90-62.70L36.90-62.70Q30.40-62.70 25.65-59.40Q20.90-56.10 18.25-50Q15.60-43.90 15.60-35.40L15.60-35.40Q15.60-26.90 18.25-20.80Q20.90-14.70 25.70-11.50Q30.50-8.30 36.80-8.30L36.80-8.30Q45.40-8.30 50.15-12.85Q54.90-17.40 56.10-25.40L56.10-25.40L67.40-24.80Q66.10-16.70 62.20-10.80Q58.30-4.90 51.90-1.65Q45.50 1.60 36.80 1.60ZM85.90 0L75.30 0L75.30-53.20L85.90-53.20L85.90 0ZM74.35 -72.5h12.51v12.51h-12.51ZM108 0L97.40 0L97.40-53.20L107.10-53.20L107.50-39.10L106.60-39.40Q107.70-46.60 111.05-49.90Q114.40-53.20 120.10-53.20L120.10-53.20L125.20-53.20L125.20-43.70L120.10-43.70Q116.10-43.70 113.40-42.40Q110.70-41.10 109.35-38.40Q108-35.70 108-31.40L108-31.40L108 0ZM155.20 1.20L155.20 1.20Q147.60 1.20 141.90-2.20Q136.20-5.60 133.10-11.90Q130-18.20 130-26.60L130-26.60Q130-35 133.10-41.25Q136.20-47.50 141.90-50.95Q147.60-54.40 155.20-54.40L155.20-54.40Q161.70-54.40 166.75-52.15Q171.80-49.90 174.95-45.60Q178.10-41.30 179-35.10L179-35.10L167.90-34.50Q167.10-39.70 163.70-42.45Q160.30-45.20 155.20-45.20L155.20-45.20Q148.50-45.20 144.75-40.25Q141-35.30 141-26.60L141-26.60Q141-17.90 144.75-12.95Q148.50-8 155.20-8L155.20-8Q160.30-8 163.70-10.85Q167.10-13.70 167.90-19.50L167.90-19.50L179-18.90Q178.10-12.80 174.95-8.30Q171.80-3.80 166.75-1.30Q161.70 1.20 155.20 1.20ZM203.60 1.20L203.60 1.20Q195.60 1.20 190.85-4.15Q186.10-9.50 186.10-19L186.10-19L186.10-53.20L196.70-53.20L196.70-21.70Q196.70-14.50 199.20-11.10Q201.70-7.70 206.80-7.70L206.80-7.70Q212.60-7.70 215.85-11.45Q219.10-15.20 219.10-22L219.10-22L219.10-53.20L229.70-53.20L229.70 0L219.80 0L219.60-13.90L221.10-13.30Q219.70-6.30 215.20-2.55Q210.70 1.20 203.60 1.20ZM259.70 0L252.80 0Q247.60 0 244.40-2.70Q241.20-5.40 241.20-11.30L241.20-11.30L241.20-71L251.80-71L251.80-12.30Q251.80-10.50 252.75-9.60Q253.70-8.70 255.50-8.70L255.50-8.70L259.70-8.70L259.70 0ZM280.80 1.20L280.80 1.20Q272.50 1.20 267.55-2.60Q262.60-6.40 262.60-13.30L262.60-13.30Q262.60-20.20 266.75-24.05Q270.90-27.90 279.60-29.60L279.60-29.60L297.90-33.10Q297.90-39.30 295.00-42.35Q292.10-45.40 286.40-45.40L286.40-45.40Q281.30-45.40 278.40-43.15Q275.50-40.90 274.40-36.50L274.40-36.50L263.50-37.20Q265.00-45.20 270.95-49.80Q276.90-54.40 286.40-54.40L286.40-54.40Q297.20-54.40 302.85-48.65Q308.50-42.90 308.50-32.50L308.50-32.50L308.50-11.80Q308.50-9.90 309.15-9.15Q309.80-8.40 311.30-8.40L311.30-8.40L313.20-8.40L313.20 0Q312.70 0.10 311.60 0.20Q310.50 0.30 309.30 0.30L309.30 0.30Q305.90 0.30 303.45-0.80Q301.00-1.90 299.80-4.45Q298.60-7 298.60-11.30L298.60-11.30L299.70-10.80Q298.90-7.30 296.25-4.60Q293.60-1.90 289.55-0.35Q285.50 1.20 280.80 1.20ZM282.50-7.20L282.50-7.20Q287.30-7.20 290.70-9.05Q294.10-10.90 296.00-14.20Q297.90-17.50 297.90-21.70L297.90-21.70L297.90-25.10L282.30-22.10Q277.50-21.20 275.55-19.25Q273.60-17.30 273.60-14.30L273.60-14.30Q273.60-10.90 275.95-9.05Q278.30-7.20 282.50-7.20ZM329.50 0L318.90 0L318.90-53.20L328.60-53.20L329.00-39.10L328.10-39.40Q329.20-46.60 332.55-49.90Q335.90-53.20 341.60-53.20L341.60-53.20L346.70-53.20L346.70-43.70L341.60-43.70Q337.60-43.70 334.90-42.40Q332.20-41.10 330.85-38.40Q329.50-35.70 329.50-31.40L329.50-31.40L329.50 0ZM365.40 0L354.80 0L354.80-53.20L365.40-53.20L365.40 0ZM353.35 -66.25a6.75 6.75 0 1 0 13.51 0a6.75 6.75 0 1 0 -13.51 0ZM391.80 1.20L391.80 1.20Q383.50 1.20 378.55-2.60Q373.60-6.40 373.60-13.30L373.60-13.30Q373.60-20.20 377.75-24.05Q381.90-27.90 390.60-29.60L390.60-29.60L408.90-33.10Q408.90-39.30 406.00-42.35Q403.10-45.40 397.40-45.40L397.40-45.40Q392.30-45.40 389.40-43.15Q386.50-40.90 385.40-36.50L385.40-36.50L374.50-37.20Q376.00-45.20 381.95-49.80Q387.90-54.40 397.40-54.40L397.40-54.40Q408.20-54.40 413.85-48.65Q419.50-42.90 419.50-32.50L419.50-32.50L419.50-11.80Q419.50-9.90 420.15-9.15Q420.80-8.40 422.30-8.40L422.30-8.40L424.20-8.40L424.20 0Q423.70 0.10 422.60 0.20Q421.50 0.30 420.30 0.30L420.30 0.30Q416.90 0.30 414.45-0.80Q412.00-1.90 410.80-4.45Q409.60-7 409.60-11.30L409.60-11.30L410.70-10.80Q409.90-7.30 407.25-4.60Q404.60-1.90 400.55-0.35Q396.50 1.20 391.80 1.20ZM393.50-7.20L393.50-7.20Q398.30-7.20 401.70-9.05Q405.10-10.90 407.00-14.20Q408.90-17.50 408.90-21.70L408.90-21.70L408.90-25.10L393.30-22.10Q388.50-21.20 386.55-19.25Q384.60-17.30 384.60-14.30L384.60-14.30Q384.60-10.90 386.95-9.05Q389.30-7.20 393.50-7.20Z"/></symbol>
+<symbol id="m6" viewBox="0 0 6 6"><g fill="currentColor"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g></symbol>
+<symbol id="m4" viewBox="0 0 6 6"><g fill="currentColor"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g></symbol>
+<symbol id="wd" viewBox="656 145 1920 180"><g fill="currentColor" fill-rule="evenodd"><path d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(582 0)" d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M1467 146H1492V275L1512 299H1568L1588 275V146H1613V286L1580 325H1500L1467 286Z"/><path d="M1696 146H1721V299H1813V325H1696Z"/><path d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/><path transform="translate(1070 0)" d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(1415 0)" d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path transform="translate(556 0)" d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/></g></symbol>
+<symbol id="lk" viewBox="0 0 2576 469"><g transform="scale(78.1667)" style="fill:var(--sym,#C8F400)"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g><g fill="currentColor" fill-rule="evenodd"><path d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(582 0)" d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M1467 146H1492V275L1512 299H1568L1588 275V146H1613V286L1580 325H1500L1467 286Z"/><path d="M1696 146H1721V299H1813V325H1696Z"/><path d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/><path transform="translate(1070 0)" d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(1415 0)" d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path transform="translate(556 0)" d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/></g></symbol>
 </defs></svg>
 
 <section class="hero" aria-label="Portada">
 <canvas id="cHero" aria-hidden="true"></canvas>
 <div class="in">
- <header><svg class="lock" viewBox="0 0 524.9 88" role="img" aria-label="Circularia"><use href="#lk"/></svg>
+ <header><svg class="lock" viewBox="0 0 2576 469" role="img" aria-label="Circularia"><use href="#lk"/></svg>
  <nav aria-label="Secciones"><a href="#simbolo">Símbolo</a><a href="#materia">Materia</a><a href="#territorios">Territorios</a><a href="#color">Color</a><a href="#datos">Datos</a><a href="#uso">Aplicaciones</a></nav></header>
  <div class="foot"><h1>Entra una forma, sale&nbsp;otra</h1>
  <p>Identidad visual de Circularia. Los datos de un producto forman la imagen, y la imagen responde cuando te acercas.</p></div>
@@ -195,20 +195,20 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 </section>
 
 <section class="band" id="simbolo"><div class="in">
-<div class="head"><h2>El símbolo es una forma en seis etapas</h2>
-<p>Empieza como un cuadrado, la materia que entra. Gira, se reduce y se redondea en cada etapa hasta salir como círculo. No es una C ni un ciclo de flechas: es una transformación completa en una sola figura. El logotipo repite la idea en sus dos íes, la primera con punto cuadrado y la segunda con punto redondo.</p></div>
+<div class="head"><h2>Siete píxeles dibujan un círculo</h2>
+<p>El símbolo se construye sobre una retícula de 6 × 6. Siete módulos cuadrados forman un anillo. Arriba los módulos son rectos y abajo se van curvando, hasta que las dos últimas piezas son un cuarto de círculo: la materia entra cuadrada y sale redonda. El logotipo, CIRCULARIA en Scope, repite esa geometría de rectas y esquinas cortadas.</p></div>
 <div class="cuts" id="cuts"></div>
 <div class="marks">
- <figure><div class="box" style="background:var(--green);color:var(--carbon)"><svg viewBox="0 0 100 100"><use href="#m6"/></svg></div><figcaption><b>Marca plana</b>Interfaz, documentos, sellos, bordado y todo lo pequeño.</figcaption></figure>
- <figure><div class="box"><canvas id="cMark" aria-label="Símbolo plano visto a través de vidrio estriado"></canvas></div><figcaption><b>Marca refractiva</b>Comunicación, portadas y video. La misma marca plana, vista a través de vidrio estriado. Pasa el puntero.</figcaption></figure>
- <figure><div class="box" style="background:var(--carbon);box-shadow:inset 0 0 0 1px var(--line)"><svg id="gen" viewBox="-4 -4 108 108" style="width:66%"></svg></div><figcaption><b>Marca generativa</b>Cada anillo es una etapa. Su color es la huella y los píxeles que faltan son lo que no se sabe.</figcaption></figure>
+ <figure><div class="box" style="background:var(--sym-bg);color:var(--green)"><svg viewBox="0 0 6 6"><use href="#m6"/></svg></div><figcaption><b>Lime sobre gris</b>Versión principal. Portadas, piezas de marca y comunicación.</figcaption></figure>
+ <figure><div class="box" style="background:var(--white);color:var(--carbon)"><svg viewBox="0 0 6 6"><use href="#m6"/></svg></div><figcaption><b>Negro sobre blanco</b>Documentos, impresos, sellos y tamaños pequeños.</figcaption></figure>
+ <figure><div class="box" style="background:var(--carbon);color:var(--white);box-shadow:inset 0 0 0 1px var(--line)"><svg viewBox="0 0 6 6"><use href="#m6"/></svg></div><figcaption><b>Blanco sobre negro</b>Interfaz, video y fondos oscuros. Sobre negro también va en lime.</figcaption></figure>
 </div>
 <div class="locks">
- <div style="background:var(--white);color:var(--carbon)"><svg style="width:min(100%,430px)" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div>
- <div style="background:var(--deep);color:var(--green)"><svg style="width:min(100%,220px)" viewBox="0 0 425.9 88"><use href="#wd"/></svg></div>
- <div style="background:var(--graphite);gap:26px;align-items:end;padding-bottom:88px"><svg width="64" height="64"><use href="#m6"/></svg><svg width="32" height="32"><use href="#m4"/></svg><svg width="18" height="18"><use href="#m4"/></svg></div>
+ <div style="background:var(--white);color:var(--carbon)"><svg style="width:min(100%,460px)" viewBox="0 0 2576 469" role="img" aria-label="Circularia, logo completo sobre blanco"><use href="#lk"/></svg></div>
+ <div style="background:var(--carbon);color:var(--white);box-shadow:inset 0 0 0 1px var(--line)"><svg style="width:min(100%,240px)" viewBox="0 0 2576 469" role="img" aria-label="Circularia, logo completo sobre negro"><use href="#lk"/></svg></div>
+ <div style="background:var(--graphite);color:var(--green);gap:26px;align-items:end;padding-bottom:88px"><svg width="64" height="64" viewBox="0 0 6 6"><use href="#m6"/></svg><svg width="32" height="32" viewBox="0 0 6 6"><use href="#m6"/></svg><svg width="16" height="16" viewBox="0 0 6 6"><use href="#m6"/></svg></div>
 </div>
-<p style="margin-top:16px;color:var(--mut);font-size:15px">Bajo 40 px se usa la versión de cuatro cortes, que mantiene los vacíos abiertos. Área de resguardo: el diámetro del círculo central multiplicado por dos. Sobre blanco la marca va en Carbon, porque el verde no alcanza contraste.</p>
+<p style="margin-top:16px;color:var(--mut);font-size:15px">Área de resguardo: un módulo de la retícula por lado. El logotipo mide 4,1 veces el alto del símbolo y se separa de él por dos módulos. Bajo 24 px el símbolo va en una sola tinta. Sobre blanco, el lime pierde contraste: en tamaños chicos el símbolo va en negro.</p>
 </div></section>
 
 <section class="band graph" id="materia"><div class="in">
@@ -221,7 +221,7 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 <section class="band" style="padding-bottom:clamp(24px,3vw,40px)"><div class="in"><div class="head" style="margin:0"><h2>Tres territorios dentro del mismo sistema</h2><p>El símbolo, la tipografía y los nombres de color no cambian. Cambia qué lleva la voz: el material, el dato o el texto.</p></div></div></section>
 
 <section class="band tband"><div class="in"><div class="terr">
- <div class="poster" style="background:var(--carbon)"><canvas id="cT1" aria-hidden="true" style="inset:33% 0 0;height:67%"></canvas><div><div class="t">Synthetic<br>Matter<svg style="width:30cqw;margin-top:4cqw" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div></div></div>
+ <div class="poster" style="background:var(--carbon)"><canvas id="cT1" aria-hidden="true" style="inset:33% 0 0;height:67%"></canvas><div><div class="t">Synthetic<br>Matter<svg style="width:30cqw;margin-top:4cqw" viewBox="0 0 2576 469"><use href="#lk"/></svg></div></div></div>
  <div class="app"><div class="pass"><div class="l"><canvas id="cT1b" aria-hidden="true"></canvas></div><div class="r"><div><div class="n">Chaqueta denim</div><div class="mono" style="margin-top:10px">CRC-0417 / lote 22</div></div>
  <dl class="kv"><div><dt>Huella</dt><dd>21,4 kg CO₂e</dd></div><div><dt>Agua</dt><dd>7.900 L</dd></div><div><dt>Trazabilidad</dt><dd>53 %</dd></div><div class="hide"><dt>Procesos</dt><dd>9</dd></div></dl></div></div></div>
 </div>
@@ -229,7 +229,7 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 </div></section>
 
 <section class="band tband"><div class="in"><div class="terr">
- <div class="poster"><canvas id="cT2" aria-hidden="true"></canvas><div><div class="t">Data<br>Fields</div><svg style="width:42cqw" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div></div>
+ <div class="poster"><canvas id="cT2" aria-hidden="true"></canvas><div><div class="t">Data<br>Fields</div><svg style="width:42cqw" viewBox="0 0 2576 469"><use href="#lk"/></svg></div></div>
  <div class="app"><div class="dash"><div class="top"><div><div class="big">−38 %</div></div><p style="max-width:22ch;font-size:16px;color:var(--white)">de agua por prenda al cambiar el teñido, en tres temporadas</p></div><canvas id="cT2b" aria-hidden="true"></canvas><div class="ends"><span>2024, invierno</span><span>2025, invierno</span></div></div></div>
 </div>
 <div class="px"><label for="r-px">Tamaño del píxel</label><input type="range" id="r-px" min="4" max="64" value="16"><output id="o-px" for="r-px"></output></div>
@@ -237,7 +237,7 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 </div></section>
 
 <section class="band tband white"><div class="in"><div class="terr">
- <div class="poster" style="background:#fff"><canvas id="cT3" aria-hidden="true" style="inset:33% 0 0;height:67%"></canvas><div style="color:var(--carbon)"><div class="t serif" style="font-weight:400;font-size:13cqw;letter-spacing:-.05em">Computational Editorial<svg style="width:30cqw;margin-top:4cqw" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div></div></div>
+ <div class="poster" style="background:#fff"><canvas id="cT3" aria-hidden="true" style="inset:33% 0 0;height:67%"></canvas><div style="color:var(--carbon)"><div class="t serif" style="font-weight:400;font-size:13cqw;letter-spacing:-.05em">Computational Editorial<svg style="width:30cqw;margin-top:4cqw" viewBox="0 0 2576 469"><use href="#lk"/></svg></div></div></div>
  <div class="app" style="outline:1px solid var(--line);outline-offset:-1px"><div class="spread"><canvas id="cT3b" aria-label="Imagen con seis franjas estriadas, una por etapa"></canvas><div class="q">Una prenda es también un expediente</div><p>Las franjas son las seis etapas de una chaqueta, de arriba abajo: materia, producción, transporte, uso, reúso y fin de vida. La más larga, producción, suma 9,8 kg CO₂e.</p></div></div>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:16px"><label class="file" for="foto">Probar con tu foto<input type="file" id="foto" accept="image/*"></label><p style="font-size:15px" id="fotoTxt">La imagen de muestra está hecha con código. La foto que elijas se procesa solo en tu navegador.</p></div>
@@ -245,24 +245,24 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 </div></section>
 </div>
 
-<section class="band" style="background:var(--green);color:var(--carbon)"><div class="in"><div class="head" style="margin:0"><h2>Data Fields lidera la marca</h2><div><p style="color:var(--carbon);font-size:18px">Sus colores comunican una escala y no una decoración, y al moverse muestran que hay información viva detrás. Editorial computacional es la voz de los informes y las campañas. Materia sintética queda como recurso puntual, siempre plano, para la marca refractiva.</p></div></div></div></section>
+<section class="band" style="background:var(--green);color:var(--carbon)"><div class="in"><div class="head" style="margin:0"><h2>Data Fields lidera la marca</h2><div><p style="color:var(--carbon);font-size:18px">Sus colores comunican una escala y no una decoración, y al moverse muestran que hay información viva detrás. Editorial computacional es la voz de los informes y las campañas. Materia sintética queda como recurso puntual y siempre plano.</p></div></div></div></section>
 
 <section class="band" id="color"><div class="in">
-<div class="head"><h2>Un color de marca, otros para entender</h2><p>La marca es casi monocromática. Los datos tienen paletas aparte, para que el verde siga significando Circularia y no «serie 1». La razón junto a cada muestra es su contraste con Carbon.</p></div>
+<div class="head"><h2>Negro, lime y un punto amarillo</h2><p>Negro, blanco y gris sostienen la página. El lime es la marca y el amarillo es un acento que se usa poco, como un punto. Los datos tienen paletas aparte, para que el lime siga significando Circularia y no «serie 1». La razón junto a cada muestra es su contraste con el negro.</p></div>
 <div class="sw" id="sw"></div>
 <div class="dpal">
  <div><h3>Secuencial, cuánto</h3><div class="ramp" id="rs"></div><div class="ends"><span>Menor magnitud</span><span>Mayor magnitud</span></div><p style="margin-top:10px;font-size:15px">La claridad siempre sube, así que se entiende también en gris.</p></div>
  <div><h3>Divergente, mejor o peor que la referencia</h3><div class="ramp" id="rd"></div><div class="ends"><span>Peor</span><span>Referencia</span><span>Mejor</span></div><p style="margin-top:10px;font-size:15px">Se usa solo cuando existe un punto de comparación real.</p></div>
  <div><h3>Dimensiones, qué tipo de impacto</h3><div class="cat"><span><i style="background:var(--env)"></i>Ambiental</span><span><i style="background:var(--eco)"></i>Económico</span><span><i style="background:var(--soc)"></i>Social</span></div><p style="font-size:15px">Los tres se distinguen con daltonismo, sobre negro y en su versión para fondo blanco. Van siempre con su nombre.</p></div>
- <div><h3>Estado, qué requiere acción</h3><div class="cat"><span><i style="background:var(--green)"></i><svg viewBox="0 0 22 22"><path d="M4 11l5 5 9-10" fill="none" stroke="#00ED88" stroke-width="2.4"/></svg>Logrado</span><span><i style="background:var(--risk)"></i><svg viewBox="0 0 22 22"><path d="M11 3l9 16H2z" fill="none" stroke="#FF8A3D" stroke-width="2.4"/></svg>Riesgo</span><span><i style="background:var(--crit)"></i><svg viewBox="0 0 22 22"><path d="M4 4l14 14M18 4L4 18" fill="none" stroke="#FF4D7A" stroke-width="2.4"/></svg>Crítico</span></div><p style="font-size:15px">Reservados. Nunca nombran una categoría y siempre llevan ícono.</p></div>
+ <div><h3>Estado, qué requiere acción</h3><div class="cat"><span><i style="background:var(--green)"></i><svg viewBox="0 0 22 22"><path d="M4 11l5 5 9-10" fill="none" stroke="#C8F400" stroke-width="2.4"/></svg>Logrado</span><span><i style="background:var(--risk)"></i><svg viewBox="0 0 22 22"><path d="M11 3l9 16H2z" fill="none" stroke="#FF8A3D" stroke-width="2.4"/></svg>Riesgo</span><span><i style="background:var(--crit)"></i><svg viewBox="0 0 22 22"><path d="M4 4l14 14M18 4L4 18" fill="none" stroke="#FF4D7A" stroke-width="2.4"/></svg>Crítico</span></div><p style="font-size:15px">Reservados. Nunca nombran una categoría y siempre llevan ícono.</p></div>
 </div></div></section>
 
 <section class="band white" id="tipo"><div class="in">
-<div class="head"><h2>Tres voces tipográficas</h2><p>Las tres familias son de licencia abierta y están en Google Fonts, así que la plataforma, los documentos y los equipos externos pueden usarlas sin costo.</p></div>
+<div class="head"><h2>Dos voces tipográficas</h2><p>Scope da la forma al logotipo. Bai Jamjuree lleva todo el texto: interfaz, titulares, cifras e informes. Es de licencia abierta y está en Google Fonts, así que la plataforma, los documentos y los equipos externos pueden usarla sin costo.</p></div>
 <div class="types">
-<article><div class="s" style="font-weight:500">Medir antes de fabricar</div><div><h3>Geist</h3><p>Precisión. Interfaz, titulares de producto, cifras y etiquetas. Pesos 400 y 500, espaciado de −4&nbsp;% en titulares.</p></div></article>
-<article><div class="s serif">¿Qué sabe una prenda?</div><div><h3>STIX Two Text</h3><p>Pensamiento. Informes, ensayos y preguntas. Viene de la publicación científica, por eso resulta fría y seria. Nunca en interfaz.</p></div></article>
-<article><div class="s" style="font-family:var(--mono);font-size:clamp(28px,5.2vw,76px);letter-spacing:-.05em">CRC-0417 21,4 kg CO₂e</div><div><h3>Geist Mono</h3><p>Evidencia. Códigos, unidades, coordenadas y fechas. Solo para datos verificables, nunca como adorno.</p></div></article>
+<article><div class="s"><svg viewBox="0 0 1920 180" style="width:min(100%,820px)" role="img" aria-label="CIRCULARIA en Scope"><use href="#wd"/></svg></div><div><h3>Scope</h3><p>Identidad. Solo el logotipo y piezas de marca muy puntuales, siempre en mayúsculas y con espaciado amplio. En la web va como dibujo (SVG), porque la versión instalada es de prueba: para usarla como fuente hace falta la licencia.</p></div></article>
+<article><div class="s" style="font-weight:500">Medir antes de fabricar</div><div><h3>Bai Jamjuree, 500</h3><p>Titulares y cifras. Espaciado de −3&nbsp;% en tamaños grandes.</p></div></article>
+<article><div class="s" style="font-weight:300;font-size:clamp(28px,5.2vw,76px);letter-spacing:-.02em">CRC-0417 · 21,4 kg CO₂e</div><div><h3>Bai Jamjuree, 300 y 400</h3><p>Texto, etiquetas, códigos y unidades. Las etiquetas van en mayúsculas con espaciado de 8&nbsp;%.</p></div></article>
 </div></div></section>
 
 <section class="band" id="datos"><div class="in">
@@ -275,21 +275,21 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 
 <article class="fam"><header><h3>Redes</h3><p>Quién le entrega a quién. Una línea continua es un vínculo verificado y una segmentada es uno declarado sin respaldo. El nodo vacío es un proveedor sin identificar.</p></header><div class="scroll"><svg id="net" height="400" role="img" aria-label="Red de proveedores de una chaqueta denim"></svg></div></article>
 
-<article class="fam" style="padding-bottom:0"><header><h3>ADN de producto</h3><p>El símbolo de Circularia dibujado con los datos de una prenda, en la misma escala de color de los campos. Cada combinación de datos produce una forma distinta, y se aprende a leer una sola vez.</p></header>
+<article class="fam" style="padding-bottom:0"><header><h3>ADN de producto</h3><p>El símbolo de Circularia pintado con los datos de una prenda, en la misma escala de color de los campos. Cada módulo es una etapa y los píxeles que faltan son lo que no se sabe. Se aprende a leer una sola vez.</p></header>
 <div class="dna"><svg id="dna" viewBox="-6 -6 112 112" role="img"></svg><div><div class="pick" id="pick"></div><dl id="kv"></dl></div></div></article>
 </div></section>
 
 <section class="band graph" id="uso"><div class="in">
 <div class="head"><h2>La marca en uso</h2><p>La herramienta de evaluación que ya existe, traducida al nuevo sistema, junto a una etiqueta, tarjetas y un informe.</p></div>
 <div class="apps">
- <div class="ui" style="background:var(--graphite);outline:1px solid var(--line)"><div class="f"><svg class="lock" viewBox="0 0 524.9 88"><use href="#lk"/></svg>
+ <div class="ui" style="background:var(--graphite);outline:1px solid var(--line)"><div class="f"><svg class="lock" viewBox="0 0 2576 469"><use href="#lk"/></svg>
  <div class="steps"><span>Ficha</span><span>Diseño</span><b>Producción</b><span>Consumo</span><span>Posconsumo</span></div>
- <div><h3 style="font-size:28px;letter-spacing:-.03em;margin-bottom:20px">¿Qué energía usa el proceso?</h3><div class="opt"><span>Renovable</span><span class="mono">energía −2</span></div><div class="opt on"><span>Mixta</span><span class="mono" style="color:#56605B">sin cambio</span></div><div class="opt"><span>Fósil</span><span class="mono">energía +2</span></div></div>
+ <div><h3 style="font-size:28px;letter-spacing:-.03em;margin-bottom:20px">¿Qué energía usa el proceso?</h3><div class="opt"><span>Renovable</span><span class="mono">energía −2</span></div><div class="opt on"><span>Mixta</span><span class="mono" style="color:#5C5C5C">sin cambio</span></div><div class="opt"><span>Fósil</span><span class="mono">energía +2</span></div></div>
  <p style="margin-top:auto;font-size:15px;color:var(--mut)"><svg width="16" height="16" viewBox="0 0 22 22" style="display:inline;vertical-align:-2px"><path d="M11 3l9 16H2z" fill="none" stroke="#FF8A3D" stroke-width="2.4"/></svg> <b style="color:var(--white);font-weight:500">Riesgo en sobreproducción.</b> El stock por temporada subió este eje a 7.</p></div>
  <div class="g"><svg id="radar" viewBox="0 0 600 520" role="img" aria-label="Polígono de nueve ejes de impacto"></svg></div></div>
- <div class="tag"><div class="o"><div style="height:16px"></div><svg id="tagm" viewBox="-2 -2 104 104"></svg><div><b style="font-weight:500;font-size:17px;line-height:1.15;display:block">Polera de algodón</b><span class="mono">CRC-0291<br>6,2 kg CO₂e</span></div><svg style="width:72%" viewBox="0 0 425.9 88"><use href="#wd"/></svg></div></div>
- <div class="card"><div class="stack"><div class="o" style="background:var(--white);color:var(--carbon)"><svg style="width:52%" viewBox="0 0 524.9 88"><use href="#lk"/></svg><div style="line-height:1.35;font-size:15px">Nombre Apellido<br><span class="mono" style="color:#56605B">cargo, correo</span></div></div><div class="o" style="background:var(--green);color:var(--carbon);padding:0;overflow:hidden;display:block"><svg viewBox="22 14 60 36.4" style="width:100%;height:100%"><use href="#m6" width="100" height="100"/></svg></div></div></div>
- <div class="rep"><div class="o"><div style="padding:18px;position:relative"><div class="serif" style="font-size:clamp(25px,2.5vw,32px);line-height:1;letter-spacing:-.03em">Lo que no sabemos de la ropa</div><svg style="width:46%;margin-top:14px" viewBox="0 0 524.9 88"><use href="#lk"/></svg></div><canvas id="cRep" aria-hidden="true"></canvas></div></div>
+ <div class="tag"><div class="o"><div style="height:16px"></div><svg id="tagm" viewBox="-2 -2 104 104"></svg><div><b style="font-weight:500;font-size:17px;line-height:1.15;display:block">Polera de algodón</b><span class="mono">CRC-0291<br>6,2 kg CO₂e</span></div><svg style="width:72%" viewBox="0 0 1920 180"><use href="#wd"/></svg></div></div>
+ <div class="card"><div class="stack"><div class="o" style="background:var(--white);color:var(--carbon)"><svg style="width:52%" viewBox="0 0 2576 469"><use href="#lk"/></svg><div style="line-height:1.35;font-size:15px">Nombre Apellido<br><span class="mono" style="color:#5C5C5C">cargo, correo</span></div></div><div class="o" style="background:var(--green);color:var(--carbon);padding:0;overflow:hidden;display:block"><svg viewBox="22 14 60 36.4" style="width:100%;height:100%"><use href="#m6" width="100" height="100"/></svg></div></div></div>
+ <div class="rep"><div class="o"><div style="padding:18px;position:relative"><div class="serif" style="font-size:clamp(25px,2.5vw,32px);line-height:1;letter-spacing:-.03em">Lo que no sabemos de la ropa</div><svg style="width:46%;margin-top:14px" viewBox="0 0 2576 469"><use href="#lk"/></svg></div><canvas id="cRep" aria-hidden="true"></canvas></div></div>
 </div></div></section>
 
 <section class="band"><div class="in">
@@ -298,11 +298,11 @@ svg text{font-family:var(--sans);fill:var(--mineral)}
 <li><b>El efecto significa algo</b><p>El color es magnitud, el píxel es resolución, la franja es una cifra. Si no hay dato detrás, no hay efecto.</p></li>
 <li><b>La cifra siempre es nítida</b><p>La imagen puede ser compleja. El número va sobre fondo plano y con su unidad.</p></li>
 <li><b>El vidrio es plano</b><p>Sin sólidos ni volumen 3D. Es una superficie estriada, nunca un objeto ni una tarjeta.</p></li>
-<li><b>El verde es escaso</b><p>Marca, foco y logro. En las pantallas de la plataforma no debería superar una décima parte de la superficie.</p></li>
+<li><b>El lime es escaso y el amarillo, más</b><p>El lime marca, enfoca y señala un logro: en pantalla no debería superar una décima parte de la superficie. El amarillo es un punto, nunca un fondo.</p></li>
 <li><b>La sostenibilidad no se ilustra</b><p>Sin hojas, flechas circulares, papel kraft ni verdes botánicos. Se demuestra con cifras.</p></li>
 <li><b>Lo desconocido se muestra</b><p>Lo que falta se dibuja, como nodo vacío o como píxeles que faltan. Es parte de la credibilidad de la marca.</p></li>
 </ul>
-<div class="end"><svg viewBox="0 0 524.9 88" role="img" aria-label="Circularia"><use href="#lk"/></svg></div>
+<div class="end"><svg viewBox="0 0 2576 469" role="img" aria-label="Circularia"><use href="#lk"/></svg></div>
 </div></section>
 <div class="tip" id="tip" role="status"></div>
 <script src="materia.js"></script>
@@ -314,8 +314,11 @@ const STG=['Materia','Producción','Transporte','Uso','Reúso','Fin de vida'];
 const MK={tw:72,rg:.8,g:.9,dx:8,dy:-8,s1:9};
 const shape=(s,r,a,cx,cy)=>{const P=(x,y)=>(cx+x*Math.cos(a)-y*Math.sin(a)).toFixed(2)+' '+(cy+x*Math.sin(a)+y*Math.cos(a)).toFixed(2),k=s-r,A=(x,y)=>`A${r.toFixed(2)} ${r.toFixed(2)} 0 0 1 ${P(x,y)}`;
  return `M${P(-k,-s)}L${P(k,-s)}${A(s,-k)}L${P(s,k)}${A(k,s)}L${P(-k,s)}${A(-s,k)}L${P(-s,-k)}${A(-k,-s)}Z`};
-$('cuts').innerHTML=STG.map((n,i)=>{const t=i/5,s=50+(MK.s1-50)*t**MK.g,r=Math.max(.01,s*t**MK.rg);
- return `<div><svg viewBox="0 0 100 100"><path d="${shape(s,r,MK.tw*t*Math.PI/180,50,50)}" fill="${i%2?'none':'#F6F8F6'}" stroke="#F6F8F6" stroke-width="1"/></svg>${n}</div>`}).join('');
+{const MOD=[[2,0,2,1,'t'],[1,1,1,1,'t'],[4,1,1,1,''],[0,2,1,2,'b'],[5,2,1,2,'q'],[1,4,1,1,'b'],[2,5,2,1,'q']];
+ const sym=document.querySelector('#m6 g').innerHTML,grid=Array.from({length:7},(_,i)=>`<path d="M${i} 0V6M0 ${i}H6" stroke="#5C5C5C" stroke-width=".02"/>`).join('');
+ const sq=MOD.map(m=>`<rect x="${m[0]}" y="${m[1]}" width="${m[2]}" height="${m[3]}"/>`).join('');
+ const P=[['Retícula de 6 × 6',grid],['Siete módulos rectos',grid+`<g fill="#FFFFFF">${sq}</g>`],['Esquinas a un tercio de módulo',grid+`<g fill="#FFFFFF">${sym}</g>`+MOD.filter(m=>m[4]==='t'||m[4]==='b').map(m=>`<circle cx="${m[0]+(m[4]==='t'?.33:.33)}" cy="${m[4]==='t'?m[1]+.33:m[1]+m[3]-.33}" r=".33" fill="none" stroke="#C8F400" stroke-width=".04"/>`).join('')],['Salida: un cuarto de círculo',grid+`<g fill="#C8F400">${sym}</g>`]];
+ $('cuts').innerHTML=P.map(([n,g])=>`<div><svg viewBox="-.5 -.5 7 7">${g}</svg>${n}</div>`).join('')}
 
 const SEQ=Materia.SEQ,hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 const ramp=v=>{v=Math.max(0,Math.min(.9999,v))*6;const i=v|0,a=hex(SEQ[i]),b=hex(SEQ[i+1]);return a.map((x,k)=>Math.round(lerp(x,b[k],v-i)))};
@@ -335,26 +338,27 @@ function dna(p){const sum=p.imp.reduce((a,b)=>a+b),dr=lerp(1,11,p.km/20000),rg=l
 function c5(p,s){return p.imp[5]/s}
 /* color = huella de la etapa (0 a 10 kg). Cada píxel ausente = parte sin trazabilidad */
 const noise=(i,j,k)=>{const v=Math.sin(i*12.9898+j*78.233+k*37.7)*43758.5453;return v-Math.floor(v)};
-function drawDna(p,lab){const L=dna(p),C=2.5,N=40;let o='',holes='';
- L.forEach((c,k)=>{const n=L[k+1],d=shape(c.s,c.r,c.a,c.cx,c.cy)+(n?shape(n.s+1,Math.min(n.s+1,n.r+1),n.a,n.cx,n.cy):'');
-  o+=`<path fill-rule="evenodd" d="${d}" fill="rgb(${ramp(.14+Math.sqrt(p.imp[k]/10)*.84)})" ${lab?`data-tip="${STG[k]}: ${String(p.imp[k]).replace('.',',')} kg CO₂e, trazabilidad ${Math.round(p.tr[k]*100)} %"`:''}/>`});
- for(let j=0;j<N;j++)for(let i=0;i<N;i++){const x=(i+.5)*C,y=(j+.5)*C;let k=-1;L.forEach((c,q)=>{if(inside(c.s,c.r,c.a,c.cx,c.cy,x,y)<0)k=q});
-  if(k>=0&&noise(i,j,k)>.12+p.tr[k]*.88)holes+=`M${i*C} ${j*C}h${C}v${C}h-${C}z`}
- return o+`<path d="${holes}" fill="#070A09" pointer-events="none" shape-rendering="crispEdges"/>`}
+function drawDna(p,lab){/* cada módulo del símbolo es una etapa, en el sentido del reloj desde arriba; B cierra el ciclo y repite materia */
+ const MODS=[[2,0,2,1,0],[4,1,1,1,1],[5,2,1,2,2],[2,5,2,1,3],[1,4,1,1,4],[0,2,1,2,5],[1,1,1,1,0]],SP=[...document.querySelectorAll('#m6 path')].map(q=>q.getAttribute('d'));
+ const ORD=[0,2,4,6,5,3,1];/* índice de path en #m6 para cada módulo de MODS */
+ const U=100/6,N=8;let o='<g transform="scale('+U.toFixed(4)+')">',holes='';
+ MODS.forEach((m,i)=>{const k=m[4];o+=`<path d="${SP[ORD[i]]}" fill="rgb(${ramp(.18+Math.sqrt(p.imp[k]/10)*.8)})" ${lab?`data-tip="${STG[k]}: ${String(p.imp[k]).replace('.',',')} kg CO₂e, trazabilidad ${Math.round(p.tr[k]*100)} %"`:''}/>`;
+  const C=1/N;for(let y=0;y<m[3]*N;y++)for(let x=0;x<m[2]*N;x++)if(noise(m[0]*N+x,m[1]*N+y,k)>.12+p.tr[k]*.88)holes+=`M${(m[0]+x*C).toFixed(3)} ${(m[1]+y*C).toFixed(3)}h${C}v${C}h-${C}z`});
+ return o+`<path d="${holes}" fill="#000000" pointer-events="none" shape-rendering="crispEdges"/></g>`}
 const nf=v=>v.toLocaleString('es-CL');
 function show(i){const p=PROD[i];$('dna').innerHTML=drawDna(p,1);$('dna').setAttribute('aria-label','Huella de '+p.n);
  $('pick').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
  const tr=p.imp.reduce((a,v,k)=>a+v*p.tr[k],0)/p.tot;
- $('kv').innerHTML=[['Huella total',nf(p.tot)+' kg CO₂e','Mientras más aporta una etapa, más ancho y más claro es su anillo. Materia va afuera y fin de vida al centro.'],['Trazabilidad',Math.round(tr*100)+' %','Cada píxel que falta es información sin respaldo.'],['Procesos',p.proc,'Cada proceso suma 9° de giro.'],['Distancia recorrida',nf(p.km)+' km','Desplaza el centro.'],['Circularidad',Math.round(p.circ*100)+' %','Mientras más alta, antes se redondea la forma.'],['Material',p.mat,'']].map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd>${r[2]?`<small>${r[2]}</small>`:''}</div>`).join('')}
-$('pick').innerHTML=PROD.map((p,i)=>`<button type="button" id="prod${i}"><svg viewBox="-4 -4 108 108" style="background:#070A09">${drawDna(p)}</svg>${p.n}</button>`).join('');
+ $('kv').innerHTML=[['Huella total',nf(p.tot)+' kg CO₂e','Cada módulo del símbolo es una etapa, en el sentido del reloj desde arriba. Mientras más aporta, más claro y más cerca del amarillo.'],['Trazabilidad',Math.round(tr*100)+' %','Cada píxel que falta es información sin respaldo.'],['Procesos',p.proc,''],['Distancia recorrida',nf(p.km)+' km',''],['Circularidad',Math.round(p.circ*100)+' %',''],['Material',p.mat,'']].map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd>${r[2]?`<small>${r[2]}</small>`:''}</div>`).join('')}
+$('pick').innerHTML=PROD.map((p,i)=>`<button type="button" id="prod${i}"><svg viewBox="-4 -4 108 108" style="background:#000000">${drawDna(p)}</svg>${p.n}</button>`).join('');
 PROD.forEach((p,i)=>$('prod'+i).addEventListener('click',()=>show(i)));show(0);
-$('gen').innerHTML=drawDna(PROD[0]);$('tagm').innerHTML=drawDna(PROD[1]);
+$('tagm').innerHTML=drawDna(PROD[1]);
 
 /* ---------- color ---------- */
 const lum=h=>hex(h).map(v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
 const con=(a,b)=>{const x=lum(a),y=lum(b);return((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(1).replace('.',',')};
-$('sw').innerHTML=[['Carbon','#070A09','Fondo principal'],['Graphite','#151A18','Superficies'],['Mineral','#DDE4DF','Texto secundario'],['White','#F6F8F6','Información principal'],['Synthetic Green','#00ED88','Marca, foco, logro'],['Acid','#B8F229','Énfasis puntual'],['Deep Green','#003F31','Profundidad']].map(([n,h,u])=>`<div style="background:${h};color:${lum(h)>.2?'#070A09':'#F6F8F6'};${n==='Carbon'?'box-shadow:inset 0 0 0 1px #2B322F':''}"><b>${n}</b><span>${u}<br><span class="mono">${h}${n==='Carbon'?'':'<br>'+con(h,'#070A09')+':1'}</span></span></div>`).join('');
-const DIV=['#A184FF','#7A60CC','#554A80','#3E4542','#1E6B4E','#12A06B','#00DB80'];
+$('sw').innerHTML=[['Negro','#000000','Fondo principal'],['Lime','#C8F400','Marca, foco y logro'],['Blanco','#FFFFFF','Información principal'],['Gris','#A6A6A6','Texto secundario'],['Amarillo','#FAFF22','Acento puntual'],['Graphite','#141414','Superficies']].map(([n,h,u])=>`<div style="background:${h};color:${lum(h)>.2?'#000000':'#FFFFFF'};${n==='Negro'||n==='Graphite'?'box-shadow:inset 0 0 0 1px #333333':''};${n==='Amarillo'?'border-radius:50% / 30%':''}"><b>${n}</b><span>${u}<br><span class="mono">${h}${n==='Negro'?'':'<br>'+con(h,'#000000')+':1'}</span></span></div>`).join('');
+const DIV=['#A184FF','#7A60CC','#4A4263','#3A3A3A','#4F5C10','#8DAA00','#C8F400'];
 $('rs').innerHTML=SEQ.map(c=>`<i style="background:${c}"></i>`).join('');$('rd').innerHTML=DIV.map(c=>`<i style="background:${c}"></i>`).join('');
 
 /* ---------- ciclo de vida ---------- */
@@ -362,21 +366,21 @@ function life(){const el=$('life'),W=Math.max(680,$('lifeS').clientWidth),p=PROD
  const w=x=>{const u=x/seg-.5,i=Math.max(0,Math.min(5,Math.floor(u))),j=Math.min(5,i+1);let f=Math.max(0,Math.min(1,u-i));f=f*f*(3-2*f);return lerp(p.imp[i],p.imp[j],f)/mx*105+1.5};
  const up=[],dn=[];for(let x=0;x<=W;x+=6){const y=cy+Math.sin(x/W*5)*10;up.push(x+' '+(y-w(x)).toFixed(1));dn.unshift(x+' '+(y+w(x)).toFixed(1))}
  let o='<defs><linearGradient id="lg">'+p.imp.map((v,i)=>`<stop offset="${(i+.5)/6}" stop-color="rgb(${ramp(.12+v/mx*.86)})"/>`).join('')+`</linearGradient></defs><path d="M${up.join('L')}L${dn.join('L')}Z" fill="url(#lg)"/>`;
- p.imp.forEach((v,i)=>{const x=(i+.5)*seg,y=cy+Math.sin((i+.5)/6*5)*10,h=v/mx*105;o+=`<path d="M${x} ${y+h+6}V276" stroke="#56605B"/><text x="${x}" y="296" text-anchor="middle" font-size="15" style="fill:#F6F8F6">${STG[i]}</text><text x="${x}" y="318" text-anchor="middle" font-size="14" style="font-family:var(--mono)">${String(v).replace('.',',')} kg</text><rect x="${i*seg}" y="0" width="${seg}" height="330" fill="transparent" data-tip="${STG[i]}: ${Math.round(v/p.tot*100)} % de la huella"/>`});
+ p.imp.forEach((v,i)=>{const x=(i+.5)*seg,y=cy+Math.sin((i+.5)/6*5)*10,h=v/mx*105;o+=`<path d="M${x} ${y+h+6}V276" stroke="#5C5C5C"/><text x="${x}" y="296" text-anchor="middle" font-size="15" style="fill:#FFFFFF">${STG[i]}</text><text x="${x}" y="318" text-anchor="middle" font-size="14" style="font-family:var(--mono)">${String(v).replace('.',',')} kg</text><rect x="${i*seg}" y="0" width="${seg}" height="330" fill="transparent" data-tip="${STG[i]}: ${Math.round(v/p.tot*100)} % de la huella"/>`});
  el.innerHTML=o}
 
 /* ---------- red ---------- */
 function net(){const el=$('net'),W=Math.max(720,el.parentNode.clientWidth),H=400;el.setAttribute('width',W);el.setAttribute('viewBox',`0 0 ${W} ${H}`);el.style.maxWidth='none';
  const C=['Fibra','Hilado','Tejido','Confección','Distribución'],N=[[0,.2,14,'Algodón A'],[0,.5,9,'Algodón B'],[0,.82,6,'Sin identificar',1],[1,.32,12,'Hilandería 1'],[1,.74,8,'Hilandería 2'],[2,.24,9,'Tejeduría'],[2,.62,17,'Tintorería'],[3,.42,15,'Taller'],[3,.84,6,'Avíos'],[4,.28,9,'Tienda'],[4,.62,11,'Venta en línea']],
  E=[[0,3,6,1],[1,3,4,1],[1,4,3,1],[2,4,3,0],[3,5,5,1],[3,6,6,1],[4,6,4,0],[5,7,4,1],[6,7,8,1],[8,7,2,0],[7,9,4,1],[7,10,6,1]];
- const X=n=>50+N[n][0]*(W-150)/4,Y=n=>40+N[n][1]*(H-80);let o=C.map((c,i)=>`<text x="${50+i*(W-150)/4}" y="18" text-anchor="${i?'middle':'start'}" ${i?'':'dx="-14"'} font-size="15" style="fill:#F6F8F6">${c}</text>`).join('');
- E.forEach(([a,b,w,v])=>{const same=X(a)===X(b),m=(X(a)+X(b))/2;o+=`<path d="M${X(a)} ${Y(a)}C${same?X(a)+60:m} ${Y(a)} ${same?X(b)+60:m} ${Y(b)} ${X(b)} ${Y(b)}" fill="none" stroke="${v?'#DDE4DF':'#FF8A3D'}" stroke-opacity="${v?.55:.95}" stroke-width="${v?w*.9:1.8}" ${v?'':'stroke-dasharray="5 5"'} data-tip="${N[a][3]} a ${N[b][3]}: ${v?'verificado':'declarado sin respaldo'}"/>`});
- N.forEach(([c,,r,n,u],i)=>{o+=`<circle cx="${X(i)}" cy="${Y(i)}" r="${r}" fill="${u?'#070A09':n==='Tintorería'?'#00ED88':'#F6F8F6'}" stroke="${u?'#FF8A3D':'#070A09'}" stroke-width="2" data-tip="${n}: ${r} % del valor de la prenda"/><text x="${X(i)}" y="${Y(i)+r+18}" text-anchor="${c?'middle':'start'}" ${c?'':'dx="-14"'} font-size="14" paint-order="stroke" stroke="#070A09" stroke-width="5">${n}</text>`});el.innerHTML=o}
+ const X=n=>50+N[n][0]*(W-150)/4,Y=n=>40+N[n][1]*(H-80);let o=C.map((c,i)=>`<text x="${50+i*(W-150)/4}" y="18" text-anchor="${i?'middle':'start'}" ${i?'':'dx="-14"'} font-size="15" style="fill:#FFFFFF">${c}</text>`).join('');
+ E.forEach(([a,b,w,v])=>{const same=X(a)===X(b),m=(X(a)+X(b))/2;o+=`<path d="M${X(a)} ${Y(a)}C${same?X(a)+60:m} ${Y(a)} ${same?X(b)+60:m} ${Y(b)} ${X(b)} ${Y(b)}" fill="none" stroke="${v?'#B8B8B8':'#FF8A3D'}" stroke-opacity="${v?.55:.95}" stroke-width="${v?w*.9:1.8}" ${v?'':'stroke-dasharray="5 5"'} data-tip="${N[a][3]} a ${N[b][3]}: ${v?'verificado':'declarado sin respaldo'}"/>`});
+ N.forEach(([c,,r,n,u],i)=>{o+=`<circle cx="${X(i)}" cy="${Y(i)}" r="${r}" fill="${u?'#000000':n==='Tintorería'?'#C8F400':'#FFFFFF'}" stroke="${u?'#FF8A3D':'#000000'}" stroke-width="2" data-tip="${n}: ${r} % del valor de la prenda"/><text x="${X(i)}" y="${Y(i)+r+18}" text-anchor="${c?'middle':'start'}" ${c?'':'dx="-14"'} font-size="14" paint-order="stroke" stroke="#000000" stroke-width="5">${n}</text>`});el.innerHTML=o}
 
 /* ---------- campo de impacto ---------- */
 const AX=[['Materiales',0,[8,5,2,4]],['Energía',0,[3,9,6,2]],['Residuos',0,[5,8,4,9]],['Costo',1,[4,6,2,3]],['Sobreproducción',1,[6,9,3,5]],['Vida útil',1,[5,3,7,4]],['Condiciones laborales',2,[2,7,1,3]],['Cadena local',2,[4,8,2,2]],['Acceso y uso',2,[3,2,5,3]]],DC=['#0AA3C2','#B58E00','#8F6BF2'],ET=['Diseño','Producción','Consumo','Posconsumo'];
 $('axes').innerHTML=AX.map(a=>`<li><i style="background:${DC[a[1]]}"></i>${a[0]}</li>`).join('');
-$('vals').innerHTML=AX.flatMap(a=>a[2].map((v,i)=>`<span data-tip="${a[0]}, ${ET[i]}: ${v} de 10" style="color:${v>=4?'#070A09':'#F6F8F6'}">${v}</span>`)).join('');
+$('vals').innerHTML=AX.flatMap(a=>a[2].map((v,i)=>`<span data-tip="${a[0]}, ${ET[i]}: ${v} de 10" style="color:${v>=6?'#000000':'#FFFFFF'}">${v}</span>`)).join('');
 const size=(c,k=1)=>{const d=Math.min(devicePixelRatio||1,2)*k,w=Math.max(1,Math.round(c.clientWidth*d)),h=Math.max(1,Math.round(c.clientHeight*d));if(c.width!==w||c.height!==h){c.width=w;c.height=h}return[w,h]};
 function field(){const c=$('cField'),[w,h]=size(c),g=c.getContext('2d'),nx=40,ny=54;const S=(a,b,t)=>{t=t<.28?0:t>.72?1:(t-.28)/.44;t=t*t*(3-2*t);return lerp(a,b,t)};
  for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const x=Math.max(0,Math.min(3,(i+.5)/nx*4-.5)),y=Math.max(0,Math.min(8,(j+.5)/ny*9-.5)),a=x|0,b=y|0,a2=Math.min(3,a+1),b2=Math.min(8,b+1);
@@ -384,9 +388,9 @@ function field(){const c=$('cField'),[w,h]=size(c),g=c.getContext('2d'),nx=40,ny
 
 /* ---------- radar ---------- */
 {const v=[4,5,6,5,7,3,5,4,4],cx=300,cy=262,R=180,P=(i,r)=>{const a=-Math.PI/2+i*2*Math.PI/9;return[cx+Math.cos(a)*r*R/10,cy+Math.sin(a)*r*R/10]},n=['Materiales','Energía','Residuos','Costo','Sobreproducción','Vida útil','Condiciones laborales','Cadena local','Acceso y uso'];
- let o=[2.5,5,7.5,10].map(r=>`<path d="M${n.map((_,i)=>P(i,r).join(' ')).join('L')}Z" fill="none" stroke="${r===5?'#7F8B85':'#2B322F'}" ${r===5?'stroke-dasharray="4 4"':''}/>`).join('')+n.map((_,i)=>`<path d="M${cx} ${cy}L${P(i,10).join(' ')}" stroke="#2B322F"/>`).join('');
- o+=`<path d="M${v.map((r,i)=>P(i,r).join(' ')).join('L')}Z" fill="#F6F8F6" fill-opacity=".12" stroke="#F6F8F6" stroke-width="2"/>`;
- v.forEach((r,i)=>{const[x,y]=P(i,r),[a,b]=P(i,11.2),al=Math.abs(a-cx)<30?'middle':a>cx?'start':'end',hot=r>=7,A=n[i].split(' '),two=A.length>1&&A[0].length>6;o+=`<circle cx="${x}" cy="${y}" r="${hot?8:6}" fill="${hot?'#FF8A3D':DC[i/3|0]}" stroke="#070A09" stroke-width="2" data-tip="${n[i]}: ${r} de 10"/><text x="${a}" y="${b+(two?-4:4)}" text-anchor="${al}" font-size="15" style="fill:#F6F8F6">${two?`${A[0]}<tspan x="${a}" dy="17">${A[1]}</tspan>`:n[i]} <tspan style="font-family:var(--mono);fill:${hot?'#FF8A3D':'#9DA8A2'}">${r}</tspan></text>`});
+ let o=[2.5,5,7.5,10].map(r=>`<path d="M${n.map((_,i)=>P(i,r).join(' ')).join('L')}Z" fill="none" stroke="${r===5?'#808080':'#262626'}" ${r===5?'stroke-dasharray="4 4"':''}/>`).join('')+n.map((_,i)=>`<path d="M${cx} ${cy}L${P(i,10).join(' ')}" stroke="#262626"/>`).join('');
+ o+=`<path d="M${v.map((r,i)=>P(i,r).join(' ')).join('L')}Z" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-width="2"/>`;
+ v.forEach((r,i)=>{const[x,y]=P(i,r),[a,b]=P(i,11.2),al=Math.abs(a-cx)<30?'middle':a>cx?'start':'end',hot=r>=7,A=n[i].split(' '),two=A.length>1&&A[0].length>6;o+=`<circle cx="${x}" cy="${y}" r="${hot?8:6}" fill="${hot?'#FF8A3D':DC[i/3|0]}" stroke="#000000" stroke-width="2" data-tip="${n[i]}: ${r} de 10"/><text x="${a}" y="${b+(two?-4:4)}" text-anchor="${al}" font-size="15" style="fill:#FFFFFF">${two?`${A[0]}<tspan x="${a}" dy="17">${A[1]}</tspan>`:n[i]} <tspan style="font-family:var(--mono);fill:${hot?'#FF8A3D':'#8C8C8C'}">${r}</tspan></text>`});
  o+=`<g font-size="14">${['Ambiental','Económico','Social'].map((t,i)=>`<rect x="${140+i*118}" y="497" width="10" height="10" fill="${DC[i]}"/><text x="${157+i*118}" y="507">${t}</text>`).join('')}</g>`;$('radar').innerHTML=o}
 
 /* ---------- tooltip ---------- */
@@ -407,7 +411,6 @@ const scan=(id,t,o)=>{const c=$(id);Materia.paint(c,'SCAN',t,{bars:BARS,rows:11,
 const film=(id,t,o)=>Materia.paint($(id),'FILM',t,{src:Materia.mark(),reeds:15,fit:.8,seed:0,...o});
 const V={
  cHero:t=>Materia.paint($('cHero'),'FIELD',t,{cell:innerWidth>860?22:14,form:2,seed:3.1,cap:5e5}),
- cMark:t=>film('cMark',t,{A:[1,.55,.1,.3]}),
  cGram:t=>film('cGram',t,{A:[P.tr/100,P.rf/100,P.de/100,P.fl/100],reeds:17,fit:.84}),
  cT1:t=>film('cT1',t,{A:[1,.9,.25,.3],fit:.86,reeds:15,seed:5}),
  cT1b:t=>film('cT1b',t,{A:[.6,.6,.45,.2],fit:.82,reeds:12,seed:2}),

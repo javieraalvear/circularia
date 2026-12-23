@@ -1,0 +1,28 @@
+/* Circularia: variables de identidad. Fuente: identidad/index.html */
+:root{
+  /* marca */
+  --carbon:#070A09; --graphite:#151A18; --mineral:#DDE4DF; --white:#F6F8F6;
+  --synthetic-green:#00ED88; --acid:#B8F229; --deep-green:#003F31;
+
+  /* dimensiones de impacto, sobre fondo oscuro */
+  --dim-ambiental:#0AA3C2; --dim-economico:#B58E00; --dim-social:#8F6BF2;
+
+  /* estado: siempre con ícono y texto */
+  --ok:#00ED88; --riesgo:#FF8A3D; --critico:#FF4D7A;
+
+  /* secuencial: menor a mayor magnitud */
+  --seq-1:#0B2C36; --seq-2:#0B5468; --seq-3:#0A7F9C; --seq-4:#0AA99B; --seq-5:#2FCB74; --seq-6:#9BE03C; --seq-7:#F4F06A;
+
+  /* divergente: peor, referencia, mejor */
+  --div-1:#A184FF; --div-2:#7A60CC; --div-3:#554A80; --div-4:#3E4542; --div-5:#1E6B4E; --div-6:#12A06B; --div-7:#00DB80;
+
+  /* tipografía */
+  --font-sans:'Geist','Helvetica Neue',Arial,sans-serif;
+  --font-serif:'STIX Two Text','Times New Roman',serif;
+  --font-mono:'Geist Mono',ui-monospace,Menlo,monospace;
+}
+/* dimensiones sobre fondo blanco */
+.sobre-blanco{ --dim-ambiental:#0089A6; --dim-economico:#A67F00; --dim-social:#7A52E0; }
+
+/* estado como texto o trazo sobre fondo blanco */
+.sobre-blanco{ --ok:#007A48; --riesgo:#B24700; --critico:#C41848; }

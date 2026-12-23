@@ -6,23 +6,23 @@
 <title>Circularia — Evaluación de sostenibilidad para procesos de producción</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&family=Geist:wght@400;500&family=STIX+Two+Text:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23070A09'/%3E%3Cpath fill='%2300ED88' fill-rule='evenodd' d='m4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='-1%20-1%208%208'%3E%3Crect%20x='-1'%20y='-1'%20width='8'%20height='8'%20fill='%23000'/%3E%3Cg%20fill='%23C8F400'%3E%3Cpath%20d='M2.33%200H4V1H2V.33A.33%20.33%200%200%201%202.33%200Z'/%3E%3Cpath%20d='M1.33%201H2V2H1V1.33A.33%20.33%200%200%201%201.33%201Z'/%3E%3Cpath%20d='M4%201H5V2H4Z'/%3E%3Cpath%20d='M0%202H1V4H.33A.33%20.33%200%200%201%200%203.67Z'/%3E%3Cpath%20d='M5%202H6V3A1%201%200%200%201%205%204Z'/%3E%3Cpath%20d='M1%204H2V5H1.33A.33%20.33%200%200%201%201%204.67Z'/%3E%3Cpath%20d='M2%205H4A1%201%200%200%201%203%206H2Z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="stylesheet" href="identidad/tokens.css">
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="m6" viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M0.00 0.00L100.00 0.00L100.00 0.00L100.00 100.00L100.00 100.00L0.00 100.00L0.00 100.00L0.00 0.00L0.00 0.00ZM33.33 2.03L89.95 16.57A11.14 11.14 0 0 1 97.97 30.13L83.43 86.75A11.14 11.14 0 0 1 69.87 94.77L13.25 80.23A11.14 11.14 0 0 1 5.23 66.67L19.77 10.05A11.14 11.14 0 0 1 33.33 2.03ZM54.05 10.72L83.21 26.75A15.39 15.39 0 0 1 89.28 47.65L73.25 76.81A15.39 15.39 0 0 1 52.35 82.88L23.19 66.85A15.39 15.39 0 0 1 17.12 45.95L33.15 16.79A15.39 15.39 0 0 1 54.05 10.72ZM65.41 22.09L77.20 33.16A16.02 16.02 0 0 1 77.91 55.81L66.84 67.60A16.02 16.02 0 0 1 44.19 68.31L32.40 57.24A16.02 16.02 0 0 1 31.69 34.59L42.76 22.80A16.02 16.02 0 0 1 65.41 22.09ZM68.86 32.51L71.74 37.05A13.77 13.77 0 0 1 67.49 56.06L62.95 58.94A13.77 13.77 0 0 1 43.94 54.69L41.06 50.15A13.77 13.77 0 0 1 45.31 31.14L49.85 28.26A13.77 13.77 0 0 1 68.86 32.51ZM66.56 39.22L66.56 39.22A9.00 9.00 0 0 1 60.78 50.56L60.78 50.56A9.00 9.00 0 0 1 49.44 44.78L49.44 44.78A9.00 9.00 0 0 1 55.22 33.44L55.22 33.44A9.00 9.00 0 0 1 66.56 39.22Z"/></symbol>
-<symbol id="lk" viewBox="0 -82 524.9 88"><path fill="currentColor" fill-rule="evenodd" transform="translate(2 -76) scale(.77)" d="M0.00 0.00L100.00 0.00L100.00 0.00L100.00 100.00L100.00 100.00L0.00 100.00L0.00 100.00L0.00 0.00L0.00 0.00ZM33.33 2.03L89.95 16.57A11.14 11.14 0 0 1 97.97 30.13L83.43 86.75A11.14 11.14 0 0 1 69.87 94.77L13.25 80.23A11.14 11.14 0 0 1 5.23 66.67L19.77 10.05A11.14 11.14 0 0 1 33.33 2.03ZM54.05 10.72L83.21 26.75A15.39 15.39 0 0 1 89.28 47.65L73.25 76.81A15.39 15.39 0 0 1 52.35 82.88L23.19 66.85A15.39 15.39 0 0 1 17.12 45.95L33.15 16.79A15.39 15.39 0 0 1 54.05 10.72ZM65.41 22.09L77.20 33.16A16.02 16.02 0 0 1 77.91 55.81L66.84 67.60A16.02 16.02 0 0 1 44.19 68.31L32.40 57.24A16.02 16.02 0 0 1 31.69 34.59L42.76 22.80A16.02 16.02 0 0 1 65.41 22.09ZM68.86 32.51L71.74 37.05A13.77 13.77 0 0 1 67.49 56.06L62.95 58.94A13.77 13.77 0 0 1 43.94 54.69L41.06 50.15A13.77 13.77 0 0 1 45.31 31.14L49.85 28.26A13.77 13.77 0 0 1 68.86 32.51ZM66.56 39.22L66.56 39.22A9.00 9.00 0 0 1 60.78 50.56L60.78 50.56A9.00 9.00 0 0 1 49.44 44.78L49.44 44.78A9.00 9.00 0 0 1 55.22 33.44L55.22 33.44A9.00 9.00 0 0 1 66.56 39.22Z"/><path fill="currentColor" transform="translate(98 0)" d="M36.80 1.60L36.80 1.60Q27.20 1.60 19.90-2.85Q12.60-7.30 8.50-15.60Q4.40-23.90 4.40-35.40L4.40-35.40Q4.40-46.80 8.45-55.15Q12.50-63.50 19.80-68.05Q27.10-72.60 36.90-72.60L36.90-72.60Q50.10-72.60 57.40-66Q64.70-59.40 66.90-47.70L66.90-47.70L55.60-47.10Q54.20-54.40 49.60-58.55Q45-62.70 36.90-62.70L36.90-62.70Q30.40-62.70 25.65-59.40Q20.90-56.10 18.25-50Q15.60-43.90 15.60-35.40L15.60-35.40Q15.60-26.90 18.25-20.80Q20.90-14.70 25.70-11.50Q30.50-8.30 36.80-8.30L36.80-8.30Q45.40-8.30 50.15-12.85Q54.90-17.40 56.10-25.40L56.10-25.40L67.40-24.80Q66.10-16.70 62.20-10.80Q58.30-4.90 51.90-1.65Q45.50 1.60 36.80 1.60ZM85.90 0L75.30 0L75.30-53.20L85.90-53.20L85.90 0ZM74.35 -72.5h12.51v12.51h-12.51ZM108 0L97.40 0L97.40-53.20L107.10-53.20L107.50-39.10L106.60-39.40Q107.70-46.60 111.05-49.90Q114.40-53.20 120.10-53.20L120.10-53.20L125.20-53.20L125.20-43.70L120.10-43.70Q116.10-43.70 113.40-42.40Q110.70-41.10 109.35-38.40Q108-35.70 108-31.40L108-31.40L108 0ZM155.20 1.20L155.20 1.20Q147.60 1.20 141.90-2.20Q136.20-5.60 133.10-11.90Q130-18.20 130-26.60L130-26.60Q130-35 133.10-41.25Q136.20-47.50 141.90-50.95Q147.60-54.40 155.20-54.40L155.20-54.40Q161.70-54.40 166.75-52.15Q171.80-49.90 174.95-45.60Q178.10-41.30 179-35.10L179-35.10L167.90-34.50Q167.10-39.70 163.70-42.45Q160.30-45.20 155.20-45.20L155.20-45.20Q148.50-45.20 144.75-40.25Q141-35.30 141-26.60L141-26.60Q141-17.90 144.75-12.95Q148.50-8 155.20-8L155.20-8Q160.30-8 163.70-10.85Q167.10-13.70 167.90-19.50L167.90-19.50L179-18.90Q178.10-12.80 174.95-8.30Q171.80-3.80 166.75-1.30Q161.70 1.20 155.20 1.20ZM203.60 1.20L203.60 1.20Q195.60 1.20 190.85-4.15Q186.10-9.50 186.10-19L186.10-19L186.10-53.20L196.70-53.20L196.70-21.70Q196.70-14.50 199.20-11.10Q201.70-7.70 206.80-7.70L206.80-7.70Q212.60-7.70 215.85-11.45Q219.10-15.20 219.10-22L219.10-22L219.10-53.20L229.70-53.20L229.70 0L219.80 0L219.60-13.90L221.10-13.30Q219.70-6.30 215.20-2.55Q210.70 1.20 203.60 1.20ZM259.70 0L252.80 0Q247.60 0 244.40-2.70Q241.20-5.40 241.20-11.30L241.20-11.30L241.20-71L251.80-71L251.80-12.30Q251.80-10.50 252.75-9.60Q253.70-8.70 255.50-8.70L255.50-8.70L259.70-8.70L259.70 0ZM280.80 1.20L280.80 1.20Q272.50 1.20 267.55-2.60Q262.60-6.40 262.60-13.30L262.60-13.30Q262.60-20.20 266.75-24.05Q270.90-27.90 279.60-29.60L279.60-29.60L297.90-33.10Q297.90-39.30 295.00-42.35Q292.10-45.40 286.40-45.40L286.40-45.40Q281.30-45.40 278.40-43.15Q275.50-40.90 274.40-36.50L274.40-36.50L263.50-37.20Q265.00-45.20 270.95-49.80Q276.90-54.40 286.40-54.40L286.40-54.40Q297.20-54.40 302.85-48.65Q308.50-42.90 308.50-32.50L308.50-32.50L308.50-11.80Q308.50-9.90 309.15-9.15Q309.80-8.40 311.30-8.40L311.30-8.40L313.20-8.40L313.20 0Q312.70 0.10 311.60 0.20Q310.50 0.30 309.30 0.30L309.30 0.30Q305.90 0.30 303.45-0.80Q301.00-1.90 299.80-4.45Q298.60-7 298.60-11.30L298.60-11.30L299.70-10.80Q298.90-7.30 296.25-4.60Q293.60-1.90 289.55-0.35Q285.50 1.20 280.80 1.20ZM282.50-7.20L282.50-7.20Q287.30-7.20 290.70-9.05Q294.10-10.90 296.00-14.20Q297.90-17.50 297.90-21.70L297.90-21.70L297.90-25.10L282.30-22.10Q277.50-21.20 275.55-19.25Q273.60-17.30 273.60-14.30L273.60-14.30Q273.60-10.90 275.95-9.05Q278.30-7.20 282.50-7.20ZM329.50 0L318.90 0L318.90-53.20L328.60-53.20L329.00-39.10L328.10-39.40Q329.20-46.60 332.55-49.90Q335.90-53.20 341.60-53.20L341.60-53.20L346.70-53.20L346.70-43.70L341.60-43.70Q337.60-43.70 334.90-42.40Q332.20-41.10 330.85-38.40Q329.50-35.70 329.50-31.40L329.50-31.40L329.50 0ZM365.40 0L354.80 0L354.80-53.20L365.40-53.20L365.40 0ZM353.35 -66.25a6.75 6.75 0 1 0 13.51 0a6.75 6.75 0 1 0 -13.51 0ZM391.80 1.20L391.80 1.20Q383.50 1.20 378.55-2.60Q373.60-6.40 373.60-13.30L373.60-13.30Q373.60-20.20 377.75-24.05Q381.90-27.90 390.60-29.60L390.60-29.60L408.90-33.10Q408.90-39.30 406.00-42.35Q403.10-45.40 397.40-45.40L397.40-45.40Q392.30-45.40 389.40-43.15Q386.50-40.90 385.40-36.50L385.40-36.50L374.50-37.20Q376.00-45.20 381.95-49.80Q387.90-54.40 397.40-54.40L397.40-54.40Q408.20-54.40 413.85-48.65Q419.50-42.90 419.50-32.50L419.50-32.50L419.50-11.80Q419.50-9.90 420.15-9.15Q420.80-8.40 422.30-8.40L422.30-8.40L424.20-8.40L424.20 0Q423.70 0.10 422.60 0.20Q421.50 0.30 420.30 0.30L420.30 0.30Q416.90 0.30 414.45-0.80Q412.00-1.90 410.80-4.45Q409.60-7 409.60-11.30L409.60-11.30L410.70-10.80Q409.90-7.30 407.25-4.60Q404.60-1.90 400.55-0.35Q396.50 1.20 391.80 1.20ZM393.50-7.20L393.50-7.20Q398.30-7.20 401.70-9.05Q405.10-10.90 407.00-14.20Q408.90-17.50 408.90-21.70L408.90-21.70L408.90-25.10L393.30-22.10Q388.50-21.20 386.55-19.25Q384.60-17.30 384.60-14.30L384.60-14.30Q384.60-10.90 386.95-9.05Q389.30-7.20 393.50-7.20Z"/></symbol>
+<symbol id="m6" viewBox="0 0 6 6"><g fill="currentColor"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g></symbol>
+<symbol id="lk" viewBox="0 0 2576 469"><g transform="scale(78.1667)" style="fill:var(--sym,#C8F400)"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g><g fill="currentColor" fill-rule="evenodd"><path d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(582 0)" d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M1467 146H1492V275L1512 299H1568L1588 275V146H1613V286L1580 325H1500L1467 286Z"/><path d="M1696 146H1721V299H1813V325H1696Z"/><path d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/><path transform="translate(1070 0)" d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(1415 0)" d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path transform="translate(556 0)" d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/></g></symbol>
 </defs></svg>
 
 <div id="intro" class="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
   <section class="i-hero">
     <canvas id="introField" aria-hidden="true"></canvas>
     <div class="i-in">
-      <header class="i-top"><svg viewBox="0 0 524.9 88" role="img" aria-label="Circularia"><use href="#lk"/></svg><a class="btn" href="identidad/">Identidad</a></header>
+      <header class="i-top"><svg viewBox="0 0 2576 469" role="img" aria-label="Circularia"><use href="#lk"/></svg><a class="btn" href="identidad/">Identidad</a></header>
       <div>
         <h1 id="introTitle">Cada decisión de diseño deja una huella</h1>
         <p>Circularia la vuelve visible mientras decides materiales, producción, consumo y fin de vida.</p>
@@ -52,7 +52,7 @@
 
 <div id="app">
   <header class="app-header">
-    <button type="button" class="logo" id="appLogo" aria-label="Circularia, volver a la introducción"><svg viewBox="0 0 524.9 88" aria-hidden="true"><use href="#lk"/></svg></button>
+    <button type="button" class="logo" id="appLogo" aria-label="Circularia, volver a la introducción"><svg viewBox="0 0 2576 469" aria-hidden="true"><use href="#lk"/></svg></button>
     <div id="stepperWrap"></div>
     <button type="button" id="themeToggle" class="theme-toggle">Modo claro</button>
   </header>
@@ -312,17 +312,17 @@ function decisionFeedback(option){
 /* mode 'paper' = reporte impreso, siempre sobre blanco */
 function chartColors(mode){
   const night = mode!=='paper' && state.theme==='dark';
-  const ink = night ? '246,248,246' : '7,10,9';
+  const ink = night ? '255,255,255' : '0,0,0';
   return {
     ink: 'rgb('+ink+')',
     gridFaint: 'rgba('+ink+',0.13)',
     gridStrong: 'rgba('+ink+',0.6)',
     fill: 'rgba('+ink+',0.12)',
-    muted: night ? '#9DA8A2' : '#56605B',
-    surface: night ? '#070A09' : '#ffffff'
+    muted: night ? '#8C8C8C' : '#5C5C5C',
+    surface: night ? '#000000' : '#ffffff'
   };
 }
-const CHART_FONT = "Geist,'Helvetica Neue',Arial,sans-serif";
+const CHART_FONT = "'Bai Jamjuree','Helvetica Neue',Arial,sans-serif";
 /* mismos valores que identidad/tokens.css: la versión clara es la validada sobre blanco */
 function dimColors(mode){
   return mode!=='paper' && state.theme==='dark'
@@ -916,7 +916,7 @@ function bindEvents(){
 }
 
 /* ============ REPORT ============ */
-const REPORT_LOGO = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -82 524.9 88" role="img" aria-label="Circularia">'+document.getElementById('lk').innerHTML+'</svg>';
+const REPORT_LOGO = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2576 469" role="img" aria-label="Circularia">'+document.getElementById('lk').innerHTML+'</svg>';
 
 function buildReportHTML(radarImg, barImgs){
   const f = state.ficha;
@@ -941,15 +941,15 @@ function buildReportHTML(radarImg, barImgs){
   const barImgsHtml = barImgs.map(b=>'<figure><img src="'+b.src+'" alt="Barras de variación, '+escapeHtml(b.label)+'"><figcaption>'+escapeHtml(b.label)+'</figcaption></figure>').join('');
   return '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">'
     + '<title>Reporte Circularia, '+escapeHtml(f.nombre||'Proyecto')+'</title>'
-    + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=STIX+Two+Text&display=swap">'
+    + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&display=swap">'
     + '<style>'
-    + '*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font:14px/1.5 Geist,Arial,sans-serif;color:#070A09;background:#fff;margin:0 auto;padding:32px;max-width:860px}'
-    + 'h1,h2,h3,p{margin:0}h1{font:400 44px/1.05 "STIX Two Text",Georgia,serif;letter-spacing:-.025em;margin:44px 0 10px}h2{font-weight:500;font-size:22px;letter-spacing:-.02em;margin-bottom:14px}h3{font-weight:500;font-size:17px;margin-bottom:8px}'
-    + '.report-header{border-bottom:1px solid #070A09;padding-bottom:20px;margin-bottom:32px}.report-header svg{height:26px;width:auto;display:block}'
-    + '.report-meta,.hashtags{color:#56605B}.chip-list{display:flex;flex-wrap:wrap;gap:4px 20px;margin:14px 0 4px}.hashtags span{margin-right:10px}'
+    + '*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font:14px/1.5 "Bai Jamjuree",Arial,sans-serif;color:#000;background:#fff;margin:0 auto;padding:32px;max-width:860px}'
+    + 'h1,h2,h3,p{margin:0}h1{font:500 42px/1.05 "Bai Jamjuree",Arial,sans-serif;letter-spacing:-.02em;margin:44px 0 10px}h2{font-weight:500;font-size:22px;letter-spacing:-.02em;margin-bottom:14px}h3{font-weight:500;font-size:17px;margin-bottom:8px}'
+    + '.report-header{border-bottom:1px solid #000;padding-bottom:20px;margin-bottom:32px}.report-header svg{height:26px;width:auto;display:block}'
+    + '.report-meta,.hashtags{color:#5C5C5C}.chip-list{display:flex;flex-wrap:wrap;gap:4px 20px;margin:14px 0 4px}.hashtags span{margin-right:10px}'
     + '.report-section{margin-bottom:36px;break-inside:avoid}'
-    + 'table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border-top:1px solid #C9D0CB;padding:8px 12px 8px 0;text-align:left;vertical-align:top}th{font-weight:500;color:#56605B}'
-    + 'figure{width:calc(50% - 12px);margin:0}figure img{width:100%}figcaption{font-weight:500;border-top:1px solid #C9D0CB;padding:8px 0}figure{display:flex;flex-direction:column-reverse}.charts-row{display:flex;flex-wrap:wrap;gap:20px 24px}'
+    + 'table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border-top:1px solid #D9D9D9;padding:8px 12px 8px 0;text-align:left;vertical-align:top}th{font-weight:500;color:#5C5C5C}'
+    + 'figure{width:calc(50% - 12px);margin:0}figure img{width:100%}figcaption{font-weight:500;border-top:1px solid #D9D9D9;padding:8px 0}figure{display:flex;flex-direction:column-reverse}.charts-row{display:flex;flex-wrap:wrap;gap:20px 24px}'
     + '.dim-summary{display:flex;gap:24px}.dim-summary div{flex:1;border-top:4px solid;padding-top:10px}.dim-summary b{display:block;font-weight:500;font-size:34px;line-height:1.15;letter-spacing:-.04em}'
     + '.critical-list{padding-left:20px;margin:0}.critical-list li{padding:4px 0}'
     + '@media print{@page{size:A4;margin:15mm}body{padding:0;max-width:none}}'
