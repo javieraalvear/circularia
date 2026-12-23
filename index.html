@@ -6,7 +6,7 @@
 <title>Circularia — Evaluación de sostenibilidad para procesos de producción</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400&family=STIX+Two+Text:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='-1%20-1%208%208'%3E%3Crect%20x='-1'%20y='-1'%20width='8'%20height='8'%20fill='%23000'/%3E%3Cg%20fill='%23C8F400'%3E%3Cpath%20d='M2.33%200H4V1H2V.33A.33%20.33%200%200%201%202.33%200Z'/%3E%3Cpath%20d='M1.33%201H2V2H1V1.33A.33%20.33%200%200%201%201.33%201Z'/%3E%3Cpath%20d='M4%201H5V2H4Z'/%3E%3Cpath%20d='M0%202H1V4H.33A.33%20.33%200%200%201%200%203.67Z'/%3E%3Cpath%20d='M5%202H6V3A1%201%200%200%201%205%204Z'/%3E%3Cpath%20d='M1%204H2V5H1.33A.33%20.33%200%200%201%201%204.67Z'/%3E%3Cpath%20d='M2%205H4A1%201%200%200%201%203%206H2Z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="stylesheet" href="identidad/tokens.css">
@@ -941,10 +941,10 @@ function buildReportHTML(radarImg, barImgs){
   const barImgsHtml = barImgs.map(b=>'<figure><img src="'+b.src+'" alt="Barras de variación, '+escapeHtml(b.label)+'"><figcaption>'+escapeHtml(b.label)+'</figcaption></figure>').join('');
   return '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">'
     + '<title>Reporte Circularia, '+escapeHtml(f.nombre||'Proyecto')+'</title>'
-    + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&display=swap">'
+    + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&family=STIX+Two+Text&display=swap">'
     + '<style>'
     + '*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font:14px/1.5 "Bai Jamjuree",Arial,sans-serif;color:#000;background:#fff;margin:0 auto;padding:32px;max-width:860px}'
-    + 'h1,h2,h3,p{margin:0}h1{font:500 42px/1.05 "Bai Jamjuree",Arial,sans-serif;letter-spacing:-.02em;margin:44px 0 10px}h2{font-weight:500;font-size:22px;letter-spacing:-.02em;margin-bottom:14px}h3{font-weight:500;font-size:17px;margin-bottom:8px}'
+    + 'h1,h2,h3,p{margin:0}h1{font:400 44px/1.05 "STIX Two Text",Georgia,serif;letter-spacing:-.025em;margin:44px 0 10px}h2{font-weight:500;font-size:22px;letter-spacing:-.02em;margin-bottom:14px}h3{font-weight:500;font-size:17px;margin-bottom:8px}'
     + '.report-header{border-bottom:1px solid #000;padding-bottom:20px;margin-bottom:32px}.report-header svg{height:26px;width:auto;display:block}'
     + '.report-meta,.hashtags{color:#5C5C5C}.chip-list{display:flex;flex-wrap:wrap;gap:4px 20px;margin:14px 0 4px}.hashtags span{margin-right:10px}'
     + '.report-section{margin-bottom:36px;break-inside:avoid}'

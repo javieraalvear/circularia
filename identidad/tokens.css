@@ -18,9 +18,9 @@
   /* divergente: peor, referencia, mejor */
   --div-1:#A184FF; --div-2:#7A60CC; --div-3:#4A4263; --div-4:#3A3A3A; --div-5:#4F5C10; --div-6:#8DAA00; --div-7:#C8F400;
 
-  /* tipografía: Scope solo en el logotipo (va dibujado); Bai Jamjuree para todo el texto */
+  /* tipografía: Bai Jamjuree para interfaz y titulares, STIX Two Text para citas e informes. El logotipo va dibujado */
   --font-sans:'Bai Jamjuree','Helvetica Neue',Arial,sans-serif;
-  --font-serif:var(--font-sans);
+  --font-serif:'STIX Two Text','Times New Roman',serif;
   --font-mono:var(--font-sans);
 }
 /* dimensiones sobre fondo blanco */
