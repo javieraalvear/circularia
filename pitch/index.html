@@ -123,7 +123,7 @@ p,li,dd,td{text-wrap:pretty}
 .now h3{font:400 15px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--synthetic-green);margin-bottom:10px}
 .now .q{font-size:24px;line-height:1.25;font-weight:500;min-height:62px}
 .now .rows{margin-top:22px;display:grid;gap:0}
-.now .r{padding:12px 0;border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:baseline}
+.now .r{padding:12px 0;border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:baseline}
 .now .r .v{font-size:38px;line-height:1;font-weight:500;letter-spacing:-.03em}
 .now .r .v small{font-size:18px;letter-spacing:0;font-weight:400}
 .now .r p{font-size:17px;line-height:1.4;color:var(--mineral)}
@@ -471,6 +471,141 @@ table.cmp{min-width:640px;font-size:16px}
  .intv{grid-template-columns:1fr 1fr}
 }
 
+/* auditoría: componentes nuevos */
+.title .slogan,.close .slogan{font-family:var(--font-serif);font-style:italic;font-size:clamp(18px,1.5vw,22px);color:var(--mineral);margin-top:18px}
+.pre{font-family:var(--font-serif);font-size:clamp(22px,2vw,30px);line-height:1.3;margin-bottom:clamp(24px,4vh,48px);max-width:1100px}
+.pre em{font-style:normal;color:var(--lime)}
+.upto{display:block;font-size:clamp(20px,2vw,30px);color:var(--lime);margin-bottom:14px;letter-spacing:-.01em}
+#cuatro-problemas .prob h3{font-size:24px}
+#cuatro-problemas .prob p{font-size:17px}
+.prob .cons{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.16);color:var(--lime)!important;font-size:15px!important}
+.prob .cons::before{content:'→ '}
+.enu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:center}
+.enu .quote{font-size:clamp(28px,2.8vw,44px)}
+/* flujo de la solución */
+.flow-w{justify-self:center;width:min(100%,520px)}
+.flow{list-style:none;display:grid;gap:10px;position:relative;padding-left:30px}
+.flow::before{content:'';position:absolute;left:8px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--lime),#444)}
+.flow li{position:relative;border:1px solid #333;border-radius:12px;padding:12px 16px;font-size:18px;transition:opacity .5s,transform .5s,background .2s,border-color .2s}
+.flow li::before{content:'';position:absolute;left:-29px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;box-sizing:border-box;background:#000;border:2px solid var(--mineral)}
+.flow li.ok::before{background:var(--lime);border-color:var(--lime)}
+.flow li.dev::before{border-color:var(--lime);background:linear-gradient(90deg,var(--lime) 50%,#000 50%)}
+.flow li.fut{border-style:dashed;color:var(--mineral)}
+.flow li.end{border-color:var(--lime);color:var(--white)}
+.flow li:hover{background:rgba(200,244,0,.08);border-color:var(--lime)}
+.flow li.dims{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px;border-color:transparent}
+.flow li.dims span{border:1px solid #333;border-radius:10px;padding:8px 10px;font-size:15px;text-align:center}
+.flow li.dims span:nth-child(1){border-color:var(--dim-ambiental)}.flow li.dims span:nth-child(2){border-color:var(--dim-social)}.flow li.dims span:nth-child(3){border-color:var(--dim-economico)}
+.flow.pre-in li{opacity:0;transform:translateY(8px)}
+.flow-l{display:flex;gap:20px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:var(--mineral)}
+.flow-l span::before{content:'';display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;vertical-align:-1px;border:2px solid var(--mineral);box-sizing:border-box}
+.flow-l .ok::before{background:var(--lime);border-color:var(--lime)}
+.flow-l .dev::before{border-color:var(--lime);background:linear-gradient(90deg,var(--lime) 50%,#000 50%)}
+/* cifras de la arquitectura y de la evidencia */
+.nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:40px;border-top:1px solid rgba(255,255,255,.18);padding-top:24px}
+.nums b{display:block;font-size:clamp(48px,5vw,84px);line-height:1;font-weight:500;letter-spacing:-.04em;color:var(--lime);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:10px;font-size:17px;color:var(--mineral);line-height:1.35}
+.nums.ev{margin-top:56px}.nums.ev span{font-size:16px}
+.arch{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;margin-top:40px}
+.arch h3,.crit-h,.fun-h{font:400 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--lime);margin-bottom:14px}
+.stg,.fam{list-style:none;display:grid}
+.stg li{display:grid;grid-template-columns:34px 170px 1fr;gap:12px;align-items:baseline;padding:9px 0;border-top:1px solid rgba(255,255,255,.12);transition:background .2s}
+.stg li:hover,.fam li:hover{background:rgba(200,244,0,.06)}
+.stg i,.fam i{font:400 14px/1 var(--font-mono);color:var(--lime);font-style:normal}
+.stg b{font-weight:500;font-size:19px}.stg span{color:var(--mineral);font-size:16px;line-height:1.35}
+.fam{grid-template-columns:1fr 1fr;column-gap:24px}
+.fam li{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:10px 0;border-top:1px solid rgba(255,255,255,.12);font-size:18px}
+.matu{margin-top:32px;font-size:15px;color:var(--mineral);border:1px dashed rgba(200,244,0,.5);border-radius:10px;padding:12px 16px;display:inline-block}
+.matu b{color:var(--lime);font-weight:500}
+/* una decisión */
+.chain{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:40px;position:relative;padding-top:26px}
+.chain::before{content:'';position:absolute;top:6px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,var(--lime),rgba(200,244,0,.15))}
+.ch{position:relative;border:1px solid #333;border-radius:14px;padding:16px;transition:opacity .5s,transform .5s,border-color .2s,background .2s}
+.ch::before{content:'';position:absolute;top:-25px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#000;border:2px solid var(--lime);box-sizing:border-box}
+.ch.d0{background:var(--lime);border-color:var(--lime);color:#000}.ch.d0::before{background:var(--lime)}
+.ch.d0 .i,.ch.d0 p{color:#000}
+.ch .i{font:400 12px/1.2 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
+.ch p{font-size:15.5px;line-height:1.4;color:var(--mineral);margin-top:10px}
+.ch:not(.d0):hover{border-color:var(--lime);background:rgba(200,244,0,.06)}
+.chain.pre-in .ch:not(.d0){opacity:0;transform:translateX(-10px)}
+.rel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:44px}
+.rel b{font:500 26px/1 var(--font-sans);color:var(--lime)}
+.rel h3{font-size:19px;font-weight:500;margin:8px 0 6px}
+.rel p{font-size:15.5px;line-height:1.4;color:var(--mineral)}
+/* producto y madurez */
+.prod-t p{font-size:21px;line-height:1.45;color:var(--mineral);margin-top:22px}
+.prod-t .small{font-size:16px}
+.mat,.mile{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+.mat>div,.mile>div{border:1px solid #333;border-radius:16px;padding:24px}
+.mat .ok,.mile .ok{border-color:var(--lime)}
+.mat .fut,.mile .fut{border-style:dashed}
+.mat .ok .tag,.mile .ok .tag{background:var(--lime);color:#000}
+.mat ul,.mile ul{list-style:none;display:grid;gap:10px;margin-top:20px;font-size:19px;line-height:1.3}
+.mat li,.mile li{display:grid;grid-template-columns:22px 1fr}
+.mat li::before,.mile li::before{content:'';width:10px;height:10px;margin-top:7px;border-radius:50%;box-sizing:border-box;border:2px solid var(--mineral)}
+.mat .ok li::before,.mile .ok li::before{background:var(--lime);border-color:var(--lime)}
+.mat .dev li::before,.mile .dev li::before{border-color:var(--lime);background:linear-gradient(90deg,var(--lime) 50%,#000 50%)}
+.mat .fut li,.mile .fut li{color:var(--mineral)}
+.ben .ind{margin-top:12px;font-size:15px;color:var(--white)}
+.ben .ind span{display:block;font:400 11px/1.6 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
+/* competencia */
+.cmp2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;margin-top:40px;align-items:start}
+.crit-h{margin-top:36px}
+.crit{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.crit li{border:1px solid var(--lime);border-radius:999px;padding:8px 14px;font-size:16px}
+table.comp{width:100%;border-collapse:collapse}
+.comp th,.comp td{text-align:left;padding:12px 10px 12px 0;border-top:1px solid rgba(255,255,255,.16);vertical-align:baseline}
+.comp thead th{font:400 12px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--lime);border-top:0}
+.comp tbody th{font-weight:500;font-size:19px;white-space:nowrap;padding-right:24px}
+.comp td{font-size:16.5px;color:var(--mineral);line-height:1.4}
+.comp tbody tr{transition:background .2s}.comp tbody tr:hover{background:rgba(200,244,0,.06)}
+/* roles */
+.roles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:48px}
+.roles>div{border:1px solid #333;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.roles .hi{background:var(--lime);border-color:var(--lime);color:#000}
+.roles .i{font:400 12px/1.3 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
+.roles .hi .i{color:#000}
+.roles p{font-size:18px;line-height:1.4}
+/* embudo */
+.fun{margin-top:56px;max-width:900px}
+.fs{display:grid;grid-template-columns:minmax(0,1fr) 56px 260px 56px;gap:14px;align-items:center;padding:6px 0}
+.fs i{display:block;height:14px;border-radius:7px;background:var(--lime);width:var(--w);transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.fs.tbv i{background:none;border:1.5px dashed var(--mineral)}
+.fun.pre-in .fs i{width:0}
+.fs b{font-size:26px;font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.fs span{font-size:17px;color:var(--mineral)}
+.fs em{font:400 13px/1 var(--font-mono);font-style:normal;color:var(--lime)}
+/* ruta */
+.route{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:48px;counter-reset:r}
+.route li{border:1px solid #333;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px;position:relative}
+.route li:not(:last-child)::after{content:'→';position:absolute;right:-13px;top:24px;color:var(--lime);font-size:16px}
+.route .hoy{background:var(--lime);border-color:var(--lime);color:#000}
+.route .i{font:400 12px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--lime);margin-bottom:10px}
+.route .hoy .i,.route .hoy small,.route .hoy p{color:#000}
+.route b{font-size:24px;font-weight:500;letter-spacing:-.01em}
+.route small{font-size:15px;color:var(--lime)}
+.route p{font-size:16px;line-height:1.4;color:var(--mineral);margin-top:8px}
+.route li:last-child{border-style:dashed}
+/* equipo y cierre */
+.team .exp{font-size:14.5px;line-height:1.4;color:var(--mineral);margin-top:10px;max-width:300px}
+.askq{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px;margin-top:48px}
+.askq>div{border-top:2px solid var(--lime);padding-top:16px}
+.askq .i{font:400 13px/1 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
+.askq p{font-size:20px;line-height:1.4;margin-top:12px}
+#raices .root h3{font-size:24px}#raices .root p{font-size:18px}
+@media (max-width:860px){
+ .enu,.cmp2,.arch,.mat,.mile{grid-template-columns:1fr;gap:32px}
+ .nums{grid-template-columns:1fr 1fr}
+ .chain{grid-template-columns:minmax(0,1fr);padding-top:0}.chain::before,.ch::before{display:none}
+ .rel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .roles,.askq{grid-template-columns:minmax(0,1fr)}
+ #buscamos canvas{display:none}
+ .route{grid-template-columns:1fr}.route li:not(:last-child)::after{content:'↓';right:auto;left:22px;top:auto;bottom:-15px}
+ .fs{grid-template-columns:minmax(0,1fr) 40px 1fr}.fs em{display:none}
+ .stg li{grid-template-columns:28px 1fr}.stg span{grid-column:2}
+ .comp tbody th{white-space:normal;font-size:17px}
+}
+
 @media print{
   .page{display:block}
   .toc,.topbar{display:none}
@@ -499,9 +634,10 @@ table.cmp{min-width:640px;font-size:16px}
   <div class="shade"></div>
   <div class="over">
     <svg class="lk" viewBox="0 0 2576 469" role="img" aria-label="Circularia"><use href="#lk"/></svg>
-    <h1>Transforma tu proceso,<br>impulsa tu <em>futuro</em></h1>
-    <p class="lead">Decisiones de diseño informadas por datos, a lo largo de todo el ciclo de vida del producto.</p>
-    <div class="hash"><span>Diseñado desde y para Latinoamérica</span><span>Ciclo de vida completo</span><span>IA integrada</span></div>
+    <h1>Product Intelligence para diseñar productos <em>sostenibles y rentables</em></h1>
+    <p class="lead">Integramos información del ciclo de vida para que las empresas anticipen impactos, costos y riesgos desde sus primeras decisiones de diseño.</p>
+    <p class="slogan">Transforma tu proceso, impulsa tu futuro.</p>
+    <div class="hash"><span>Diseñado desde y para Latinoamérica</span><span>Ciclo de vida completo</span><span>Análisis multicriterio</span></div>
   </div>
 </section>
 
@@ -509,142 +645,223 @@ table.cmp{min-width:640px;font-size:16px}
 <section class="s" id="que-es" data-toc="Qué es Circularia" aria-label="Qué es Circularia">
   <div class="kick"><span><b>01</b>Circularia</span></div>
   <div class="over">
-    <p class="big" style="margin:0">Una plataforma tecnológica que <span class="d">mitiga, previene y disminuye</span> el impacto ambiental, social y económico a lo largo del ciclo de vida del producto.</p>
-    <div class="cols rule" style="--c:3;padding-top:24px">
-      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Para</span><br>empresas productoras, partiendo por la moda y el sector textil.</p>
-      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Dónde</span><br>Chile y Latinoamérica, con su regulación y sus cadenas de abastecimiento.</p>
-      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Cuándo</span><br>Desde el diseño, donde se define la mayor parte del impacto.</p>
+    <p class="big" style="margin:0;font-size:clamp(30px,3.5vw,56px)">Una plataforma de <span class="d">Product Intelligence</span> que integra información del ciclo de vida con un modelo multicriterio, para anticipar impactos ambientales, sociales y económicos, identificar puntos críticos y decidir mejor desde el diseño.</p>
+    <div class="cols rule" style="--c:5;--g:32px;padding-top:24px">
+      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Para quién</span><br>Empresas productoras y marcas que deciden sobre el desarrollo de sus productos.</p>
+      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Dónde</span><br>Chile y Latinoamérica, partiendo por la moda y el sector textil.</p>
+      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Cuándo</span><br>Desde la conceptualización del producto y durante todo su ciclo de vida.</p>
+      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Cómo</span><br>Integrando información, evaluando variables relacionadas y visualizando impactos.</p>
+      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Para qué</span><br>Optimizar recursos, anticipar riesgos y avanzar hacia modelos circulares rentables.</p>
     </div>
   </div>
 </section>
 
 <!-- 3 · PROBLEMA: DATO -->
-<section class="s" id="problema" data-toc="El 80 % del impacto se define en el diseño" aria-label="El impacto se decide en el diseño">
+<section class="s" id="problema" data-toc="Hasta el 80 % del impacto se define en el diseño" aria-label="El impacto se decide en el diseño">
   <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
+    <p class="pre">Esta historia no empieza en el vertedero. <em>Empieza mucho antes, en la mesa de diseño.</em></p>
     <div class="stat80">
-      <div class="n" aria-label="80 %"><span id="n80" aria-hidden="true">80</span>%</div>
-      <p>del impacto ambiental de un producto se define en la <em>etapa de diseño</em>.</p>
+      <div><span class="upto">Hasta el</span><div class="n" aria-label="Hasta el 80 %"><span id="n80" aria-hidden="true">80</span>%</div></div>
+      <p>del impacto ambiental de un producto puede quedar determinado en la <em>etapa de diseño</em>.</p>
     </div>
     <div class="bar80" aria-hidden="true"><i id="f80"></i><b></b></div>
     <div class="bar80-l" aria-hidden="true"><span>Diseño</span><span>Producción, uso y fin de vida</span></div>
-    <p class="lead" style="margin-top:48px">Y aun así, la sostenibilidad<br class="br"> suele evaluarse al final de cada proceso,<br class="br"> cuando la decisión cuesta más.</p>
+    <p class="lead" style="margin-top:48px">Al elegir los materiales, definir los procesos y establecer los atributos del producto, también se condicionan sus impactos futuros.</p>
     <p class="src">Fuente: European Commission, DG Energy y DG Enterprise and Industry (2012).</p>
   </div>
 </section>
 
 <!-- 4 · PROBLEMA: CUATRO FALLAS -->
-<section class="s" id="cuatro-problemas" data-toc="Lógicas lineales y poca información" aria-label="Cuatro problemas">
+<section class="s" id="cuatro-problemas" data-toc="Cinco problemas de fondo" aria-label="Cinco problemas">
   <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
-    <h2>Las empresas diseñan con lógicas <em>lineales</em> y poca información</h2>
-    <div class="cols grow align" style="--c:4;margin-top:56px;align-content:start">
-      <div class="prob"><span class="i">01</span><h3>Decisiones aisladas e intuitivas</h3><p>Procesos fragmentados, <b>lógicas lineales</b> y <b>herramientas poco integradas</b>.</p></div>
-      <div class="prob"><span class="i">02</span><h3>Información dispersa</h3><p>Sin <b>visibilidad del ciclo de vida</b> no se ven los puntos críticos de impacto.</p></div>
-      <div class="prob"><span class="i">03</span><h3>Intervención tardía</h3><p>Llegar tarde significa <b>sobrecostos, sobreproducción</b> y riesgos regulatorios y reputacionales.</p></div>
-      <div class="prob"><span class="i">04</span><h3>Sin adaptación al contexto local</h3><p>Las herramientas disponibles <b>vienen de otras realidades</b> y no entran a tiempo al proceso.</p></div>
+    <h2>Las empresas deciden con información <em>fragmentada</em></h2>
+    <div class="cols grow align" style="--c:5;--g:32px;--r:4;margin-top:56px;align-content:start">
+      <div class="prob"><span class="i">01</span><h3>Información fragmentada</h3><p>Diseño, producción, compras, marketing y ventas trabajan con <b>información desconectada</b>.</p><p class="cons">Pérdida de trazabilidad y coordinación.</p></div>
+      <div class="prob"><span class="i">02</span><h3>Decisiones intuitivas</h3><p>Dependen de la <b>experiencia individual</b> y de información incompleta.</p><p class="cons">Más incertidumbre y riesgo de error.</p></div>
+      <div class="prob"><span class="i">03</span><h3>Intervención tardía</h3><p>Los impactos aparecen cuando <b>cambiar el producto ya es complejo</b>.</p><p class="cons">Sobrecostos y mejoras que se pierden.</p></div>
+      <div class="prob"><span class="i">04</span><h3>Falta de visión sistémica</h3><p>No se ven las consecuencias de una decisión <b>en otras etapas</b> del ciclo de vida.</p><p class="cons">Optimización parcial e impactos que se desplazan.</p></div>
+      <div class="prob"><span class="i">05</span><h3>Rentabilidad difícil de demostrar</h3><p>Los atributos sostenibles <b>no se vinculan con indicadores económicos</b>.</p><p class="cons">Menos argumentos para invertir en circularidad.</p></div>
     </div>
   </div>
 </section>
 
 <!-- 5 · ENUNCIADO -->
-<section class="s" id="enunciado" data-toc="El problema" aria-label="El problema">
+<section class="s" id="enunciado" data-toc="Decidir sin ver las consecuencias" aria-label="El problema">
   <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
-    <p class="quote">No existe una herramienta que ayude a las empresas productoras a <mark>decidir mejor desde el diseño</mark>: optimizar recursos, aumentar la rentabilidad y reducir costos y riesgos en la transición <mark>hacia un modelo circular</mark>.</p>
+    <div class="enu">
+      <div>
+        <p class="quote">Las empresas toman decisiones de producto <mark>sin conocer suficientemente sus consecuencias futuras.</mark></p>
+        <p class="lead" style="margin-top:32px">Mientras antes se interviene, mayor es la capacidad de cambiar el producto y menor el costo de hacerlo.</p>
+      </div>
+      <div class="infl" id="infl"><div class="lleg"><span><i style="background:var(--lime)"></i>Capacidad de intervención</span><span><i style="background:var(--white)"></i>Costo relativo de modificar decisiones</span></div><svg viewBox="0 0 640 420" role="img" aria-label="A lo largo del ciclo de vida, la capacidad de intervenir el producto cae y el costo relativo de modificar decisiones sube. Circularia actúa en el diseño; la evaluación habitual llega al final."></svg><div class="ltip" id="itip"></div><p class="rid-n">Esquema conceptual, sin porcentajes asignados. Pasa el cursor por cada momento.</p></div>
+    </div>
   </div>
 </section>
 
 <!-- 6 · POR QUÉ AHORA -->
-<section class="s now" id="por-que-ahora" data-toc="Por qué ahora: un punto de inflexión" aria-label="Por qué ahora">
+<section class="s now" id="por-que-ahora" data-toc="Por qué ahora: tres fuerzas" aria-label="Por qué ahora">
   <div class="kick"><span><b>03</b>Por qué ahora</span></div>
   <div class="over">
-    <h2>La industria textil enfrenta un <em>punto de inflexión</em></h2>
+    <h2>Tres fuerzas están transformando la <em>industria textil</em></h2>
     <div class="cols" style="--c:3;--g:56px;margin-top:32px">
       <div>
-        <h3>Impacto</h3><p class="q">Presión por reducir el impacto ambiental, social y económico</p>
+        <h3>Presión ambiental</h3><p class="q">Más consumo y más residuos textiles</p>
         <div class="rows">
           <div class="r"><span class="v">32<small> kg</small></span><p>de textiles consumidos por persona al año en Chile</p></div>
-          <div class="r"><span class="v">1,2<small> B t</small></span><p>de CO₂ al año genera la industria textil global</p></div>
-          <div class="r"><span class="v">92<small> %</small></span><p>del mercado textil chileno es importado</p></div>
+          <div class="r"><span class="v">572<small> mil t</small></span><p>o más de residuos textiles se generan al año en Chile</p></div>
         </div>
       </div>
       <div>
-        <h3>Regulación</h3><p class="q">Necesidad de adaptarse a un nuevo marco regulatorio</p>
+        <h3>Presión regulatoria</h3><p class="q">Un marco regulatorio que avanza</p>
         <div class="rows">
-          <div class="r"><span class="y">2016</span><p><b style="color:var(--white);font-weight:500">Ley REP.</b> Marco de responsabilidad extendida del productor.</p></div>
-          <div class="r"><span class="y">2025</span><p><b style="color:var(--white);font-weight:500">Res. 3914.</b> Los textiles pasan a ser producto prioritario, con nuevas obligaciones.</p></div>
-          <div class="r"><span class="y">2026+</span><p><b style="color:var(--white);font-weight:500">Metas sectoriales.</b> Exigencias en diseño, reciclaje y trazabilidad.</p></div>
+          <div class="r"><span class="y">2016</span><p><b style="color:var(--white);font-weight:500">Ley 20.920 (REP).</b> Responsabilidad extendida del productor. Vigente.</p></div>
+          <div class="r"><span class="y">2025</span><p><b style="color:var(--white);font-weight:500">Res. Exenta 3914.</b> Declara a los textiles producto prioritario. Vigente.</p></div>
+          <div class="r"><span class="y">2026+</span><p><b style="color:var(--white);font-weight:500">Metas sectoriales.</b> Recolección, valorización y otras obligaciones, en proceso regulatorio.</p></div>
         </div>
       </div>
       <div>
-        <h3>Tendencia</h3><p class="q">Demanda por productos sostenibles y más transparencia</p>
+        <h3>Presión económica</h3><p class="q">Márgenes que se pierden por decidir tarde</p>
         <div class="rows">
-          <div class="r"><span class="v">46<small> %</small></span><p>busca información sobre el origen y la obtención de los productos¹</p></div>
-          <div class="r"><span class="v">52<small> %</small></span><p>considera la sustentabilidad un factor clave en su decisión de compra²</p></div>
-          <div class="r"><span class="v">+31<small> %</small></span><p>pagaría la Generación Z por un producto de menor impacto <span class="flag">fuente por confirmar</span></p></div>
+          <div class="r"><span class="y">01</span><p><b style="color:var(--white);font-weight:500">Sobrecostos</b> por rediseños y reprocesos.</p></div>
+          <div class="r"><span class="y">02</span><p><b style="color:var(--white);font-weight:500">Desperdicio</b> de materiales, mermas y descartes.</p></div>
+          <div class="r"><span class="y">03</span><p><b style="color:var(--white);font-weight:500">Sobreproducción:</b> stock que no se vende.</p></div>
+          <div class="r"><span class="y">04</span><p><b style="color:var(--white);font-weight:500">Pérdidas de inventario</b> que golpean el margen.</p></div>
         </div>
       </div>
     </div>
-    <p class="src">Ellen MacArthur Foundation · Ministerio del Medio Ambiente (2040) · ¹ Deloitte (2021) · ² Fashion Reset Report (2022) / SERNAC (2025). Detalle en Fuentes.</p>
+    <p class="src">Ministerio del Medio Ambiente, Estrategia de Economía Circular para Textiles al 2040 · Ley 20.920 · Resolución Exenta 3914 (2025). Detalle en Fuentes.</p>
   </div>
 </section>
 
 <!-- 7 · SOLUCIÓN -->
-<section class="s" id="solucion" data-toc="Solución: sostenibilidad al decidir" aria-label="Solución">
+<section class="s" id="solucion" data-toc="Solución: inteligencia de producto" aria-label="Solución">
   <div class="kick"><span><b>04</b>Solución</span></div>
   <div class="over">
     <div class="sol">
       <div>
-        <h2 style="font-size:52px">Una plataforma con IA que lleva la sostenibilidad <em>al momento de decidir</em></h2>
-        <p style="margin-top:30px">Para empresas productoras, partiendo por moda y textil, y pensada para Latinoamérica. Permite <b>decidir a tiempo</b>, <b>aumentar la rentabilidad</b> y <b>reducir riesgos</b> en las etapas posteriores.</p>
-        </div>
-      <div class="infl" id="infl"><div class="lleg"><span><i style="background:var(--lime)"></i>Capacidad de reducir el impacto</span><span><i style="background:var(--white)"></i>Costo de cambiar una decisión</span></div><svg viewBox="0 0 640 420" role="img" aria-label="A lo largo del ciclo de vida, la capacidad de reducir el impacto cae y el costo de cambiar una decisión sube. Circularia actúa en el diseño; la evaluación habitual llega al final."></svg><div class="ltip" id="itip"></div><p class="rid-n">Esquema conceptual a partir de la regla del 80 % (European Commission, 2012). Pasa el cursor por cada etapa.</p></div>
+        <h2 style="font-size:52px">Convertimos decisiones de diseño en <em>inteligencia de producto</em></h2>
+        <p style="margin-top:30px">Circularia integra información del ciclo de vida con un <b>modelo de evaluación multicriterio</b> que relaciona variables ambientales, sociales y económicas para <b>anticipar impactos</b>, <b>detectar puntos críticos</b> y <b>orientar mejores decisiones</b> de producto.</p>
+        <p class="small muted" style="margin-top:20px;font-size:18px">La inteligencia artificial potencia este conocimiento: no lo reemplaza.</p>
+      </div>
+      <div class="flow-w">
+        <ol class="flow" id="flow" aria-label="Cómo fluye la información en Circularia">
+          <li class="ok"><span>Información del producto</span></li>
+          <li class="dev"><span>Cuestionario dinámico</span></li>
+          <li class="dev"><span>Matriz de análisis multicriterio</span></li>
+          <li class="dev dims"><span>Ambiental</span><span>Social</span><span>Económica</span></li>
+          <li class="ok"><span>Mapa integrado de impactos</span></li>
+          <li class="ok"><span>Puntos críticos</span></li>
+          <li class="fut"><span>Evaluación de alternativas</span></li>
+          <li class="fut end"><span>Decisiones de diseño informadas</span></li>
+        </ol>
+        <div class="flow-l"><span class="ok">En el prototipo</span><span class="dev">En desarrollo</span><span class="fut">Proyectado</span></div>
+      </div>
     </div>
   </div>
 </section>
 
+<!-- 7b · CÓMO FUNCIONA -->
+<section class="s" id="como-funciona" data-toc="Cómo funciona: la matriz multicriterio" aria-label="Cómo funciona">
+  <div class="kick"><span><b>05</b>Cómo funciona</span></div>
+  <div class="over">
+    <h2>Un modelo de inteligencia de producto que <em>conecta todo el ciclo de vida</em></h2>
+    <div class="nums" id="nums">
+      <div><b data-n="6">6</b><span>Etapas</span></div>
+      <div><b data-n="22">22</b><span>Subetapas</span></div>
+      <div><b data-n="8">8</b><span>Familias de impacto</span></div>
+      <div><b data-n="3">3</b><span>Dimensiones</span></div>
+      <div><b data-n="4">4</b><span>Tipos de relación</span></div>
+    </div>
+    <div class="arch">
+      <div><h3>Etapas del ciclo de vida</h3><ol class="stg">
+        <li><i>A</i><b>Diseño</b><span>Anticipar impactos y definir atributos del producto.</span></li>
+        <li><i>B</i><b>Producción</b><span>Materiales, transformación y procesos productivos.</span></li>
+        <li><i>C</i><b>Comercialización</b><span>Distribución, venta y decisiones de mercado.</span></li>
+        <li><i>D</i><b>Consumo</b><span>Uso, mantenimiento, accesibilidad y duración.</span></li>
+        <li><i>E</i><b>Posconsumo</b><span>Recuperación, reparación, reutilización y extensión de vida.</span></li>
+        <li><i>F</i><b>Fin de vida</b><span>Valorización, transformación y disposición final.</span></li>
+      </ol></div>
+      <div><h3>Familias de impacto</h3><ol class="fam">
+        <li><i>01</i>Diseño y circularidad</li><li><i>02</i>Materiales e insumos</li><li><i>03</i>Agua</li><li><i>04</i>Energía y clima</li>
+        <li><i>05</i>Químicos y toxicidad</li><li><i>06</i>Trabajo y derechos</li><li><i>07</i>Economía</li><li><i>08</i>Territorio y comunidad</li>
+      </ol><p class="small muted" style="margin-top:18px">Cada familia se relaciona de forma transversal con las dimensiones ambiental, social y económica.</p></div>
+    </div>
+    <p class="matu"><b>Arquitectura metodológica en desarrollo y validación.</b> 1.474 relaciones iniciales registradas, pendientes de validación por subetapa.</p>
+  </div>
+</section>
+
+<!-- 7c · UNA DECISIÓN -->
+<section class="s" id="una-decision" data-toc="Una decisión, muchas consecuencias" aria-label="Ejemplo: una polera de algodón y poliéster">
+  <div class="kick"><span><b>05</b>Cómo funciona</span></div>
+  <div class="over">
+    <h2>Una decisión, <em>muchas consecuencias</em></h2>
+    <p class="lead">¿Qué pasa cuando una empresa decide fabricar una polera con mezcla de algodón y poliéster?</p>
+    <div class="chain" id="chain">
+      <div class="ch d0"><span class="i">A · Diseño</span><p>Composición, durabilidad prevista, reciclabilidad y costo objetivo.</p></div>
+      <div class="ch"><span class="i">B · Producción</span><p>Consumo de recursos, procesos de transformación y condiciones productivas.</p></div>
+      <div class="ch"><span class="i">C · Comercialización</span><p>Precio, posicionamiento y coherencia entre lo que se comunica y la evidencia.</p></div>
+      <div class="ch"><span class="i">D · Consumo</span><p>Frecuencia de lavado, mantenimiento, resistencia y posible liberación de microfibras.</p></div>
+      <div class="ch"><span class="i">E · Posconsumo</span><p>Reparabilidad, reutilización y posibilidades de recuperación.</p></div>
+      <div class="ch"><span class="i">F · Fin de vida</span><p>Compatibilidad con las tecnologías de separación y reciclaje disponibles.</p></div>
+    </div>
+    <div class="rel">
+      <div><b>PA</b><h3>Anticipatoria</h3><p>Anticipa consecuencias que aparecerán en etapas posteriores.</p></div>
+      <div><b>P</b><h3>Principal</h3><p>Identifica el impacto evaluado directamente en la etapa.</p></div>
+      <div><b>S</b><h3>Secundaria</h3><p>Identifica consecuencias indirectas o complementarias.</p></div>
+      <div><b>H</b><h3>Heredada</h3><p>Mantiene la trazabilidad de una decisión o atributo definido antes.</p></div>
+    </div>
+    <p class="src">Ejemplo ilustrativo de las variables que la metodología permite evaluar. Abajo, los cuatro tipos de relación que conectan una decisión con sus consecuencias.</p>
+  </div>
+</section>
+
 <!-- 8 · PRODUCTO -->
-<section class="s" id="producto" data-toc="Producto: 9 ejes, 4 etapas" aria-label="Producto">
+<section class="s" id="producto" data-toc="El prototipo, hoy" aria-label="Producto">
   <div class="kick"><span><b>05</b>Producto</span></div>
   <div class="over">
     <div class="prod">
-      <div class="amap"><svg id="axes" viewBox="-150 20 900 560" role="img" aria-label="Mapa interactivo: nueve ejes de impacto agrupados en tres dimensiones, medidos en cuatro etapas del ciclo de vida. Cada concepto se puede arrastrar."></svg><p class="rid-n">Arrastra cada concepto. Pasa el cursor para ver qué mide.</p><div class="ltip" id="atip"></div></div>
-      <div>
-        <div class="cols" style="--c:2;--g:48px">
-          <div><h3>Ya funciona</h3><ul>
-            <li>Ficha del proyecto y decisiones en diseño, producción, consumo y posconsumo</li>
-            <li>Cada decisión mueve los ejes en tiempo real</li>
-            <li>Puntos críticos y variación por etapa</li>
-            <li>Reporte PDF para compartir</li>
-          </ul></div>
-          <div class="next"><h3 style="color:var(--mineral)">Lo que viene</h3><ul>
-            <li>IA que interpreta etiquetas y fotografías</li>
-            <li>Banco de materiales con composición y precio unitario</li>
-            <li>QR que muestra los atributos sostenibles al consumidor final</li>
-            <li>Recomendación de proveedores certificados y con stock</li>
-          </ul></div>
-        </div>
+      <div class="amap"><svg id="axes" viewBox="-150 20 900 560" role="img" aria-label="Mapa interactivo de los ejes de visualización del prototipo: nueve ejes agrupados en tres dimensiones, en cuatro etapas. Cada concepto se puede arrastrar."></svg><p class="rid-n">Ejes de visualización del prototipo. Arrastra cada concepto y pasa el cursor para ver qué mide.</p><div class="ltip" id="atip"></div></div>
+      <div class="prod-t">
+        <h2 style="font-size:46px">El prototipo, <em>hoy</em></h2>
+        <p>La herramienta en línea registra el proyecto, evalúa las decisiones en 4 etapas y las muestra en 9 ejes agrupados en 3 dimensiones, con puntos críticos, visualización dinámica y reporte PDF.</p>
+        <p class="small muted">Los 9 ejes son la capa de visualización del prototipo. La metodología trabaja con 6 etapas y 8 familias de impacto; la correspondencia entre ambos modelos está en desarrollo.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8b · MADUREZ -->
+<section class="s" id="madurez" data-toc="Prototipo, metodología y evolución" aria-label="Niveles de madurez">
+  <div class="kick"><span><b>05</b>Producto</span></div>
+  <div class="over">
+    <h2>Lo que funciona, lo que construimos y <em>lo que viene</em></h2>
+    <div class="mat">
+      <div class="ok"><span class="tag">Prototipo funcional</span><ul>
+        <li>Registro de proyectos</li><li>Evaluación en 4 etapas</li><li>Visualización en 9 ejes</li><li>Identificación de puntos críticos</li><li>Visualización dinámica</li><li>Reporte PDF</li></ul></div>
+      <div class="dev"><span class="tag">Desarrollo metodológico</span><ul>
+        <li>6 etapas del ciclo de vida</li><li>8 familias de impacto</li><li>3 dimensiones de sostenibilidad</li><li>Reglas de activación</li><li>Relaciones anticipatorias y heredadas</li><li>Indicadores y evidencias</li><li>Validación de relaciones por subetapa</li></ul></div>
+      <div class="fut"><span class="tag">Evolución proyectada</span><ul>
+        <li>Interpretación de etiquetas con IA</li><li>Reconocimiento de imágenes</li><li>Recomendaciones inteligentes</li><li>Banco de materiales enriquecido</li><li>Integración con proveedores</li><li>Trazabilidad mediante QR</li><li>Integración multiusuario y empresarial</li></ul></div>
     </div>
   </div>
 </section>
 
 <!-- 9 · BENEFICIOS -->
-<section class="s" id="beneficios" data-toc="Beneficios" aria-label="Beneficios">
+<section class="s" id="beneficios" data-toc="Beneficios para la empresa" aria-label="Beneficios">
   <div class="kick"><span><b>05</b>Beneficios</span></div>
   <div class="over">
-    <h2>Sostenibilidad que también es <em>negocio</em></h2>
-    <div class="cols align" style="--c:4;--g:36px 40px;margin-top:44px">
-      <div class="ben"><span class="tag">Rentabilidad</span><h3>Aumento de la rentabilidad</h3><p>Productos reparables y reciclables abren ingresos más estables.</p></div>
-      <div class="ben"><span class="tag">Costos</span><h3>Reducción de costos</h3><p>Durabilidad y materiales reciclados reducen la logística inversa y la volatilidad.</p></div>
-      <div class="ben"><span class="tag">Operaciones</span><h3>Eficiencia operativa</h3><p>Cadenas de suministro más resilientes y menos amenazas reputacionales.</p></div>
-      <div class="ben"><span class="tag">Financiamiento</span><h3>Acceso a capital</h3><p>Acceso a subsidios, tasas preferenciales y beneficios tributarios.</p></div>
-      <div class="ben"><span class="tag">Mercado</span><h3>Competitividad</h3><p>La oferta circular fideliza y posiciona: la reputación genera retorno.</p></div>
-      <div class="ben"><span class="tag">Trazabilidad</span><h3>Registro y reportabilidad</h3><p>Productos registrados por área y diseñador; un QR los muestra al consumidor.</p></div>
-      <div class="ben"><span class="tag">Regulatorio</span><h3>Menos riesgos</h3><p>Los puntos críticos, a tiempo: preparación para leyes como la REP.</p></div>
-      <div class="ben"><span class="tag">Materiales</span><h3>Base de datos de insumos</h3><p>Banco de insumos con composición, precio y proveedores certificados.</p></div>
+    <h2>Lo que gana <em>la empresa</em></h2>
+    <div class="cols align" style="--c:3;--g:40px 48px;margin-top:44px">
+      <div class="ben"><h3>Mejores decisiones de producto</h3><p>Evaluar alternativas antes de comprometer recursos.</p><p class="ind"><span>Indicador</span>Alternativas evaluadas.</p></div>
+      <div class="ben"><h3>Menos sobrecostos</h3><p>Identificar problemas antes de producir.</p><p class="ind"><span>Indicador</span>Costos de rediseño y reprocesos evitados.</p></div>
+      <div class="ben"><h3>Eficiencia operacional</h3><p>Integrar la información entre áreas.</p><p class="ind"><span>Indicador</span>Tiempo destinado a reunir y consolidar información.</p></div>
+      <div class="ben"><h3>Gestión de riesgos</h3><p>Detectar brechas de información y exposición regulatoria.</p><p class="ind"><span>Indicador</span>Riesgos identificados a tiempo.</p></div>
+      <div class="ben"><h3>Circularidad</h3><p>Evaluar estrategias de extensión de vida y recuperación.</p><p class="ind"><span>Indicador</span>Atributos circulares incorporados.</p></div>
+      <div class="ben"><h3>Trazabilidad</h3><p>Documentar decisiones, indicadores y evidencias.</p><p class="ind"><span>Indicador</span>Información respaldada.</p></div>
     </div>
+    <p class="src">Indicadores potenciales para medir el valor de Circularia en cada piloto.</p>
   </div>
 </section>
 
@@ -656,18 +873,18 @@ table.cmp{min-width:640px;font-size:16px}
       <div>
         <h2 style="font-size:48px">Partimos por la moda en Chile, <em>pensando en Latinoamérica</em></h2>
         <table class="mk-tb">
-          <thead><tr><th scope="col"><span class="sr">Nivel</span></th><th scope="col">Chile · RM</th><th scope="col">Latinoamérica</th></tr></thead>
+          <thead><tr><th scope="col"><span class="sr">Nivel</span></th><th scope="col">Chile · RM</th><th scope="col">Latinoamérica*</th></tr></thead>
           <tbody>
-            <tr><th scope="row">TAM</th><td class="cl">90<small>millones</small></td><td>1,369<small>billones</small></td></tr>
+            <tr><th scope="row">TAM</th><td class="cl">90<small>millones</small></td><td>1.369<small>millones</small></td></tr>
             <tr><th scope="row">SAM</th><td class="cl">62,5<small>millones</small></td><td>773,5<small>millones</small></td></tr>
             <tr><th scope="row">SOM</th><td class="cl">6<small>millones</small></td><td>15,65<small>millones</small></td></tr>
           </tbody>
         </table>
-        <p class="mk-n">En Latinoamérica, el SOM equivale a unas <b style="font-weight:500;color:var(--lime)">560 empresas potenciales</b> en el corto y mediano plazo, en una estimación conservadora.</p>
+        <p class="mk-n">En Latinoamérica, el SOM equivale a unas <b style="font-weight:500;color:var(--lime)">560 empresas potenciales</b> en el corto y mediano plazo, en una estimación conservadora. En Chile, un SOM de USD 6 millones equivale a entre <b style="font-weight:500;color:var(--white)">120 y 400 clientes activos</b>, según un ticket anual de USD 15.000 a 50.000.</p>
         <div class="mk-lab"><span>Fase inicial</span><b>Región Metropolitana, donde está la mayoría de los centros de operaciones</b><span>Método</span><b>Bottom-up por códigos de actividad económica</b><span>Universo</span><b>Manufactura, confección y retail con marca propia, sin microempresas</b></div>
-        <p class="src">Fuente: estimación propia, postulación a Semilla Inicia 2026.</p>
+        <p class="src">Fuente: estimación propia, postulaciones a Semilla Inicia 2026 y Start-Up Chile. * Latinoamérica: estimación preliminar, en revisión.</p>
       </div>
-      <div class="strips"><svg id="strips" viewBox="0 0 440 540" role="img" aria-label="Tiras de mercado en escala logarítmica: Chile, TAM 90 millones, SAM 62,5 y SOM 6; Latinoamérica, TAM 1,369 billones, SAM 773,5 millones y SOM 15,65 millones de dólares."></svg><p class="cap">Cifras en USD, escala logarítmica.</p></div>
+      <div class="strips"><svg id="strips" viewBox="0 0 440 540" role="img" aria-label="Tiras de mercado en escala logarítmica: Chile, TAM 90 millones, SAM 62,5 y SOM 6; Latinoamérica, TAM 1.369 millones, SAM 773,5 millones y SOM 15,65 millones de dólares."></svg><p class="cap">Cifras en USD, escala logarítmica.</p></div>
     </div>
   </div>
 </section>
@@ -677,20 +894,26 @@ table.cmp{min-width:640px;font-size:16px}
   <div class="kick"><span><b>07</b>Competencia</span></div>
   <div class="over">
     <h2>Lo que nos <em>diferencia</em></h2>
-    <div class="cmp-wrap">
-    <table class="cmp">
-      <thead><tr><th scope="col"><span class="sr">Capacidad</span></th><th scope="col">Consultorías /<br>trazabilidad</th><th scope="col">Certificadoras /<br>medidoras</th><th scope="col" class="us"><svg viewBox="0 0 2576 469" role="img" aria-label="Circularia"><use href="#lk"/></svg></th></tr></thead>
-      <tbody>
-        <tr><td>Visión sistémica del ciclo de vida, desde el diseño</td><td class="p">Parcial</td><td class="n">✕ No</td><td class="us y">✓ Sí</td></tr>
-        <tr><td>Análisis cruzado de variables del negocio</td><td class="p">Parcial</td><td class="n">✕ No</td><td class="us y">✓ Sí</td></tr>
-        <tr><td>Identificación de puntos críticos de impacto</td><td class="n">✕ No</td><td class="y">✓ Sí</td><td class="us y">✓ Sí</td></tr>
-        <tr><td>IA para mejora continua</td><td class="p">Parcial</td><td class="p">Parcial</td><td class="us y">✓ Sí</td></tr>
-        <tr><td>Adaptado a la realidad latinoamericana</td><td class="n">✕ No</td><td class="n">✕ No</td><td class="us y">✓ Sí</td></tr>
-        <tr><td>Personalizable según la empresa</td><td class="n">✕ No</td><td class="n">✕ No</td><td class="us y">✓ Sí</td></tr>
-        <tr><td>Intervención al inicio del proceso</td><td class="p">Parcial</td><td class="n">✕ No</td><td class="us y">✓ Sí</td></tr>
-      </tbody>
-    </table>
+    <div class="cmp2">
+      <div>
+        <p class="quote" style="font-size:clamp(24px,2.2vw,34px)">Una metodología <mark>multicriterio, anticipatoria y relacional</mark> que integra lo ambiental, lo social y lo económico en las decisiones de diseño, adaptada a las condiciones productivas de Latinoamérica.</p>
+        <p class="crit-h">Criterios de comparación más relevantes</p>
+        <ul class="crit"><li>Relaciones entre etapas del ciclo de vida</li><li>Anticipación de impactos posteriores</li><li>Cuestionario dinámico y condicional</li><li>Adaptación al contexto latinoamericano</li></ul>
+      </div>
+      <table class="comp">
+        <thead><tr><th scope="col">Referente</th><th scope="col">Por qué lo miramos</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Circula.Metrics</th><td>Cercanía territorial, trazabilidad y sostenibilidad de producto.</td></tr>
+          <tr><th scope="row">Green Story</th><td>Evaluación ambiental y decisiones de ecodiseño textil.</td></tr>
+          <tr><th scope="row">Carbonfact</th><td>Desempeño ambiental de productos de moda.</td></tr>
+          <tr><th scope="row">GreenStitch</th><td>Gestión de sostenibilidad para la industria textil.</td></tr>
+          <tr><th scope="row">Makersite</th><td>Inteligencia de producto y evaluación de alternativas.</td></tr>
+          <tr><th scope="row">Worldly / Higg Index</th><td>Referente sectorial de evaluación de sostenibilidad.</td></tr>
+          <tr><th scope="row">Excel y consultoría</th><td>Lo que usan las empresas que aún no adoptan software especializado.</td></tr>
+        </tbody>
+      </table>
     </div>
+    <p class="src">Selección a partir del análisis propio de 20 competidores y sustitutos.</p>
   </div>
 </section>
 
@@ -714,7 +937,7 @@ table.cmp{min-width:640px;font-size:16px}
         <div class="lleg"><span><i style="background:var(--lime)"></i>Enterprise</span><span><i style="background:var(--white)"></i>Empresa mediana</span><span><i style="background:rgba(255,255,255,.18);height:10px"></i>Rango de precio</span></div>
         <svg viewBox="0 0 640 340" role="img" aria-label="Ingreso acumulado por cliente en cinco años, solo suscripción. Enterprise llega a entre 150 y 250 mil dólares; empresa mediana, a entre 75 y 125 mil."></svg>
         <div class="ltip" id="ltip" role="status"></div>
-        <p class="rid-n" style="max-width:none">Solo suscripción, punto medio y rango de precio. El FEE de implementación y la expansión suben la curva.</p>
+        <p class="rid-n" style="max-width:none">Solo suscripción, punto medio y rango de precio. El FEE de implementación y la expansión suben la curva. Precios proyectados, sujetos a validación comercial.</p>
       </div>
       <dl class="nom">
         <div><dt>ACV, enterprise</dt><dd>USD 30.000–50.000</dd><small>Valor anual del contrato.</small></div>
@@ -727,83 +950,21 @@ table.cmp{min-width:640px;font-size:16px}
   </div>
 </section>
 
-<!-- 14b · LEAN CANVAS -->
-<section class="s" id="lean-canvas" data-toc="Lean Canvas" aria-label="Lean Canvas">
-  <div class="kick"><span><b>08</b>Lean Canvas</span></div>
+<!-- 14a · QUIÉN COMPRA -->
+<section class="s" id="clientes" data-toc="Quién compra y quién usa" aria-label="Quién compra y quién usa">
+  <div class="kick"><span><b>08</b>Modelo de negocio</span></div>
   <div class="over">
-    <div class="lc">
-      <div class="lc-b" style="grid-area:soc"><h3>Socios clave</h3><ul>
-        <li><b>Gremios:</b> Cámara de Comercio de Santiago, ASIPLA, Moda Chile, Chile Diseño y Federación del Calzado</li>
-        <li><b>Sector público:</b> Ministerio del Medio Ambiente y ProChile</li>
-        <li>Certificadoras y proveedores certificados: Empresa B, Comercio Justo, certificación de origen</li>
-        <li>Laboratorios que validen la composición de materiales importados</li>
-        <li>Consultoras de análisis de ciclo de vida</li>
-        <li>Academia y centros de innovación</li>
-        <li>Proveedores de nube e IA</li>
-      </ul></div>
-      <div class="lc-b" style="grid-area:act"><h3>Actividades clave</h3><ul>
-        <li>Desarrollo del SaaS</li>
-        <li><b>Base de datos de materiales:</b> impactos de fibras y procesos del mercado latino (CO₂, agua, toxicidad)</li>
-        <li><b>Entrenamiento del modelo de IA:</b> variables sociales y culturales convertidas en métricas accionables</li>
-        <li><b>Evangelización:</b> talleres para equipos de diseño y compras</li>
-        <li>Marketing, ranking de sostenibilidad y soporte</li>
-        <li>Seguridad: ISO 27000 y pruebas de penetración</li>
-      </ul></div>
-      <div class="lc-b" style="grid-area:rec"><h3>Recursos clave</h3><ul>
-        <li><b>Intelectuales:</b> algoritmo propietario basado en el triple resultado y en Bürdek, con matriz de impacto multicriterio</li>
-        <li><b>Tecnológicos:</b> plataforma de IA y motor de visualización de datos</li>
-        <li><b>Humanos:</b> diseño de productos, sostenibilidad textil, ingeniería de producto, IA y datos</li>
-        <li><b>Datos:</b> materiales, normativa regional (Ley REP) y factores de impacto</li>
-      </ul></div>
-      <div class="lc-b lc-v" style="grid-area:val"><h3>Propuesta de valor</h3>
-        <p>Ayudamos a empresas productoras, inicialmente de moda y textil, a <b>disminuir su impacto</b>: decisiones mejor informadas, materiales y procesos optimizados desde el origen, menos riesgos regulatorios y reputacionales, y una <b>transición de lo lineal a lo circular</b>, eficiente y competitiva, desde el diseño hasta el fin de la vida útil.</p>
-        <div class="lc-pr"><span><b>Preventiva</b> → diseño</span><span><b>Reactiva</b> → gestión de residuos</span></div>
-      </div>
-      <div class="lc-b" style="grid-area:ven"><h3>Ventaja injusta</h3><ul>
-        <li><b>Localización:</b> conocemos la normativa y la cadena de suministro latinoamericana (92 % importada), que el software europeo no prioriza</li>
-        <li><b>Foco en el diseño:</b> intervención preventiva antes de fabricar, no solo medición del daño ex post</li>
-      </ul></div>
-      <div class="lc-b" style="grid-area:rel"><h3>Relación con clientes</h3><ul>
-        <li>Directa y cercana con gerencias y jefaturas: reuniones, newsletters y mailing</li>
-        <li>De utilidad con equipos de diseño: soporte y feedback</li>
-        <li><b>Fidelización:</b> co-creación del dashboard con los primeros clientes, alertas de cumplimiento y una comunidad de líderes de diseño circular</li>
-      </ul></div>
-      <div class="lc-b" style="grid-area:can"><h3>Canales</h3><ul>
-        <li><b>Venta directa consultiva:</b> redes de las fundadoras y referidos del ecosistema empresarial</li>
-        <li><b>Reuniones presenciales</b> con tomadores de decisión</li>
-        <li><b>Eventos y ferias</b> a través de entidades gremiales</li>
-        <li><b>Pilotos</b> para validar el valor</li>
-        <li><b>Digitales:</b> LinkedIn, con contenidos sobre el cumplimiento de la Ley REP, y webinars técnicos sobre el triple resultado (TBL) de Elkington aplicado a la industria</li>
-      </ul></div>
-      <div class="lc-b" style="grid-area:seg"><h3>Segmentos</h3><ol>
-        <li><b>Retailers latinoamericanos</b></li>
-        <li><b>Marcas de diseño autoral</b></li>
-        <li>Proveedores</li>
-        <li>Importadores (add-on)</li>
-      </ol><p class="lc-n">Usuarios: gerencias, jefaturas de área, product managers y diseñadores. Más adelante: marcas importadoras y otras industrias como packaging, alimentos, mobiliario y decoración.</p></div>
-      <div class="lc-b" style="grid-area:ear"><h3>Primeros usuarios</h3><ul>
-        <li>Product managers</li>
-        <li>Consultores en sostenibilidad</li>
-        <li>Importadores de ropa bajo presión de la Ley REP</li>
-        <li>Marcas locales de fast fashion en transición, que deben mostrar avances reales</li>
-      </ul></div>
-      <div class="lc-b" style="grid-area:cos"><h3>Estructura de costos</h3><ul class="lc-2">
-        <li><b>Desarrollo tecnológico:</b> fullstack, IA, datos, UX/UI y producto</li>
-        <li><b>Infraestructura:</b> nube y APIs de modelos de lenguaje</li>
-        <li><b>Ventas y marketing:</b> comisiones B2B y eventos</li>
-        <li><b>Legal:</b> registro del algoritmo, protección de datos e ISO 27000</li>
-        <li>Soporte TI y customer success</li>
-      </ul></div>
-      <div class="lc-b" style="grid-area:ing"><h3>Fuentes de ingreso</h3><ul class="lc-2">
-        <li><b>Implementación:</b> FEE inicial</li>
-        <li><b>Suscripción anual:</b> USD 15.000 a 25.000 (medianas) y 30.000 a 50.000 (enterprise)</li>
-        <li><b>Módulos adicionales:</b> reportes, portafolios y benchmarking sectorial</li>
-        <li><b>Inteligencia agregada</b></li>
-      </ul></div>
+    <h2>Quién compra, quién usa y <em>quién se beneficia</em></h2>
+    <div class="roles">
+      <div><span class="i">Cliente</span><p>Empresa productora, retailer con marca propia o marca que decide sobre sus productos.</p></div>
+      <div><span class="i">Comprador económico</span><p>Gerencia general, de producto, operaciones, innovación o sostenibilidad, según la empresa.</p></div>
+      <div class="hi"><span class="i">Usuario principal</span><p>Diseñadores, desarrolladores de producto y product managers.</p></div>
+      <div><span class="i">Usuarios complementarios</span><p>Compras, abastecimiento, producción, marketing y sostenibilidad.</p></div>
+      <div><span class="i">Beneficiario</span><p>La organización y su cadena de valor.</p></div>
     </div>
-    <p class="lc-f">Compromiso esperado: destinar un porcentaje de la facturación total a una fundación.</p>
   </div>
 </section>
+
 
 <!-- 13 · CANALES -->
 <section class="s" id="canales" data-toc="Canales de venta" aria-label="Canales de venta">
@@ -819,20 +980,48 @@ table.cmp{min-width:640px;font-size:16px}
       <div class="prob"><span class="i">Ecosistema</span><h3>Eventos y ferias</h3><p>Participación a través de entidades gremiales.</p></div>
       <div class="prob"><span class="i">Validación</span><h3>Pilotos</h3><p>Prueban el valor de la propuesta y abren relaciones de largo plazo.</p></div>
     </div>
+    <div class="fun" id="fun">
+      <p class="fun-h">Metas iniciales del embudo comercial</p>
+      <div class="fs" style="--w:100%"><i></i><b>20</b><span>Empresas contactadas</span><em></em></div>
+      <div class="fs" style="--w:50%"><i></i><b>10</b><span>Reuniones exploratorias</span><em>50 %</em></div>
+      <div class="fs" style="--w:25%"><i></i><b>5</b><span>Demostraciones</span><em>50 %</em></div>
+      <div class="fs" style="--w:10%"><i></i><b>2</b><span>Validaciones o pilotos</span><em>40 %</em></div>
+      <div class="fs tbv" style="--w:10%"><i></i><b>—</b><span>Contratos anuales, por validar</span><em></em></div>
+      <p class="src" style="padding-top:12px">Metas, no resultados comerciales obtenidos.</p>
+    </div>
   </div>
 </section>
 <!-- 13b · ESCALAMIENTO -->
 <section class="s" id="salida" data-toc="Escalamiento" aria-label="Escalamiento">
   <div class="kick"><span><b>09</b>Salida al mercado</span></div>
   <div class="over">
-    <h2>Empezamos por la moda y <em>escalamos</em> a otras industrias creativas</h2>
-    <div class="scale">
-      <div class="hoy"><span class="tag">Hoy</span><h3>Moda y textil</h3><p>Herramienta de evaluación en línea y entrevistas de validación con la industria.</p></div>
-      <div><span class="tag" style="opacity:.7">Luego</span><h3>Otras industrias creativas</h3><ul><li>Decoración y mobiliario</li><li>Packaging</li><li>Diseño gráfico</li></ul></div>
-    </div>
+    <h2>Primero profundidad en moda, <em>luego geografía</em></h2>
+    <ol class="route">
+      <li class="hoy"><span class="i">01 · Hoy</span><b>Chile</b><small>Moda y textil</small><p>Validar el producto, la disposición a pagar y el modelo comercial.</p></li>
+      <li><span class="i">02</span><b>Chile</b><small>Moda y textil</small><p>Consolidar clientes recurrentes y estandarizar la implementación.</p></li>
+      <li><span class="i">03</span><b>México</b><small>Moda y textil</small><p>Validar la replicabilidad internacional.</p></li>
+      <li><span class="i">04</span><b>Latinoamérica</b><small>Moda y textil</small><p>Escalar comercialmente.</p></li>
+      <li><span class="i">05</span><b>Mercados validados</b><small>Nuevas industrias</small><p>Decoración y mobiliario, packaging y diseño gráfico.</p></li>
+    </ol>
+    <p class="lead" style="margin-top:40px">Cada industria nueva exige revisar materiales, indicadores, taxonomías, procesos, evidencias y reglas de activación. Por eso, primero se profundiza y después se diversifica.</p>
   </div>
 </section>
 <!-- 13c · ENTREVISTAS -->
+<!-- 13c0 · EVIDENCIA -->
+<section class="s" id="evidencia" data-toc="Validación: la evidencia que tenemos" aria-label="Evidencia de validación">
+  <div class="kick"><span><b>09</b>Validación</span></div>
+  <div class="over">
+    <h2>Hemos contrastado el problema con <em>actores de la industria</em></h2>
+    <div class="nums ev">
+      <div><b data-n="4">4</b><span>Entrevistas en profundidad documentadas, en análisis.</span></div>
+      <div><b data-n="6">6</b><span>Cartas de apoyo de profesionales de retail, industria textil, internacionalización, tecnología y cultura organizacional.</span></div>
+      <div><b data-n="1">1</b><span>Prototipo funcional en línea, con pruebas preliminares con usuarios.</span></div>
+      <div><b data-n="20">20</b><span>Competidores y sustitutos analizados.</span></div>
+      <div><b data-n="1474">1.474</b><span>Relaciones iniciales en la arquitectura multicriterio, en validación.</span></div>
+    </div>
+  </div>
+</section>
+
 <section class="s" id="entrevistas" data-toc="Lo que escuchamos en las entrevistas" aria-label="Entrevistas de validación">
   <div class="kick"><span><b>09</b>Validación</span></div>
   <div class="over">
@@ -879,16 +1068,29 @@ table.cmp{min-width:640px;font-size:16px}
   </div>
 </section>
 
+<!-- 15b · HITOS -->
+<section class="s" id="hitos" data-toc="Estado actual y próximos pasos" aria-label="Hitos">
+  <div class="kick"><span><b>10</b>Hitos</span></div>
+  <div class="over">
+    <h2>Dónde estamos y <em>qué sigue</em></h2>
+    <div class="mile">
+      <div class="ok"><span class="tag">Logrado</span><ul><li>Prototipo funcional</li><li>Entrevistas y pruebas preliminares</li><li>Análisis competitivo</li><li>Fondo Semilla Inicia Mujeres 2026</li></ul></div>
+      <div class="dev"><span class="tag">En curso</span><ul><li>Taxonomía de impactos</li><li>Arquitectura multicriterio</li><li>Validación de las relaciones entre variables</li></ul></div>
+      <div class="fut"><span class="tag">Próximo</span><ul><li>Evolución hacia el MVP</li><li>Pilotos con empresas</li><li>Conversión de pilotos a contratos</li><li>Escalamiento comercial</li></ul></div>
+    </div>
+  </div>
+</section>
+
 <!-- 16 · EQUIPO -->
 <section class="s" id="equipo" data-toc="Equipo" aria-label="Equipo">
   <div class="kick"><span><b>11</b>Equipo</span></div>
   <div class="over">
-    <p class="quote" style="font-size:38px;margin:0;max-width:1300px">Si repensamos la manera de producir desde nuestra realidad regional, transformamos la industria. Con un ejercicio responsable, ético y sostenible, <mark>Latinoamérica será el referente global de desarrollo.</mark></p>
+    <h2 style="max-width:1300px">Un equipo que integra industria, diseño, sostenibilidad, <em>tecnología, regulación y estrategia</em></h2>
     <div class="team">
-      <div><div class="ph ph-img"><img src="img/natalia.jpg" alt="Natalia Yáñez G." loading="lazy"></div><span class="tag">Socia fundadora</span><h3>Natalia Yáñez G.</h3><p class="role muted">Diseñadora y académica</p><p class="area">Negocio y estrategia</p></div>
-      <div><div class="ph ph-img"><img src="img/javiera.jpg" alt="Javiera Alvear S." loading="lazy" style="object-position:50% 30%"></div><span class="tag">Socia fundadora</span><h3>Javiera Alvear S.</h3><p class="role muted">Diseñadora y académica</p><p class="area">Creativo y producto</p></div>
-      <div><div class="ph ph-img"><img src="img/clara.jpg" alt="Clara Zucchino" loading="lazy" style="object-position:50% 18%"></div><span class="tag">Socia fundadora</span><h3>Clara Zucchino</h3><p class="role muted">Abogada experta en regulatorio</p><p class="area">Tecnología, regulación y escalamiento</p></div>
-      <div><div class="ph ph-img"><img src="img/fabian.jpg" alt="Fabián Elgueta" loading="lazy" style="object-position:50% 22%"></div><span class="tag" style="visibility:hidden" aria-hidden="true">Equipo</span><h3>Fabián Elgueta</h3><p class="role muted">Diseñador y desarrollador de producto</p></div>
+      <div><div class="ph ph-img"><img src="img/natalia.jpg" alt="Natalia Yáñez G." loading="lazy"></div><span class="tag">Socia fundadora</span><h3>Natalia Yáñez G.</h3><p class="role muted">Diseñadora y académica</p><p class="area">Negocio y estrategia</p><p class="exp">Más de 15 años en diseño, sostenibilidad, innovación aplicada, emprendimiento y dirección académica.</p></div>
+      <div><div class="ph ph-img"><img src="img/javiera.jpg" alt="Javiera Alvear S." loading="lazy" style="object-position:50% 30%"></div><span class="tag">Socia fundadora</span><h3>Javiera Alvear S.</h3><p class="role muted">Diseñadora y académica</p><p class="area">Creativo y producto</p><p class="exp">Diseñadora industrial, candidata a Magíster en Ciencias del Diseño. Identidad, experiencia de usuario y visualización de información.</p></div>
+      <div><div class="ph ph-img"><img src="img/clara.jpg" alt="Clara Zucchino" loading="lazy" style="object-position:50% 18%"></div><span class="tag">Socia fundadora</span><h3>Clara Zucchino</h3><p class="role muted">Abogada experta en regulatorio</p><p class="area">Tecnología, regulación y escalamiento</p><p class="exp">Innovación, negocios tecnológicos, cumplimiento regulatorio y crecimiento en Betterfly, Cornershop y Cells for Cells.</p></div>
+      <div><div class="ph ph-img"><img src="img/fabian.jpg" alt="Fabián Elgueta" loading="lazy" style="object-position:50% 22%"></div><span class="tag" style="visibility:hidden" aria-hidden="true">Equipo</span><h3>Fabián Elgueta</h3><p class="role muted">Diseñador y desarrollador de producto</p><p class="exp">Productos digitales, tecnología, UX e inteligencia artificial.</p></div>
     </div>
   </div>
 </section>
@@ -897,26 +1099,28 @@ table.cmp{min-width:640px;font-size:16px}
 <section class="s" id="raices" data-toc="Raíces en el Sur Global" aria-label="Raíces en el Sur Global">
   <div class="kick"><span><b>11</b>Nuestra identidad</span></div>
   <div class="over">
-    <h2>Raíces en el <em>Sur Global</em></h2>
-    <div class="cols align" style="--c:3;--g:56px;--r:2;margin-top:48px">
-      <div class="root"><h3>Contexto latinoamericano</h3><p>Regulación local y regional, cadenas de abastecimiento propias y mercados emergentes con lógicas lineales distintas a las de Europa.</p></div>
-      <div class="root"><h3>Sistemas vivos como referencia</h3><p>Un enfoque circular inspirado en los ecosistemas de la región: nada se pierde, todo se transforma.</p></div>
-      <div class="root"><h3>Tecnología con propósito</h3><p>IA al servicio de decisiones humanas y sistémicas. No reemplaza el criterio: lo potencia y lo integra.</p></div>
+    <p class="quote" style="font-size:clamp(24px,2.4vw,36px);margin:0;max-width:1300px">Si repensamos la manera de producir desde nuestra realidad regional, transformamos la industria. Con un ejercicio responsable, ético y sostenible, <mark>Latinoamérica será el referente global de desarrollo.</mark></p>
+    <div class="cols align" style="--c:4;--g:40px;--r:2;margin-top:56px">
+      <div class="root"><h3>Contexto latinoamericano</h3><p>Adaptación a las regulaciones, las capacidades productivas y la información disponible en la región.</p></div>
+      <div class="root"><h3>Sistemas vivos</h3><p>Evaluación de interdependencias y de los ciclos de los materiales.</p></div>
+      <div class="root"><h3>Tecnología con propósito</h3><p>Inteligencia artificial que acompaña las decisiones humanas.</p></div>
+      <div class="root"><h3>Circularidad</h3><p>Oportunidades de extender la vida útil, recuperar materiales y reducir impactos.</p></div>
     </div>
   </div>
 </section>
 
 <!-- 18 · SOLICITUD -->
-<section class="s ask" id="buscamos" data-toc="Lo que buscamos" aria-label="Lo que buscamos">
-  <canvas data-field data-form="0" data-seed="7.4" aria-hidden="true" style="left:58%;width:42%"></canvas>
-  <div class="kick"><span><b>12</b>Lo que buscamos</span></div>
-  <div class="over" style="max-width:820px">
-    <h2>¿Incorporarías una herramienta como <em>Circularia</em> en tu empresa?</h2>
-    <div class="tbd" style="margin-top:48px"><ul>
-      <li>Monto que buscamos y tipo de apoyo: inversión, piloto o alianza</li>
-      <li>Uso de los fondos: producto, IA, equipo, comercial</li>
-      <li>Qué hitos se logran con ese monto y en qué plazo</li>
-    </ul></div>
+<section class="s ask" id="buscamos" data-toc="Qué necesitamos validar" aria-label="Qué necesitamos validar">
+  <canvas data-field data-form="0" data-seed="7.4" aria-hidden="true" style="left:70%;width:30%"></canvas>
+  <div class="kick"><span><b>12</b>Próximos desafíos</span></div>
+  <div class="over" style="max-width:860px">
+    <h2>¿Qué necesitamos validar para <em>avanzar</em>?</h2>
+    <div class="askq">
+      <div><span class="i">01 · Foco de mercado</span><p>¿Estamos priorizando el segmento con mayor necesidad, capacidad de adopción y disposición a pagar?</p></div>
+      <div><span class="i">02 · Desarrollo tecnológico</span><p>¿Qué funcionalidades priorizar para un MVP comercialmente atractivo y metodológicamente sólido?</p></div>
+      <div><span class="i">03 · Modelo de negocio</span><p>¿Cómo validar el retorno económico de Circularia y estructurar precios competitivos?</p></div>
+      <div><span class="i">04 · Escalamiento</span><p>¿Cuál es la ruta más eficiente para convertir validaciones en pilotos pagados y contratos recurrentes?</p></div>
+    </div>
   </div>
 </section>
 
@@ -926,26 +1130,103 @@ table.cmp{min-width:640px;font-size:16px}
   <div class="shade"></div>
   <div class="over">
     <svg class="lk" viewBox="0 0 2576 469" role="img" aria-label="Circularia"><use href="#lk"/></svg>
-    <p class="lead" style="font-size:30px;color:var(--white);margin-top:36px">Transforma tu proceso, impulsa tu futuro</p>
+    <p class="quote" style="margin-top:40px;color:var(--white)">La industria no necesita producir más.<br><mark>Necesita decidir mejor.</mark></p>
+    <p class="slogan">Transforma tu proceso, impulsa tu futuro.</p>
     <div class="verbs"><span>trabajemos</span><span>colaboremos</span><span>contribuyamos</span></div>
   </div>
 </section>
 
 <!-- 20 · FUENTES -->
+<!-- ANEXO · CANVAS -->
+<section class="s" id="lean-canvas" data-toc="Anexo: canvas del modelo de negocio" aria-label="Canvas del modelo de negocio">
+  <div class="kick"><span><b>Anexo</b>Canvas del modelo de negocio</span></div>
+  <div class="over">
+    <div class="lc">
+      <div class="lc-b" style="grid-area:soc"><h3>Aliados potenciales</h3><ul>
+        <li><b>Gremios:</b> Cámara de Comercio de Santiago, ASIPLA, Moda Chile, Chile Diseño y Federación del Calzado</li>
+        <li><b>Sector público:</b> Ministerio del Medio Ambiente y ProChile</li>
+        <li>Certificadoras y proveedores certificados: Empresa B, Comercio Justo, certificación de origen</li>
+        <li>Laboratorios que validen la composición de materiales importados</li>
+        <li>Consultoras de análisis de ciclo de vida</li>
+        <li>Academia y centros de innovación</li>
+        <li>Proveedores de nube e IA</li>
+      </ul></div>
+      <div class="lc-b" style="grid-area:act"><h3>Actividades clave</h3><ul>
+        <li>Desarrollo del SaaS</li>
+        <li><b>Base de datos de materiales (en desarrollo):</b> impactos de fibras y procesos del mercado latino (CO₂, agua, toxicidad)</li>
+        <li><b>Entrenamiento del modelo de IA:</b> variables sociales y culturales convertidas en métricas accionables</li>
+        <li><b>Evangelización:</b> talleres para equipos de diseño y compras</li>
+        <li>Marketing, ranking de sostenibilidad y soporte</li>
+        <li>Seguridad: ISO 27000 y pruebas de penetración como objetivo</li>
+      </ul></div>
+      <div class="lc-b" style="grid-area:rec"><h3>Recursos clave</h3><ul>
+        <li><b>Intelectuales:</b> metodología multicriterio de desarrollo propio, basada en el triple resultado y en Bürdek</li>
+        <li><b>Tecnológicos:</b> plataforma de IA y motor de visualización de datos</li>
+        <li><b>Humanos:</b> diseño de productos, sostenibilidad textil, ingeniería de producto, IA y datos</li>
+        <li><b>Datos:</b> materiales, normativa regional (Ley REP) y factores de impacto</li>
+      </ul></div>
+      <div class="lc-b lc-v" style="grid-area:val"><h3>Propuesta de valor</h3>
+        <p>Ayudamos a empresas productoras, inicialmente de moda y textil, a <b>disminuir su impacto</b>: decisiones mejor informadas, materiales y procesos optimizados desde el origen, menos riesgos regulatorios y reputacionales, y una <b>transición de lo lineal a lo circular</b>, eficiente y competitiva, desde el diseño hasta el fin de la vida útil.</p>
+        <div class="lc-pr"><span><b>Preventiva</b> → diseño</span><span><b>Reactiva</b> → gestión de residuos</span></div>
+      </div>
+      <div class="lc-b" style="grid-area:ven"><h3>Ventaja injusta</h3><ul>
+        <li><b>Localización:</b> conocemos la normativa y la cadena de suministro latinoamericana, que el software europeo no prioriza</li>
+        <li><b>Foco en el diseño:</b> intervención preventiva antes de fabricar, no solo medición del daño ex post</li>
+      </ul></div>
+      <div class="lc-b" style="grid-area:rel"><h3>Relación con clientes</h3><ul>
+        <li>Directa y cercana con gerencias y jefaturas: reuniones, newsletters y mailing</li>
+        <li>De utilidad con equipos de diseño: soporte y feedback</li>
+        <li><b>Fidelización:</b> co-creación del dashboard con los primeros clientes, alertas de cumplimiento y una comunidad de líderes de diseño circular</li>
+      </ul></div>
+      <div class="lc-b" style="grid-area:can"><h3>Canales</h3><ul>
+        <li><b>Venta directa consultiva:</b> redes de las fundadoras y referidos del ecosistema empresarial</li>
+        <li><b>Reuniones presenciales</b> con tomadores de decisión</li>
+        <li><b>Eventos y ferias</b> a través de entidades gremiales</li>
+        <li><b>Pilotos</b> para validar el valor</li>
+        <li><b>Digitales:</b> LinkedIn, con contenidos sobre el cumplimiento de la Ley REP, y webinars técnicos sobre el triple resultado (TBL) de Elkington aplicado a la industria</li>
+      </ul></div>
+      <div class="lc-b" style="grid-area:seg"><h3>Segmentos</h3><ol>
+        <li><b>Retailers latinoamericanos</b></li>
+        <li><b>Marcas de diseño autoral</b></li>
+        <li>Proveedores</li>
+        <li>Importadores (add-on)</li>
+      </ol><p class="lc-n">Usuarios: gerencias, jefaturas de área, product managers y diseñadores. Más adelante: marcas importadoras y otras industrias como packaging, alimentos, mobiliario y decoración.</p></div>
+      <div class="lc-b" style="grid-area:ear"><h3>Primeros usuarios</h3><ul>
+        <li>Product managers</li>
+        <li>Consultores en sostenibilidad</li>
+        <li>Importadores de ropa bajo presión de la Ley REP</li>
+        <li>Marcas locales de fast fashion en transición, que deben mostrar avances reales</li>
+      </ul></div>
+      <div class="lc-b" style="grid-area:cos"><h3>Estructura de costos</h3><ul class="lc-2">
+        <li><b>Desarrollo tecnológico:</b> fullstack, IA, datos, UX/UI y producto</li>
+        <li><b>Infraestructura:</b> nube y APIs de modelos de lenguaje</li>
+        <li><b>Ventas y marketing:</b> comisiones B2B y eventos</li>
+        <li><b>Legal:</b> protección de la metodología, protección de datos e ISO 27000</li>
+        <li>Soporte TI y customer success</li>
+      </ul></div>
+      <div class="lc-b" style="grid-area:ing"><h3>Fuentes de ingreso</h3><ul class="lc-2">
+        <li><b>Implementación:</b> FEE inicial</li>
+        <li><b>Suscripción anual:</b> USD 15.000 a 25.000 (medianas) y 30.000 a 50.000 (enterprise)</li>
+        <li><b>Módulos adicionales:</b> reportes, portafolios y benchmarking sectorial</li>
+        <li><b>Inteligencia agregada:</b> con autorización contractual y datos agregados de forma segura</li>
+      </ul></div>
+    </div>
+    <p class="lc-f">Compromiso esperado: destinar un porcentaje de la facturación total a una fundación.</p>
+  </div>
+</section>
+
 <section class="s" id="fuentes" data-toc="Fuentes" aria-label="Fuentes">
   <div class="kick"><span><b>Anexo</b>Fuentes</span></div>
   <div class="over">
     <h2 style="font-size:44px;margin-bottom:36px">Fuentes</h2>
     <ul class="refs">
-      <li><span>TAM · SAM · SOM</span>Estimación propia de Circularia, modelo bottom-up. Postulación a Semilla Inicia 2026.</li>
-      <li><span>80 % en diseño</span>European Commission, Directorate-General for Energy y Directorate-General for Enterprise and Industry (2012).</li>
-      <li><span>32 kg · 92 %</span>Ministerio del Medio Ambiente, Gobierno de Chile. Estrategia de Economía Circular para Textiles al 2040.</li>
-      <li><span>1,2 B t CO₂</span>Ellen MacArthur Foundation.</li>
-      <li><span>50 prendas</span>ICEX (2021).</li>
-      <li><span>46 %</span>Deloitte (2021). Sobre sostenibilidad y comportamiento del consumidor.</li>
-      <li><span>52 %</span>Fashion Reset Report (2022) / SERNAC (2025). Patrones de consumo sustentable en Chile.</li>
-      <li><span>+31 % Gen Z</span>Fuente por confirmar.</li>
-      <li><span>Ley REP · Res. 3914</span>Ley 20.920 (2016) y resolución que declara a los textiles producto prioritario (2025).</li>
+      <li><span>TAM · SAM · SOM</span>Estimación propia de Circularia, modelo bottom-up. Postulaciones a Semilla Inicia 2026 y Start-Up Chile. Latinoamérica: estimación preliminar, en revisión.</li>
+      <li><span>Hasta 80 % en diseño</span>European Commission, Directorate-General for Energy y Directorate-General for Enterprise and Industry (2012).</li>
+      <li><span>32 kg · 572 mil t</span>Ministerio del Medio Ambiente, Gobierno de Chile. Estrategia de Economía Circular para Textiles al 2040.</li>
+      <li><span>Ley REP</span>Ley 20.920 (2016), marco para la gestión de residuos y la responsabilidad extendida del productor.</li>
+      <li><span>Res. Exenta 3914</span>Declara a los textiles producto prioritario. Publicada el 4 de julio de 2025.</li>
+      <li><span>Competencia</span>Análisis propio de 20 competidores y sustitutos.</li>
+      <li><span>Metodología</span>Matriz de aplicación multicriterio con trazabilidad relacional, versión 0.1 (documento interno).</li>
     </ul>
   </div>
 </section>
@@ -969,7 +1250,7 @@ table.cmp{min-width:640px;font-size:16px}
   document.querySelectorAll('.s h1,.s h2,.s h3,.s p,.s li,.s dd,.s td').forEach(el=>{
     const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT); let n,last=null;
     while(n=w.nextNode()) if(n.nodeValue.trim()) last=n;
-    if(!last) return;
+    if(!last || el.textContent.trim().split(/\s+/).length<4) return;
     const v=last.nodeValue.replace(/\s+$/,''), k=v.lastIndexOf(' ');
     if(k>0 && v.length-k<14) last.nodeValue=v.slice(0,k)+'\u00a0'+v.slice(k+1)+last.nodeValue.slice(v.length);
   });
@@ -1058,14 +1339,14 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
  onSee(sec,()=>tween(2200,e=>{const v=Math.round(80*e);n.textContent=v;f.style.width=(80*e)+'%'}),.45)})();
 /* 04: capacidad de reducir el impacto frente al costo de cambiar una decisión, a lo largo del ciclo */
 (function(){const box=document.getElementById('infl');if(!box)return;const svg=box.querySelector('svg'),tip=document.getElementById('itip');
- const L=40,R=600,T=30,B=340,ST=['Diseño','Producción','Consumo','Posconsumo'],W=(R-L)/4,X=u=>L+u*(R-L),Y=v=>B-v*(B-T);
+ const L=40,R=600,T=30,B=340,ST=['Diseño','Producción','Comercialización','Consumo y posconsumo'],CI=['Alta','Intermedia','Limitada','Muy limitada para el producto ya fabricado'],CO=['Bajo','Creciente','Alto','Potencialmente elevado'],W=(R-L)/4,X=u=>L+u*(R-L),Y=v=>B-v*(B-T);
  const cap=u=>.06+.94/(1+Math.exp((u-.2)*14)),cost=u=>.04+.92*Math.pow(u,2.4);
  const line=f=>{let d='';for(let j=0;j<=80;j++){const u=j/80;d+=(j?'L':'M')+X(u).toFixed(1)+' '+Y(f(u)).toFixed(1)}return d};
  const lvl=v=>v>.66?'alta':v>.33?'media':'baja';
  let h=`<defs><pattern id="hz" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#5C5C5C" stroke-width="1"/></pattern></defs>`;
  h+=`<rect x="${L}" y="${T}" width="${W}" height="${B-T}" fill="#C8F400" fill-opacity=".1"/><rect x="${L+3*W}" y="${T}" width="${W}" height="${B-T}" fill="url(#hz)" opacity=".6"/>`;
  h+=`<text x="${L+12}" y="${T+20}" font-size="13" fill="#C8F400">Circularia actúa aquí</text><text x="${L+3*W+12}" y="${T+20}" font-size="13" fill="#A6A6A6">Evaluación habitual</text>`;
- h+=`<path d="M${L} ${B}H${R}" stroke="#5C5C5C"/>`+ST.map((s,i)=>`<path d="M${L+i*W} ${T}V${B}" stroke="#262626"/><text x="${L+(i+.5)*W}" y="${B+26}" text-anchor="middle" font-size="12" letter-spacing="1" fill="#A6A6A6">${s.toUpperCase()}</text>`).join('')+`<path d="M${R} ${T}V${B}" stroke="#262626"/>`;
+ h+=`<path d="M${L} ${B}H${R}" stroke="#5C5C5C"/>`+ST.map((s,i)=>`<path d="M${L+i*W} ${T}V${B}" stroke="#262626"/><text x="${L+(i+.5)*W}" y="${B+26}" text-anchor="middle" font-size="11" letter-spacing="1" fill="#A6A6A6"><tspan>${s.toUpperCase().replace(' Y ',' Y</tspan><tspan x="'+(L+(i+.5)*W)+'" dy="14">')}</tspan></text>`).join('')+`<path d="M${R} ${T}V${B}" stroke="#262626"/>`;
  h+=`<path class="cv" d="${line(cap)}" fill="none" stroke="#C8F400" stroke-width="2.5" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><path class="cv" d="${line(cost)}" fill="none" stroke="#FFFFFF" stroke-width="2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>`;
  h+=`<circle id="ia" r="5" fill="#C8F400" stroke="#000" stroke-width="2" style="display:none"/><circle id="ib" r="5" fill="#FFFFFF" stroke="#000" stroke-width="2" style="display:none"/><path id="ix" stroke="#A6A6A6" stroke-dasharray="3 3" style="display:none"/>`;
  h+=`<rect id="ihit" x="${L}" y="${T}" width="${R-L}" height="${B-T}" fill="transparent"/>`;
@@ -1073,7 +1354,7 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
  const ia=svg.querySelector('#ia'),ib=svg.querySelector('#ib'),ix=svg.querySelector('#ix');
  svg.querySelector('#ihit').addEventListener('pointermove',e=>{const m=svg.getScreenCTM();if(!m)return;const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());const u=Math.max(0,Math.min(1,(q.x-L)/(R-L))),i=Math.min(3,Math.floor(u*4));
   [ia,ib,ix].forEach(n=>n.style.display='');ia.setAttribute('cx',X(u));ia.setAttribute('cy',Y(cap(u)));ib.setAttribute('cx',X(u));ib.setAttribute('cy',Y(cost(u)));ix.setAttribute('d',`M${X(u)} ${T}V${B}`);
-  tip.innerHTML=`<b>${ST[i]}</b><br>Capacidad de reducir el impacto: ${lvl(cap(u))}<br>Costo de cambiar una decisión: ${lvl(cost(u))}`;tip.style.display='block';
+  tip.innerHTML=`<b>${ST[i]}</b><br>Capacidad de intervención: ${CI[i]}<br>Costo de modificar decisiones: ${CO[i]}`;tip.style.display='block';
   const b=box.getBoundingClientRect();tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,e.clientX-b.left+14))+'px';tip.style.top=(e.clientY-b.top-90)+'px'});
  svg.querySelector('#ihit').addEventListener('pointerleave',()=>{[ia,ib,ix].forEach(n=>n.style.display='none');tip.style.display='none'});
 })();
@@ -1108,7 +1389,7 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
 })();
 /* 06: tiras de mercado; el largo de cada tira es su valor en escala logarítmica */
 (function(){const svg=document.getElementById('strips');if(!svg)return;
- const D=[['Chile · RM','#C8F400',[['TAM',90,'90 millones'],['SAM',62.5,'62,5 millones'],['SOM',6,'6 millones']]],['Latinoamérica','#FFFFFF',[['TAM',1369,'1,369 billones'],['SAM',773.5,'773,5 millones'],['SOM',15.65,'15,65 millones']]]];
+ const D=[['Chile · RM','#C8F400',[['TAM',90,'90 millones'],['SAM',62.5,'62,5 millones'],['SOM',6,'6 millones']]],['Latinoamérica','#FFFFFF',[['TAM',1369,'1.369 millones'],['SAM',773.5,'773,5 millones'],['SOM',15.65,'15,65 millones']]]];
  const TOP=30,BOT=470,DEC=(BOT-TOP)/4,y=v=>BOT-Math.log10(v)*DEC,W=40,GAP=12;
  let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
  let h='',x=0,lanes=[];
@@ -1147,6 +1428,14 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
   tip.innerHTML=`<b>Año ${a}, acumulado</b><br>`+S.map(s=>`${s.n}: USD ${fm(s.lo*a)}–${fm(s.hi*a)} mil`).join('<br>');tip.style.display='block';
   const b=box.getBoundingClientRect(),r=svg.getBoundingClientRect(),px=r.left-b.left+X(a)/640*r.width;tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,px+14))+'px';tip.style.top=(r.top-b.top+20)+'px'});
  svg.querySelector('#lhit').addEventListener('pointerleave',()=>{tip.style.display='none';lx.style.display='none'});
+})();
+
+/* auditoría: animaciones al entrar en pantalla */
+(function(){
+ const f=document.getElementById('flow');if(f&&!CALM){f.classList.add('pre-in');onSee(f,()=>{[...f.children].forEach((li,i)=>li.style.transitionDelay=(i*90)+'ms');f.classList.remove('pre-in');setTimeout(()=>[...f.children].forEach(li=>li.style.transitionDelay=''),1500)},.3)}
+ const c=document.getElementById('chain');if(c&&!CALM){c.classList.add('pre-in');onSee(c,()=>{[...c.children].forEach((d,i)=>d.style.transitionDelay=(i*140)+'ms');c.classList.remove('pre-in');setTimeout(()=>[...c.children].forEach(d=>d.style.transitionDelay=''),1500)},.3)}
+ const fu=document.getElementById('fun');if(fu&&!CALM){fu.classList.add('pre-in');onSee(fu,()=>fu.classList.remove('pre-in'),.3)}
+ document.querySelectorAll('.nums').forEach(n=>{const bs=[...n.querySelectorAll('b[data-n]')];const fmt=v=>Math.round(v).toLocaleString('es-CL');onSee(n,()=>tween(1400,e=>bs.forEach(b=>b.textContent=fmt(+b.dataset.n*e))),.3)});
 })();
 </script>
 </body>
