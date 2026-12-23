@@ -472,13 +472,16 @@ table.cmp{min-width:640px;font-size:16px}
 }
 
 /* auditoría: componentes nuevos */
+.qe .small{font-size:20px;line-height:1.45}
+.qe .mono{font-size:22px;letter-spacing:.01em;line-height:1.6}
+.hl{color:var(--lime);font-weight:500}
 .title .slogan,.close .slogan{font-family:var(--font-serif);font-style:italic;font-size:clamp(28px,2.9vw,44px);line-height:1.15;color:var(--white);margin-top:32px}
 .pre{font-family:var(--font-serif);font-size:clamp(22px,2vw,30px);line-height:1.3;margin-bottom:clamp(24px,4vh,48px);max-width:1100px}
 .pre em{font-style:normal;color:var(--lime)}
 .upto{display:block;font-size:clamp(20px,2vw,30px);color:var(--lime);margin-bottom:14px;letter-spacing:-.01em}
 #cuatro-problemas .prob h3{font-size:24px}
 #cuatro-problemas .prob p{font-size:17px}
-.prob .cons{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.16);color:var(--lime)!important;font-size:15px!important}
+.prob .cons{margin-top:16px;color:var(--lime)!important;font-size:15px!important}
 .prob .cons::before{content:'→ '}
 .enu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:center}
 .enu .quote{font-size:clamp(28px,2.8vw,44px)}
@@ -513,7 +516,7 @@ table.cmp{min-width:640px;font-size:16px}
 .stg li:hover,.fam li:hover{background:rgba(200,244,0,.06)}
 .stg i,.fam i{font:400 14px/1 var(--font-mono);color:var(--lime);font-style:normal}
 .stg b{font-weight:500;font-size:19px}.stg span{color:var(--mineral);font-size:16px;line-height:1.35}
-.fam{grid-template-columns:1fr 1fr;column-gap:24px}
+.fam{grid-template-columns:1fr}
 .fam li{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:10px 0;border-top:1px solid rgba(255,255,255,.12);font-size:18px}
 .matu{margin-top:32px;font-size:15px;color:var(--mineral);border:1px dashed rgba(200,244,0,.5);border-radius:10px;padding:12px 16px;display:inline-block}
 .matu b{color:var(--lime);font-weight:500}
@@ -646,7 +649,7 @@ table.comp{width:100%;border-collapse:collapse}
   <div class="kick"><span><b>01</b>Circularia</span></div>
   <div class="over">
     <p class="big" style="margin:0;font-size:clamp(30px,3.5vw,56px)">Una plataforma de <span class="d">Product Intelligence</span> que integra información del ciclo de vida con un modelo multicriterio, para anticipar impactos ambientales, sociales y económicos, identificar puntos críticos y decidir mejor desde el diseño.</p>
-    <div class="cols rule" style="--c:5;--g:32px;padding-top:24px">
+    <div class="cols qe" style="--c:5;--g:32px;padding-top:40px">
       <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Para quién</span><br>Empresas productoras y marcas que deciden sobre el desarrollo de sus productos.</p>
       <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Dónde</span><br>Chile y Latinoamérica, partiendo por la moda y el sector textil.</p>
       <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Cuándo</span><br>Desde la conceptualización del producto y durante todo su ciclo de vida.</p>
@@ -660,7 +663,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="problema" data-toc="Hasta el 80 % del impacto se define en el diseño" aria-label="El impacto se decide en el diseño">
   <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
-    <p class="pre">Esta historia no empieza en el vertedero. <em>Empieza mucho antes, en la mesa de diseño.</em></p>
+    <p class="pre">Esta historia no empieza en el vertedero <em>sino en la mesa de diseño.</em></p>
     <div class="stat80">
       <div><span class="upto">Hasta el</span><div class="n" aria-label="Hasta el 80 %"><span id="n80" aria-hidden="true">80</span>%</div></div>
       <p>del impacto ambiental de un producto puede quedar determinado en la <em>etapa de diseño</em>.</p>
@@ -694,7 +697,7 @@ table.comp{width:100%;border-collapse:collapse}
     <div class="enu">
       <div>
         <p class="quote">Las empresas toman decisiones de producto <mark>sin conocer suficientemente sus consecuencias futuras.</mark></p>
-        <p class="lead" style="margin-top:32px">Mientras antes se interviene, mayor es la capacidad de cambiar el producto y menor el costo de hacerlo.</p>
+        <p class="lead" style="margin-top:32px">Mientras <b class="hl">antes</b> se interviene, mayor es la <b class="hl">capacidad de cambiar</b> el producto y <b class="hl">menor el costo</b> de hacerlo.</p>
       </div>
       <div class="infl" id="infl"><div class="lleg"><span><i style="background:var(--lime)"></i>Capacidad de intervención</span><span><i style="background:var(--white)"></i>Costo relativo de modificar decisiones</span></div><svg viewBox="0 0 640 420" role="img" aria-label="A lo largo del ciclo de vida, la capacidad de intervenir el producto cae y el costo relativo de modificar decisiones sube. Circularia actúa en el diseño; la evaluación habitual llega al final."></svg><div class="ltip" id="itip"></div><p class="rid-n">Esquema conceptual, sin porcentajes asignados. Pasa el cursor por cada momento.</p></div>
     </div>
@@ -705,7 +708,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s now" id="por-que-ahora" data-toc="Por qué ahora: tres fuerzas" aria-label="Por qué ahora">
   <div class="kick"><span><b>03</b>Por qué ahora</span></div>
   <div class="over">
-    <h2>Tres fuerzas están transformando la <em>industria textil</em></h2>
+    <h2>Fuerzas que están transformando la <em>industria textil</em></h2>
     <div class="cols" style="--c:3;--g:56px;margin-top:32px">
       <div>
         <h3>Presión ambiental</h3><p class="q">Más consumo y más residuos textiles</p>
@@ -744,7 +747,7 @@ table.comp{width:100%;border-collapse:collapse}
       <div>
         <h2 style="font-size:52px">Convertimos decisiones de diseño en <em>inteligencia de producto</em></h2>
         <p style="margin-top:30px">Circularia integra información del ciclo de vida con un <b>modelo de evaluación multicriterio</b> que relaciona variables ambientales, sociales y económicas para <b>anticipar impactos</b>, <b>detectar puntos críticos</b> y <b>orientar mejores decisiones</b> de producto.</p>
-        <p class="small muted" style="margin-top:20px;font-size:18px">La inteligencia artificial potencia este conocimiento: no lo reemplaza.</p>
+        <p class="small muted" style="margin-top:20px;font-size:18px">La inteligencia artificial no reemplaza, sino que potencia el conocimiento.</p>
       </div>
       <div class="flow-w">
         <ol class="flow" id="flow" aria-label="Cómo fluye la información en Circularia">
