@@ -818,14 +818,13 @@ table.comp{width:100%;border-collapse:collapse}
 </section>
 
 <!-- 8 · PRODUCTO -->
-<section class="s" id="producto" data-toc="El prototipo, hoy" aria-label="Producto">
+<section class="s" id="producto" data-toc="Producto: el prototipo" aria-label="Producto">
   <div class="kick"><span><b>05</b>Producto</span></div>
   <div class="over">
     <div class="prod">
-      <div class="amap"><svg id="axes" viewBox="-150 20 900 560" role="img" aria-label="Mapa interactivo de los ejes de visualización del prototipo: nueve ejes agrupados en tres dimensiones, en cuatro etapas. Cada concepto se puede arrastrar."></svg><p class="rid-n">Ejes de visualización del prototipo. Arrastra cada concepto y pasa el cursor para ver qué mide.</p><div class="ltip" id="atip"></div></div>
+      <div class="amap"><svg id="axes" viewBox="-150 20 900 560" role="img" aria-label="Mapa interactivo de los ejes de visualización del prototipo: nueve ejes agrupados en tres dimensiones, en seis etapas. Cada concepto se puede arrastrar."></svg><p class="rid-n">Ejes de visualización del prototipo. Arrastra cada concepto y pasa el cursor para ver qué mide.</p><div class="ltip" id="atip"></div></div>
       <div class="prod-t">
-        <h2 style="font-size:46px">El prototipo, <em>hoy</em></h2>
-        <p>La herramienta en línea registra el proyecto, evalúa las decisiones en 4 etapas y las muestra en 9 ejes agrupados en 3 dimensiones, con puntos críticos, visualización dinámica y reporte PDF.</p>
+        <p>La herramienta en línea registra el proyecto, evalúa las decisiones en 6 etapas y las muestra en 9 ejes agrupados en 3 dimensiones, con puntos críticos, visualización dinámica y reporte PDF.</p>
         <p class="small muted">Los 9 ejes son la capa de visualización del prototipo. La metodología trabaja con 6 etapas y 8 familias de impacto; la correspondencia entre ambos modelos está en desarrollo.</p>
       </div>
     </div>
@@ -839,7 +838,7 @@ table.comp{width:100%;border-collapse:collapse}
     <h2>Lo que funciona, lo que construimos y <em>lo que viene</em></h2>
     <div class="mat">
       <div class="ok"><span class="tag">Prototipo funcional</span><ul>
-        <li>Registro de proyectos</li><li>Evaluación en 4 etapas</li><li>Visualización en 9 ejes</li><li>Identificación de puntos críticos</li><li>Visualización dinámica</li><li>Reporte PDF</li></ul></div>
+        <li>Registro de proyectos</li><li>Evaluación en 6 etapas</li><li>Visualización en 9 ejes</li><li>Identificación de puntos críticos</li><li>Visualización dinámica</li><li>Reporte PDF</li></ul></div>
       <div class="dev"><span class="tag">Desarrollo metodológico</span><ul>
         <li>6 etapas del ciclo de vida</li><li>8 familias de impacto</li><li>3 dimensiones de sostenibilidad</li><li>Reglas de activación</li><li>Relaciones anticipatorias y heredadas</li><li>Indicadores y evidencias</li><li>Validación de relaciones por subetapa</li></ul></div>
       <div class="fut"><span class="tag">Evolución proyectada</span><ul>
@@ -1363,12 +1362,12 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
  const CX=300,CY=300,COL={a:'#0AA3C2',e:'#B58E00',s:'#8F6BF2'};
  const D=[['a','Ambiental','Lo que el producto toma y devuelve al planeta'],['e','Económico','La viabilidad y el riesgo comercial de cada decisión'],['s','Social','Las personas y el territorio detrás de la cadena']];
  const AX=[['Materiales','a','Fibras, origen y composición'],['Energía','a','Tipo y cantidad de energía en cada proceso'],['Residuos','a','Mermas, descartes y fin de vida'],['Costo','e','Costo de materiales y procesos'],['Sobreproducción','e','Stock que no se vende'],['Vida útil','e','Durabilidad y vigencia comercial'],['Condiciones laborales','s','El trabajo detrás de la cadena'],['Cadena local','s','Proveedores y producción cercanos'],['Acceso y uso','s','Cómo se usa y quién accede']];
- const ST=['Diseño','Producción','Consumo','Posconsumo'];
+ const ST=['Diseño','Producción','Comercialización','Consumo','Posconsumo','Fin de vida'];
  const N=[{id:'c',x:CX,y:CY,t:'c'}];
  D.forEach(([k,n,d],i)=>{const a=-Math.PI/2+i*2*Math.PI/3;N.push({id:k,x:CX+Math.cos(a)*100,y:CY+Math.sin(a)*100,t:'d',n,d,c:COL[k]})});
  AX.forEach(([n,k,d],i)=>{const a=-Math.PI/2+(i-1)*2*Math.PI/9;N.push({id:'x'+i,p:k,x:CX+Math.cos(a)*238,y:CY+Math.sin(a)*238,t:'x',n,d,c:COL[k],a})});
  const LK=N.filter(n=>n.t!=='c').map(n=>({a:n,b:n.t==='d'?N[0]:N.find(m=>m.id===n.p)}));
- let h='';ST.forEach((s,k)=>{const r=70+k*52;h+=`<rect class="ring" x="${CX-r}" y="${CY-r}" width="${2*r}" height="${2*r}" rx="${(k/3)*r}" fill="none" stroke="rgba(255,255,255,.16)"/><text x="${CX}" y="${CY+r-9}" text-anchor="middle" font-family="Bai Jamjuree, sans-serif" font-size="13" letter-spacing="1" fill="rgba(255,255,255,.45)">${s.toUpperCase()}</text>`});
+ let h='';ST.forEach((s,k)=>{const r=62+k*34;h+=`<rect class="ring" x="${CX-r}" y="${CY-r}" width="${2*r}" height="${2*r}" rx="${(k/5)*r}" fill="none" stroke="rgba(255,255,255,.16)"/><text x="${CX}" y="${CY+r-9}" text-anchor="middle" font-family="Bai Jamjuree, sans-serif" font-size="13" letter-spacing="1" fill="rgba(255,255,255,.45)">${s.toUpperCase()}</text>`});
  svg.innerHTML=h;const el=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
  LK.forEach(l=>l.el=el('line',{class:'lk',stroke:l.a.c,'stroke-width':l.a.t==='d'?2:1.5,'stroke-opacity':.75}));
  N.forEach(n=>{const g=el('g',{class:'nd'});n.g=g;el('circle',{r:26,fill:'transparent'},g);
