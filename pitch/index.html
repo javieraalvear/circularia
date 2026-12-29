@@ -722,16 +722,16 @@ a{color:inherit}
 /* 01 · Venn */
 .qe-g{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:40px;align-items:start;margin-top:44px}
 .qe-l{list-style:none;position:relative;z-index:1;align-self:end}
-.qe-l li{display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:baseline;padding:13px 0;border-top:1px solid rgba(255,255,255,.12);transition:opacity .25s}
+.qe-l li{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:baseline;padding:13px 0;border-top:1px solid rgba(255,255,255,.12);transition:opacity .25s}
 .qe-l .lbl{color:var(--lime)}
-.qe-l p{font-family:var(--font-serif);font-size:18px;line-height:1.4;color:#CFCFCF}
+.qe-l p{font-family:var(--font-serif);font-size:clamp(19px,1.5vw,22px);line-height:1.4;color:#E0E0E0}
 .qe-g.hov .qe-l li{opacity:.3}.qe-g.hov .qe-l li.on{opacity:1}
 .venn5{position:relative;z-index:2;margin-top:-110px;pointer-events:none;display:flex;justify-content:center}
 .venn5 svg{width:100%;max-height:66vh;height:auto;display:block;overflow:visible}
 .venn5 .vc{pointer-events:all}
 .venn5 circle,.venn4 circle{fill:var(--c,#C8F400);fill-opacity:.035;stroke:var(--c,#C8F400);stroke-opacity:.6;stroke-width:1.4;transform-box:fill-box;transform-origin:center;transition:fill-opacity .25s,stroke-opacity .25s,transform 1s cubic-bezier(.2,.7,.2,1),opacity 1s}
 .venn5 text,.venn4 text{font:500 15px var(--font-sans);letter-spacing:.1em;paint-order:stroke;stroke:#000;stroke-width:6px;stroke-linejoin:round;transition:fill .25s,opacity .6s .7s}
-.venn5 text{fill:#C8F400}
+.venn5 text{fill:#C8F400;font-size:11.5px;letter-spacing:.16em;stroke-width:5px}
 .venn5 .vc.on circle,.venn4 .vc.on circle{fill-opacity:.15;stroke-opacity:1}
 .venn5 .vc.on text{fill:#fff}
 .venn5 svg.pre-in circle,.venn4 svg.pre-in circle{transform:scale(.15);opacity:0}
@@ -740,31 +740,17 @@ a{color:inherit}
 /* 02 · tamaños */
 #problema .pre-s{font-size:clamp(19px,1.6vw,24px);color:#CFCFCF}
 #problema .lead-l{font-size:clamp(24px,2.3vw,36px);line-height:1.3;color:var(--white);max-width:1150px}
-/* 02 · caso */
-.caso{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:72px;align-items:end;margin-top:48px}
-.cb{display:grid;grid-template-columns:1fr auto;gap:8px 20px;align-items:end;margin-bottom:30px}
-.cb .cl{grid-column:1/-1;color:var(--mineral)}
-.cb .tr{height:14px;background:rgba(255,255,255,.06)}
-.cb .tr i{display:block;height:100%;width:var(--w);background:rgba(255,255,255,.55);transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
-.cb b{font:500 clamp(36px,3.4vw,56px)/1 var(--font-sans);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.cb.out .tr i{background:var(--lime)}.cb.out b,.cb.out .cl{color:var(--lime)}
-.cbar.pre-in .tr i{transform:scaleX(0)}
-.cb.out .tr i{transition-delay:.5s}
-.ctl{list-style:none;margin-top:32px}
-.ctl li{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
-.ctl span{color:var(--lime)}
-.ctl p{font-family:var(--font-serif);font-size:18px;line-height:1.42;color:#CFCFCF}
 /* 02 · mapa de transformación */
 .zm{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:12px}
 .zm-map svg{width:100%;height:auto;max-height:82vh;display:block;overflow:visible;margin:0 auto}
 .zm .zr{fill:none}
 .zm .zr.z1{stroke:rgba(255,255,255,.22);stroke-width:1}
-.zm .zr.z2{stroke:rgba(255,255,255,.4);stroke-width:1.1;stroke-dasharray:5 4}
-.zm .zr.z3{stroke:#C8F400;stroke-width:1.4;stroke-dasharray:7 4.5;stroke-opacity:.85}
+.zm .zr.z2{stroke:#C8F400;stroke-width:1.8;animation:zring 2.8s ease-in-out infinite}
+.zm .zr.z3{stroke:rgba(255,255,255,.45);stroke-width:1.2;stroke-dasharray:6 5}
 .zm .zr.z4{stroke:rgba(255,255,255,.08);stroke-width:.6}
 .zm .zs{stroke:rgba(255,255,255,.08)}
 .zm .zt{font-family:var(--font-sans);font-size:20px;transition:opacity .3s,fill .3s}
-.zm .zt.j0{fill:#A6A6A6}.zm .zt.j1{fill:#fff}.zm .zt.j2{fill:#C8F400}
+.zm .zt.j0{fill:#A6A6A6}.zm .zt.j1{fill:#C8F400}.zm .zt.j2{fill:#fff}
 .zm .zl{font:500 12px var(--font-sans);letter-spacing:.24em}
 .zm .zc{font-family:var(--font-serif);font-style:italic;font-size:21px;fill:#fff}
 .zm .zh{fill:transparent;cursor:pointer}
@@ -778,33 +764,60 @@ a{color:inherit}
 .zp .i{color:var(--lime)}
 .zp h3{font-size:30px;font-weight:500;letter-spacing:-.015em;margin:10px 0 18px}
 .zp dt{color:var(--mineral);padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}
-.zp dt.op{color:var(--lime);border-top-color:rgba(200,244,0,.5)}
+.zp dt.ci{color:var(--lime);border-top-color:rgba(200,244,0,.5)}
+.zp dt.op{color:#fff}
+.lead .ci{font-weight:400;color:var(--lime)}
+.zm .zb{fill:#C8F400;fill-rule:evenodd;animation:zband 2.8s ease-in-out infinite}
+@keyframes zband{0%,100%{fill-opacity:.025}50%{fill-opacity:.11}}
+@keyframes zring{0%,100%{stroke-opacity:.45}50%{stroke-opacity:1}}
+.zm .zn circle{fill:#000;stroke:rgba(255,255,255,.5);stroke-width:1.2;transition:fill .3s,stroke .3s}.zm .zn text{font:500 14px var(--font-sans);fill:#fff;letter-spacing:.04em;transition:fill .3s}
+.zm .zn.on circle{fill:#C8F400;stroke:#C8F400}.zm .zn.on text{fill:#000}
+@media (prefers-reduced-motion:reduce){.zm .zb,.zm .zr.z2{animation:none}.zm .zb{fill-opacity:.07}}
 .zp dd{font-family:var(--font-serif);font-size:19px;line-height:1.45;color:#E6E6E6;margin:8px 0 16px}
 .zp dd span{color:var(--mineral)}
 /* 03 · fuerzas */
-.fz{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center;margin-top:28px}
-.venn4 svg{width:100%;max-height:64vh;height:auto;display:block;overflow:visible}
-.venn4 .vc{cursor:default}
-.venn4 .vm{font-family:var(--font-serif);font-style:italic;font-size:21px;letter-spacing:0;fill:#fff}
-.fz-l{display:grid;grid-template-columns:1fr 1fr;gap:36px 48px}
-.fb{border-top:2px solid var(--c);padding-top:14px;transition:opacity .25s}
+.fz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr);grid-template-areas:"a v r" "c v e";gap:40px 36px;align-items:center;margin-top:20px}
+.venn4 svg{width:100%;max-height:68vh;height:auto;display:block;overflow:visible}
+.venn4 .vc{cursor:pointer}
+.venn4 text{font-size:12px!important;letter-spacing:.14em!important;stroke-width:5px!important}
+.venn4 .vm{font-family:var(--font-serif);font-style:italic;font-size:21px!important;letter-spacing:0!important;fill:#fff}
+.fz-n{text-align:center;margin:10px auto 0}
+.fb{border-top:2px solid var(--c);padding-top:14px;transition:opacity .25s;align-self:center}
+.fb .fsum{font-family:var(--font-serif);font-size:21px;line-height:1.35;color:#fff;margin:2px 0 4px}
+.fb .rows{transition:opacity .35s,transform .35s}
+.fb.l{text-align:right}.fb.l .r{grid-template-columns:1fr 92px!important}.fb.l .r>span{order:2;text-align:left}
+@media (hover:hover){.fz .fb .rows{opacity:0;transform:translateY(6px)}.fz .fb.on .rows{opacity:1;transform:none}}
+@media (hover:none){.fz-n{display:none}}
 .now .fb h3{color:var(--c);margin-bottom:6px}
 .fb .rows{margin-top:6px}.now .fb .r{grid-template-columns:92px 1fr;gap:12px;padding:10px 0}.now .fb .r .v{font-size:30px}.now .fb .r .v small{font-size:15px}.now .fb .r .y{font:500 22px/1 var(--font-sans)}.fb:first-child .rows .r:first-child,.fb .rows .r:first-child{border-top:0}
 .fb .rows p{font-family:var(--font-serif);font-size:17px;line-height:1.4}
 .fb .rows p b{font-weight:400;color:var(--white)}
-.fz.hov .fb{opacity:.3}.fz.hov .fb.on{opacity:1}
+.fz.hov .fb{opacity:.4}.fz.hov .fb.on{opacity:1}
+.brand{background:var(--lime);color:#000;padding:0 .12em .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* 05 · ciclo */
 .cf{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:48px;align-items:center;margin-top:36px}
-.tagp{position:relative;border:1px solid rgba(255,255,255,.28);border-radius:6px;padding:26px 24px 20px 24px;max-width:420px}
-.tagp::before{content:'';position:absolute;top:14px;right:16px;width:10px;height:10px;border-radius:50%;border:1px solid rgba(255,255,255,.4)}
-.tagp-h{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
-.tagp-h b{font-size:24px;font-weight:500;letter-spacing:-.01em}
-.tagp-h span{color:var(--mineral)}
-.tagp dl{display:grid;grid-template-columns:auto 1fr;gap:0 18px}
-.tagp dt,.tagp dd{padding:8px 0;border-top:1px solid rgba(255,255,255,.12)}
-.tagp dt{color:var(--mineral)}
-.tagp dd{font-size:16px;text-align:right;font-variant-numeric:tabular-nums}
-.tagp p{font-family:var(--font-serif);font-size:16px;line-height:1.4;color:var(--mineral);margin-top:12px}
+.htag{display:flex;gap:18px;align-items:flex-start;padding:6px 0 0 4px}
+.ht{position:relative;width:188px;min-height:400px;background:#EDEDE8;color:#111;border-radius:3px;box-shadow:0 18px 40px rgba(0,0,0,.6);font-family:var(--font-sans)}
+.ht-f{transform:rotate(-3deg);transform-origin:50% 0;display:flex;justify-content:center}
+.ht-b{transform:rotate(2deg);transform-origin:50% 0;padding:44px 14px 14px;margin-top:10px}
+.ht .hole{position:absolute;top:14px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;border:1.2px solid #555;background:#000}
+.ht .hole.sq{width:20px;height:20px;margin-left:-10px;border-radius:0;background:none;outline:1.2px solid #555;outline-offset:3px}
+.ht-lk{--sym:#111;position:absolute;top:62px;left:50%;width:56px;height:306px;margin-left:-6px}
+.ht-n{position:absolute;left:16px;bottom:16px;font-size:12px;line-height:1.25;letter-spacing:.08em;text-transform:uppercase;color:#333}
+.ht-sz{border:1.2px solid #111;padding:4px 7px 6px}
+.ht-sz .t{display:block;font-size:8.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid #111;padding-bottom:3px;margin-bottom:4px}
+.ht-sz>div{display:flex;align-items:center;gap:10px}.ht-sz>div>b{font-size:30px;font-weight:600;line-height:1}
+.ht-sz ul{list-style:none;display:flex;gap:8px;font-size:10px;font-weight:500}
+.ht-al{display:flex;gap:7px;justify-content:center;margin:9px 0 8px;font-size:12px}.ht-al b{font-weight:600;padding:0 3px}.ht-al b.on{background:#111;color:#EDEDE8}
+.ht dl{border-top:1px solid #111}
+.ht dt{font-size:8.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#555;margin-top:6px}
+.ht dd{font-size:12px;line-height:1.3;color:#111}
+.ht-art{font-size:11px;text-align:center;margin:10px 0 3px;letter-spacing:.04em}
+.ht-bc{display:block;width:100%;height:26px;fill:#111}
+.ht-pr{border:1.2px solid #111;outline:1.2px solid #111;outline-offset:3px;margin:13px 4px 0;padding:4px 8px;display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.ht-pr span{font-size:8.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}.ht-pr b{font-size:20px;font-weight:600;letter-spacing:-.01em}
+.ht-il{font-size:9.5px;color:#666;text-align:center;margin-top:10px;font-style:italic}
+.htag-n{font-family:var(--font-serif);font-size:17px;line-height:1.4;color:var(--mineral);margin-top:22px;max-width:420px}
 .cf-d{margin-top:30px;min-height:170px;max-width:440px}
 .cf-d .lbl{color:var(--lime)}
 .cf-d h3{font-size:22px;font-weight:500;margin:8px 0 10px;letter-spacing:-.01em}
@@ -827,45 +840,55 @@ a{color:inherit}
 .cf-loop svg.pre-in .nd,.cf-loop svg.pre-in .bl{opacity:0}
 .cf-loop .nd,.cf-loop .bl{transition:opacity .6s}
 #como-funciona .rel{margin-top:40px}
-/* 05 · radar */
-.rd{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:28px}
-.rd-tabs{display:flex;gap:28px;margin-bottom:8px}
-.rd-tabs button{background:none;border:0;border-bottom:1px solid transparent;color:var(--mineral);padding:6px 0;cursor:pointer}
-.rd-tabs button[aria-selected="true"]{color:var(--lime);border-bottom-color:var(--lime)}
-.rd-tabs button:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+/* 05 · radar en niveles */
+.rd{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:16px}
 .rd-svg{position:relative}
-.rd-svg svg{width:100%;height:auto;max-height:66vh;display:block;overflow:visible;touch-action:none}
+.rd-svg svg{width:100%;height:auto;max-height:78vh;display:block;overflow:visible;touch-action:none}
+.rd-svg .pl{fill:rgba(255,255,255,.025);stroke:rgba(255,255,255,.2);stroke-width:1}
+.rd-svg .lv1 .pl{fill:rgba(200,244,0,.02);stroke:rgba(200,244,0,.3)}
+.rd-svg .cn{stroke:rgba(255,255,255,.22);stroke-dasharray:2 5}
 .rd-svg .gr{fill:none;stroke:rgba(255,255,255,.12)}
 .rd-svg .gr.g2{stroke:rgba(255,255,255,.3);stroke-dasharray:3 4}
-.rd-svg .sp{stroke:rgba(255,255,255,.12)}
-.rd-svg .lv{font:400 12px var(--font-sans);fill:#8C8C8C}
-.rd-svg .al{font:400 19px var(--font-sans);fill:#fff}
+.rd-svg .sp{stroke:rgba(255,255,255,.1)}
+.rd-svg .al{font:400 16px var(--font-sans);fill:#fff;paint-order:stroke;stroke:#000;stroke-width:4px;stroke-linejoin:round}
+.rd-svg .lv1 .al{fill:#D9D9D9}
 .rd-svg .al.cr{fill:#C8F400}
-.rd-svg .ar{fill:#C8F400;fill-opacity:.12;stroke:#C8F400;stroke-width:2;stroke-linejoin:round}
+.rd-svg .ln{font:500 12px var(--font-sans);letter-spacing:.14em;fill:#C8F400}
+.rd-svg .ln .s2{fill:#8C8C8C;letter-spacing:.06em;font-weight:400}
+.rd-svg .lv0 .ln{fill:#fff}
+.rd-svg .ar{fill:#fff;fill-opacity:.08;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
+.rd-svg .lv1 .ar{fill:#C8F400;fill-opacity:.12;stroke:#C8F400}
 .rd-svg .pt{cursor:grab;outline:none}.rd-svg .pt.drag{cursor:grabbing}
 .rd-svg .pt .hit{fill:transparent}
-.rd-svg .pt .dot{stroke:#000;stroke-width:2.5}
+.rd-svg .pt .dot{stroke:#000;stroke-width:2.2}
 .rd-svg .pt .ring{fill:none;stroke:#fff;stroke-width:1.4;stroke-dasharray:3 3;opacity:0}
 .rd-svg .pt.cr .ring{opacity:1}
 .rd-svg .pt:focus-visible .dot{stroke:#fff}
-.rd-lg[hidden]{display:none}.rd-lg{display:flex;gap:22px;margin-top:6px;font-size:14px;color:var(--mineral)}
+.rd-sl{display:flex;align-items:center;gap:16px;max-width:520px;margin:8px auto 0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mineral)}
+.rd-sl input{flex:1;accent-color:#C8F400;cursor:pointer}
+.rd-lg{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:4px;font-size:14px;color:var(--mineral)}
 .rd-lg span::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:8px}
 .rd-crit{margin-top:22px;border-top:2px solid var(--lime);padding-top:12px}
 .rd-crit .lbl{color:var(--lime)}
-.rd-crit p{font-family:var(--font-serif);font-size:22px;color:#fff;margin-top:6px}
-.rd-v{list-style:none;margin:16px 0 18px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
-.rd-v li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid rgba(255,255,255,.1);font-size:15px;color:#CFCFCF}
+.rd-crit p{font-family:var(--font-serif);font-size:21px;line-height:1.35;color:#fff;margin-top:6px}
+.rd-crit p i{font-family:var(--font-sans);font-style:normal;font-size:13px;color:var(--mineral);margin-right:6px}
+.rd-vv{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin:18px 0 14px}
+.rd-vv .lbl{color:var(--mineral);display:block;margin-bottom:6px}
+.rd-v{list-style:none}
+.rd-v li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px solid rgba(255,255,255,.1);font-size:14.5px;color:#CFCFCF}
 .rd-v li b{font-weight:500;font-variant-numeric:tabular-nums;color:#fff}
 .rd-v li.cr b,.rd-v li.cr{color:var(--lime)}
+.s .prod-t p.note{font-family:var(--font-sans);font-style:italic;font-size:14px;line-height:1.5;color:var(--mineral);margin-top:14px}
 @media (max-width:860px){
- .qe-g,.zm,.fz,.cf,.rd,.caso{grid-template-columns:1fr;gap:32px}
+ .qe-g,.zm,.fz,.cf,.rd{grid-template-columns:1fr;gap:32px}
  .venn5{margin-top:0}
  .zm-map{display:none}.zp{display:block;margin-bottom:26px}.zm-n{display:none}
- .fz-l{grid-template-columns:1fr}
+ .fz{grid-template-areas:"v" "a" "r" "e" "c"}.fz .fb .rows{opacity:1!important;transform:none!important}.fz-n{display:none}.fb.l{text-align:left}.fb.l .r{grid-template-columns:92px 1fr!important}.fb.l .r>span{order:0}
  .venn4 svg{max-width:360px;margin:0 auto}
- .rd-v{grid-template-columns:1fr}
+ .rd-vv{grid-template-columns:1fr}
+ .ht{width:47%;min-height:380px}.htag{gap:10px}
  .cf-loop .nd text{font-size:32px}.cf-loop .nd text .nm{display:none}.cf-loop .bl{font-size:24px}.cf-loop .bl .l2{display:none}.cf-loop .cc{display:none}
- .rd-svg .al{font-size:25px}.rd-svg .lv{display:none}
+ .rd-svg .al{font-size:22px}
  .qe-l li{grid-template-columns:1fr;gap:4px}
 }
 
@@ -938,47 +961,21 @@ a{color:inherit}
   </div>
 </section>
 
-<!-- 3b · CASO CERCANO -->
-<section class="s" id="caso" data-toc="Un caso cercano: Alto Hospicio" aria-label="Caso: ropa botada en el desierto de Atacama">
-  <div class="kick"><span><b>02</b>Problema</span></div>
-  <div class="over">
-    <h2>Lo que no se resuelve al principio <em>termina en alguna parte</em></h2>
-    <div class="caso">
-      <div class="caso-fig">
-        <p class="pre" style="margin-bottom:28px">Alto Hospicio, <em>región de Tarapacá.</em></p>
-        <div class="cbar" id="cbar" role="img" aria-label="De unas 59.000 toneladas de ropa que entran al año por la Zona Franca de Iquique, al menos 39.000 terminan botadas en el desierto.">
-          <div class="cb"><span class="cl">Entran al año por la Zona Franca de Iquique</span><div class="tr"><i style="--w:100%"></i></div><b>59.000 t</b></div>
-          <div class="cb out"><span class="cl">Terminan botadas en el desierto</span><div class="tr"><i style="--w:66.1%"></i></div><b>39.000 t</b></div>
-        </div>
-      </div>
-      <div class="caso-t">
-        <p class="lead" style="margin-top:0">Es ropa usada y excedente que llega desde Estados Unidos, Europa y Asia. Parte aparece sin uso, con la etiqueta puesta: alguien la diseñó, la fabricó y la transportó, y nunca encontró quien la usara.</p>
-        <ol class="ctl">
-          <li><span>2021</span><p>AFP estima que al menos 39.000 toneladas al año terminan en el desierto.</p></li>
-          <li><span>2022</span><p>Se presenta una demanda por daño ambiental contra el Fisco y la Municipalidad de Alto Hospicio.</p></li>
-          <li><span>2025</span><p>El Primer Tribunal Ambiental condena al Estado y le da seis meses para presentar un plan de reparación.</p></li>
-        </ol>
-      </div>
-    </div>
-    <p class="src">Fuentes: <a href="https://www.t13.cl/noticia/nacional/el-desierto-atacama-cementerio-toxico-moda-desechable-08-11-2021" target="_blank" rel="noopener">AFP en T13 (8 de noviembre de 2021)</a> · <a href="https://www.biobiochile.cl/noticias/sociedad/debate/2022/01/23/hasta-con-etiqueta-periodista-muestra-las-montanas-de-ropa-botada-en-desierto-de-atacama.shtml" target="_blank" rel="noopener">BioBioChile (23 de enero de 2022)</a> · <a href="https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2022/04/01/vertederos-ilegales-ingresan-demanda-contra-fisco-y-municipio-de-alto-hospicio-por-dano-ambiental.shtml" target="_blank" rel="noopener">BioBioChile (1 de abril de 2022)</a> · <a href="https://www.emol.com/noticias/Nacional/2025/09/05/1177135/vertederos-irregulares-altohospicio-condena-estado.html" target="_blank" rel="noopener">Emol (5 de septiembre de 2025)</a>.</p>
-  </div>
-</section>
-
 <!-- 4 · PROBLEMA: CUATRO FALLAS -->
 <section class="s" id="cuatro-problemas" data-toc="Cinco problemas de fondo" aria-label="Cinco problemas">
   <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
     <h2>Por qué hoy se decide <em>tarde</em></h2>
-    <p class="lead">Del centro hacia afuera: cómo se decide hoy, qué cambia con Circularia y qué oportunidades aparecen que antes no se veían.</p>
+    <p class="lead">Del centro hacia afuera: cómo se decide hoy, qué cambia con <b class="ci">Circularia</b> y las oportunidades que vemos a partir de ahí.</p>
     <div class="zm" id="zm">
       <div class="zm-map"><svg viewBox="-525 -495 1050 990" role="img" aria-label="Mapa de transformación en tres anillos. Al centro, la empresa productora. Primer anillo, cinco problemas de hoy; segundo, lo que cambia con Circularia; tercero, las oportunidades."></svg></div>
       <div class="zm-p">
-        <article class="zp on" data-k="0"><span class="i">01</span><h3>Información fragmentada</h3><dl><dt>Hoy</dt><dd>Diseño, producción, compras, marketing y ventas trabajan con información desconectada. <span>Se pierde trazabilidad y coordinación.</span></dd><dt>Con Circularia</dt><dd>Un solo registro del producto, que todas las áreas leen con los mismos criterios.</dd><dt class="op">Oportunidad</dt><dd>Saber por qué se tomó cada decisión y qué efecto tuvo, colección tras colección.</dd></dl></article>
-        <article class="zp" data-k="1"><span class="i">02</span><h3>Decisiones intuitivas</h3><dl><dt>Hoy</dt><dd>Dependen de la experiencia individual y de información incompleta. <span>Aumentan la incertidumbre y el riesgo de error.</span></dd><dt>Con Circularia</dt><dd>Cada alternativa se compara con criterios ambientales, sociales y económicos explícitos.</dd><dt class="op">Oportunidad</dt><dd>El conocimiento deja de depender de una persona y queda disponible para todo el equipo.</dd></dl></article>
-        <article class="zp" data-k="2"><span class="i">03</span><h3>Intervención tardía</h3><dl><dt>Hoy</dt><dd>Los impactos aparecen cuando cambiar el producto ya es complejo. <span>Hay sobrecostos y mejoras que se pierden.</span></dd><dt>Con Circularia</dt><dd>Los impactos se revisan antes de fabricar, cuando cambiar todavía es barato.</dd><dt class="op">Oportunidad</dt><dd>Menos rediseños, reprocesos, mermas y stock que no se vende.</dd></dl></article>
-        <article class="zp" data-k="3"><span class="i">04</span><h3>Falta de visión sistémica</h3><dl><dt>Hoy</dt><dd>No se ven las consecuencias de una decisión en otras etapas del ciclo de vida. <span>Los impactos se desplazan en vez de reducirse.</span></dd><dt>Con Circularia</dt><dd>Relaciones anticipatorias y heredadas conectan cada decisión con sus efectos en las etapas que siguen.</dd><dt class="op">Oportunidad</dt><dd>Diseñar pensando en la reparación, la reutilización y el reciclaje, y llegar preparados a las metas de la Ley REP para textiles.</dd></dl></article>
-        <article class="zp" data-k="4"><span class="i">05</span><h3>Rentabilidad difícil de demostrar</h3><dl><dt>Hoy</dt><dd>Los atributos sostenibles no se vinculan con indicadores económicos. <span>Faltan argumentos para invertir en circularidad.</span></dd><dt>Con Circularia</dt><dd>Las tres dimensiones se leen juntas, en un mapa integrado de impactos.</dd><dt class="op">Oportunidad</dt><dd>Mostrar con datos cuándo una decisión sostenible también cuida el margen.</dd></dl></article>
-        <p class="rid-n zm-n">Pasa el cursor por cada problema del mapa.</p>
+        <article class="zp on" data-k="0"><span class="i">01</span><h3>Información fragmentada</h3><dl><dt>Hoy</dt><dd>Diseño, producción, compras, marketing y ventas trabajan con información desconectada. <span>Se pierde trazabilidad y coordinación.</span></dd><dt class="ci">Con Circularia</dt><dd>Un solo registro del producto, que todas las áreas leen con los mismos criterios.</dd><dt class="op">Oportunidad que vemos</dt><dd>Saber por qué se tomó cada decisión y qué efecto tuvo, colección tras colección.</dd></dl></article>
+        <article class="zp" data-k="1"><span class="i">02</span><h3>Decisiones intuitivas</h3><dl><dt>Hoy</dt><dd>Dependen de la experiencia individual y de información incompleta. <span>Aumentan la incertidumbre y el riesgo de error.</span></dd><dt class="ci">Con Circularia</dt><dd>Cada alternativa se compara con criterios ambientales, sociales y económicos explícitos.</dd><dt class="op">Oportunidad que vemos</dt><dd>El conocimiento deja de depender de una persona y queda disponible para todo el equipo.</dd></dl></article>
+        <article class="zp" data-k="2"><span class="i">03</span><h3>Intervención tardía</h3><dl><dt>Hoy</dt><dd>Los impactos aparecen cuando cambiar el producto ya es complejo. <span>Hay sobrecostos y mejoras que se pierden.</span></dd><dt class="ci">Con Circularia</dt><dd>Los impactos se revisan antes de fabricar, cuando cambiar todavía es barato.</dd><dt class="op">Oportunidad que vemos</dt><dd>Menos rediseños, reprocesos, mermas y stock que no se vende.</dd></dl></article>
+        <article class="zp" data-k="3"><span class="i">04</span><h3>Falta de visión sistémica</h3><dl><dt>Hoy</dt><dd>No se ven las consecuencias de una decisión en otras etapas del ciclo de vida. <span>Los impactos se desplazan en vez de reducirse.</span></dd><dt class="ci">Con Circularia</dt><dd>Relaciones anticipatorias y heredadas conectan cada decisión con sus efectos en las etapas que siguen.</dd><dt class="op">Oportunidad que vemos</dt><dd>Diseñar pensando en la reparación, la reutilización y el reciclaje, y llegar preparados a las metas de la Ley REP para textiles.</dd></dl></article>
+        <article class="zp" data-k="4"><span class="i">05</span><h3>Rentabilidad difícil de demostrar</h3><dl><dt>Hoy</dt><dd>Los atributos sostenibles no se vinculan con indicadores económicos. <span>Faltan argumentos para invertir en circularidad.</span></dd><dt class="ci">Con Circularia</dt><dd>Las tres dimensiones se leen juntas, en un mapa integrado de impactos.</dd><dt class="op">Oportunidad que vemos</dt><dd>Mostrar con datos cuándo una decisión sostenible también cuida el margen.</dd></dl></article>
+        <p class="rid-n zm-n">El recorrido avanza solo, del 01 al 05. Pasa el cursor por el mapa para detenerlo en un problema.</p>
       </div>
     </div>
   </div>
@@ -1004,27 +1001,25 @@ a{color:inherit}
   <div class="over">
     <h2>Fuerzas que están transformando la <em>industria textil</em></h2>
     <div class="fz" id="fz">
-      <div class="venn4"><svg viewBox="50 50 500 500" role="img" aria-label="Cuatro círculos superpuestos: presión ambiental, regulatoria, económica y cultural. Se cruzan en las decisiones de producto."></svg></div>
-      <div class="fz-l">
-        <div class="fb" style="--c:var(--dim-ambiental)"><h3>Ambiental</h3><div class="rows">
-          <div class="r"><span class="v">572<small> mil t</small></span><p>de residuos textiles al año en Chile (estimación 2018)</p></div>
-          <div class="r"><span class="v">39<small> mil t</small></span><p>de ropa botada al año en el desierto de Alto Hospicio (AFP, 2021)</p></div>
-        </div></div>
-        <div class="fb" style="--c:var(--lime)"><h3>Regulatoria y gobernanza</h3><div class="rows">
-          <div class="r"><span class="y">2016</span><p><b>Ley 20.920 (REP).</b> Responsabilidad extendida del productor.</p></div>
-          <div class="r"><span class="y">2025</span><p><b>Res. Exenta 3914.</b> Los textiles pasan a ser producto prioritario.</p></div>
-          <div class="r"><span class="y">2026+</span><p><b>Metas sectoriales</b> de recolección y valorización, en proceso regulatorio.</p></div>
-        </div></div>
-        <div class="fb" style="--c:var(--dim-economico)"><h3>Económica</h3><div class="rows">
-          <div class="r"><span class="y">01</span><p><b>Sobrecostos</b> por rediseños y reprocesos.</p></div>
-          <div class="r"><span class="y">02</span><p><b>Mermas y descartes</b> de materiales.</p></div>
-          <div class="r"><span class="y">03</span><p><b>Sobreproducción:</b> stock que no se vende y golpea el margen.</p></div>
-        </div></div>
-        <div class="fb" style="--c:var(--dim-social)"><h3>Cultural</h3><div class="rows">
-          <div class="r"><span class="v">32<small> kg</small></span><p>de textiles consumidos por persona al año en Chile</p></div>
-          <div class="r"><span class="y">2026</span><p><b>Consumidor poco conocido.</b> En nuestras entrevistas, las diferencias territoriales y culturales condicionan las ventas.</p></div>
-        </div></div>
-      </div>
+      <div class="fb l" style="--c:var(--dim-ambiental);grid-area:a"><h3>Ambiental</h3><p class="fsum">Los residuos textiles crecen y se ven.</p><div class="rows">
+        <div class="r"><span class="v">572<small> mil t</small></span><p>de residuos textiles al año en Chile (estimación 2018)</p></div>
+        <div class="r"><span class="v">39<small> mil t</small></span><p>de ropa botada al año en el desierto de Alto Hospicio (AFP, 2021)</p></div>
+      </div></div>
+      <div class="fb" style="--c:var(--lime);grid-area:r"><h3>Regulatoria y gobernanza</h3><p class="fsum">La Ley REP ya alcanza a los textiles.</p><div class="rows">
+        <div class="r"><span class="y">2016</span><p><b>Ley 20.920 (REP).</b> Responsabilidad extendida del productor.</p></div>
+        <div class="r"><span class="y">2025</span><p><b>Res. Exenta 3914.</b> Los textiles pasan a ser producto prioritario.</p></div>
+        <div class="r"><span class="y">2026+</span><p><b>Metas sectoriales</b> de recolección y valorización, en proceso regulatorio.</p></div>
+      </div></div>
+      <div class="fb" style="--c:var(--dim-economico);grid-area:e"><h3>Económica</h3><p class="fsum">Decidir tarde cuesta caro.</p><div class="rows">
+        <div class="r"><span class="y">01</span><p><b>Sobrecostos</b> por rediseños y reprocesos.</p></div>
+        <div class="r"><span class="y">02</span><p><b>Mermas y descartes</b> de materiales.</p></div>
+        <div class="r"><span class="y">03</span><p><b>Sobreproducción:</b> stock que no se vende y golpea el margen.</p></div>
+      </div></div>
+      <div class="fb l" style="--c:var(--dim-social);grid-area:c"><h3>Cultural</h3><p class="fsum">El consumo cambia y no es igual en todos los territorios.</p><div class="rows">
+        <div class="r"><span class="v">32<small> kg</small></span><p>de textiles consumidos por persona al año en Chile</p></div>
+        <div class="r"><span class="y">2026</span><p><b>Consumidor poco conocido.</b> En nuestras entrevistas, las diferencias territoriales y culturales condicionan las ventas.</p></div>
+      </div></div>
+      <div class="venn4" style="grid-area:v"><svg viewBox="50 50 500 500" role="img" aria-label="Cuatro círculos superpuestos: presión ambiental, regulatoria, económica y cultural. Se cruzan en las decisiones de producto."></svg><p class="rid-n fz-n">Pasa el cursor por cada fuerza para ver sus datos.</p></div>
     </div>
     <p class="src">Fuentes: <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2025/10/REX6770_Estrategia-Textiles.pdf" target="_blank" rel="noopener">MMA, Estrategia de Economía Circular para Textiles al 2040</a> · <a href="https://www.t13.cl/noticia/nacional/el-desierto-atacama-cementerio-toxico-moda-desechable-08-11-2021" target="_blank" rel="noopener">AFP en T13 (2021)</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1090894" target="_blank" rel="noopener">Ley 20.920</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214684" target="_blank" rel="noopener">Resolución Exenta 3914 (2025)</a> · Entrevistas de validación (2026).</p>
   </div>
@@ -1036,7 +1031,7 @@ a{color:inherit}
   <div class="over">
     <div class="sol">
       <div>
-        <h2>Circularia muestra las consecuencias de una decisión <em>antes de tomarla</em></h2>
+        <h2><span class="brand">Circularia</span> muestra las consecuencias de una decisión <em>antes de tomarla</em></h2>
         <p style="margin-top:30px">La plataforma cruza variables ambientales, sociales y económicas en un modelo multicriterio. El resultado es un mapa de impactos con los puntos críticos de cada producto y las alternativas para mejorarlo.</p>
         <p class="small muted" style="margin-top:20px;font-size:18px">La inteligencia artificial no reemplaza, sino que potencia el conocimiento.</p>
       </div>
@@ -1071,17 +1066,19 @@ a{color:inherit}
     </div>
     <div class="cf">
       <div class="cf-a">
-        <div class="tagp" aria-label="Ficha ilustrativa de una polera">
-          <div class="tagp-h"><b>Polera básica</b><span>Ficha ilustrativa</span></div>
-          <dl>
-            <dt>Composición</dt><dd>60 % algodón · 40 % poliéster</dd>
-            <dt>Tejido</dt><dd>Jersey de punto, 160 g/m²</dd>
-            <dt>Cuidado</dt><dd>Lavar a 30 °C</dd>
-            <dt>Origen</dt><dd>Hilado importado, confección local</dd>
-            <dt>Precio objetivo</dt><dd>$12.990</dd>
-          </dl>
-          <p>Circularia lee cada atributo y sigue sus efectos en las 6 etapas del ciclo.</p>
+        <div class="htag" role="img" aria-label="Etiqueta ilustrativa de una polera básica. Talla S. Composición 60 % algodón y 40 % poliéster. Tejido jersey de punto de 160 g/m². Lavar a 30 °C. Hilado importado, confección local. Precio objetivo 12.990 pesos.">
+          <div class="ht ht-f" aria-hidden="true"><i class="hole"></i><svg class="ht-lk" viewBox="0 0 469 2576"><use href="#lk" width="2576" height="469" transform="rotate(-90) translate(-2576 0)"/></svg><span class="ht-n">Polera<br>básica</span></div>
+          <div class="ht ht-b" aria-hidden="true"><i class="hole sq"></i>
+            <div class="ht-sz"><span class="t">Talla / Size</span><div><b>S</b><ul><li>CL S</li><li>US S</li><li>EU 36</li></ul></div></div>
+            <div class="ht-al"><b class="on">S</b><b>M</b><b>L</b><b>XL</b></div>
+            <dl><dt>Composición</dt><dd>60 % algodón<br>40 % poliéster</dd><dt>Tejido</dt><dd>Jersey de punto, 160 g/m²</dd><dt>Cuidado</dt><dd>Lavar a 30 °C</dd><dt>Origen</dt><dd>Hilado importado, confección local</dd></dl>
+            <p class="ht-art">ART. 0001/160/S</p>
+            <svg class="ht-bc" viewBox="0 0 114 30" preserveAspectRatio="none"><rect x="0" width="1" height="30"/><rect x="2" width="2" height="30"/><rect x="5" width="1" height="30"/><rect x="9" width="1" height="30"/><rect x="12" width="2" height="30"/><rect x="15" width="2" height="30"/><rect x="18" width="1" height="30"/><rect x="20" width="2" height="30"/><rect x="24" width="1" height="30"/><rect x="26" width="1" height="30"/><rect x="30" width="2" height="30"/><rect x="33" width="2" height="30"/><rect x="36" width="1" height="30"/><rect x="40" width="1" height="30"/><rect x="44" width="2" height="30"/><rect x="48" width="1" height="30"/><rect x="50" width="1" height="30"/><rect x="54" width="1" height="30"/><rect x="57" width="2" height="30"/><rect x="60" width="2" height="30"/><rect x="63" width="2" height="30"/><rect x="67" width="2" height="30"/><rect x="70" width="1" height="30"/><rect x="74" width="2" height="30"/><rect x="77" width="1" height="30"/><rect x="79" width="2" height="30"/><rect x="82" width="2" height="30"/><rect x="85" width="2" height="30"/><rect x="88" width="2" height="30"/><rect x="93" width="2" height="30"/><rect x="97" width="2" height="30"/><rect x="102" width="2" height="30"/><rect x="106" width="1" height="30"/><rect x="108" width="1" height="30"/><rect x="110" width="1" height="30"/></svg>
+            <div class="ht-pr"><span>Precio objetivo</span><b>$12.990</b></div>
+            <p class="ht-il">Etiqueta ilustrativa</p>
+          </div>
         </div>
+        <p class="htag-n">Circularia lee cada atributo de la etiqueta y sigue sus efectos en las 6 etapas del ciclo.</p>
         <div class="cf-d" id="cfd" aria-live="polite"></div>
       </div>
       <div class="cf-loop" id="loop"><svg viewBox="-20 20 780 620" role="img" aria-label="Ciclo de vida de la polera en seis etapas, de diseño a fin de vida, con tres caminos de regreso: reparación y reutilización, reciclaje de fibras y vuelta al diseño."></svg><p class="rid-n">Pasa el cursor por cada etapa para ver qué se evalúa en la polera.</p></div>
@@ -1092,26 +1089,29 @@ a{color:inherit}
       <div><b>S</b><h3>Secundaria</h3><p>Identifica consecuencias indirectas o complementarias.</p></div>
       <div><b>H</b><h3>Heredada</h3><p>Mantiene la trazabilidad de una decisión o atributo definido antes.</p></div>
     </div>
-    <p class="matu"><b>Arquitectura metodológica en desarrollo y validación.</b> 1.474 relaciones iniciales registradas, pendientes de validación por subetapa.</p>
+    <p class="matu"><b>Arquitectura metodológica en desarrollo y validación.</b></p>
   </div>
 </section>
 
 <!-- 8 · PRODUCTO -->
-<section class="s" id="producto" data-toc="Producto: ejes y puntos críticos" aria-label="Producto">
+<section class="s" id="producto" data-toc="Producto: ejes y familias de impacto" aria-label="Producto">
   <div class="kick"><span><b>05</b>Producto</span></div>
   <div class="over">
-    <h2>Lo que muestra <em>la herramienta</em></h2>
+    <h2>Lo que muestra <em>Circularia</em></h2>
     <div class="rd">
       <div class="rd-c">
-        <div class="rd-tabs" role="tablist" aria-label="Qué ejes mostrar"><button role="tab" aria-selected="true" data-m="f">8 familias de impacto</button><button role="tab" aria-selected="false" data-m="x">9 ejes del prototipo</button></div>
-        <div class="rd-svg" id="radar"><svg viewBox="-390 -292 780 584" role="img" aria-label="Gráfico de radar interactivo. Cada punto se arrastra para cambiar su puntaje de 0 a 5."></svg><div class="ltip" id="rtip"></div></div>
-        <div class="rd-lg" id="rlg" hidden><span style="--c:#0AA3C2">Ambiental</span><span style="--c:#B58E00">Económico</span><span style="--c:#8F6BF2">Social</span></div>
+        <div class="rd-svg" id="radar"><svg viewBox="-390 -410 780 820" role="img" aria-label="Dos radares apilados en niveles. Arriba, los 9 ejes del prototipo; abajo, las 8 familias de impacto. Cada punto se arrastra para cambiar su puntaje de 0 a 5."></svg><div class="ltip" id="rtip"></div></div>
+        <label class="rd-sl"><span>Vista superior</span><input type="range" id="rsl" min="0" max="100" value="100" aria-label="Separación entre los niveles"><span>Niveles separados</span></label>
       </div>
       <div class="prod-t">
-        <p style="margin-top:0">La herramienta en línea registra el proyecto, evalúa las decisiones en 6 etapas y las muestra en 9 ejes agrupados en 3 dimensiones, con puntos críticos, visualización dinámica y reporte PDF.</p>
+        <p style="margin-top:0">Cada proyecto se evalúa en 6 etapas y se lee en dos niveles: arriba, los 9 ejes que muestra el prototipo, agrupados en 3 dimensiones; abajo, las 8 familias de impacto de la metodología. Con puntos críticos, visualización dinámica y reporte PDF.</p>
         <div class="rd-crit"><span class="lbl">Puntos críticos</span><p id="rcrit"></p></div>
-        <ol class="rd-v" id="rvals" aria-label="Puntaje de cada eje"></ol>
-        <p class="small muted">Puntajes ilustrativos de 0 a 5; bajo 2 el eje se marca como punto crítico. Arrastra los puntos o usa las flechas del teclado. Los 9 ejes son la capa de visualización del prototipo; la metodología trabaja con 8 familias de impacto y la correspondencia entre ambos está en desarrollo.</p>
+        <div class="rd-vv">
+          <div><span class="lbl">Nivel 1 · 9 ejes</span><ol class="rd-v" id="rv0"></ol></div>
+          <div><span class="lbl">Nivel 2 · 8 familias</span><ol class="rd-v" id="rv1"></ol></div>
+        </div>
+        <div class="rd-lg"><span style="--c:#0AA3C2">Ambiental</span><span style="--c:#B58E00">Económico</span><span style="--c:#8F6BF2">Social</span><span style="--c:#C8F400">Familias de impacto</span></div>
+        <p class="note">Puntajes ilustrativos de 0 a 5; bajo 2, el eje se marca como punto crítico. Arrastra los puntos o usa las flechas del teclado. La correspondencia entre familias y ejes está en desarrollo.</p>
       </div>
     </div>
   </div>
@@ -1174,6 +1174,15 @@ a{color:inherit}
   </div>
 </section>
 
+<!-- 12 · BENCHMARK -->
+<section class="s bm" id="competidores" data-toc="Competidores y sustitutos" aria-label="Mapeo de competidores y sustitutos">
+  <div class="kick"><span><b>07</b>Competidores y sustitutos</span></div>
+  <div class="over">
+    <h2>Las herramientas existentes vienen, sobre todo, <em>del norte</em></h2>
+  </div>
+  <svg id="bmap" viewBox="90 110 1430 790" role="img" aria-label="Mapa de competidores y sustitutos. Europa: Sedex, Sourcemap, EcoVadis, Circulor y Sustify. Norteamérica: Climate Designers, GreenStory y Textile Exchange. Chile: Proyecta Impacto y Circula Metrics. Circularia nace en Chile." data-rle="34.2,46.2,49.1,51.1|32.6,43.9|28.27|26.30,75.8,90.3|24.31,63.7,75.7,91.3|20.34,63.6,92.4|17.37,64.5,82.1,92.7|16.17,35.19,65.2,79.5,90.9,107.4|16.17,38.15,78.5,87.1,89.12,106.6|16.18,39.14,77.3,83.22,107.4|4.2,7.2,16.20,40.13,67.1,69.2,77.4,83.29,113.2,121.2|2.10,13.24,40.13,65.8,76.1,78.44|1.31,33.6,40.11,64.59|1.31,33.6,40.9,51.5,64.62|1.37,41.7,51.4,63.63|1.37,41.5,51.3,55.1,62.60,124.2|1.27,30.8,42.4,59.1,61.62|1.27,32.7,43.2,58.2,61.59|3.4,11.19,32.7,57.2,62.47,113.3|1.1,3.4,13.27,56.4,62.47,113.3|1.3,13.28,56.53,113.3|1.1,13.28,55.55,113.3|15.27,57.53|16.26,58.52|17.23,57.54|16.20,56.5,62.10,73.37|16.19,56.49,107.2|16.18,56.10,67.38,106.3|17.17,57.7,67.42|19.14,56.46,104.3|19.14,55.47|20.7,28.1,30.3,55.47|20.7,30.3,54.48|22.5,28.7,53.28,83.17,101.1|23.7,32.6,54.27,84.6,91.7,101.1|25.7,54.25,85.4,92.6,100.3|27.4,34.2,54.25,84.4,92.5,100.3|29.10,54.24,85.4,93.4,100.3|30.11,55.23,85.3,93.4,99.5|32.11,56.21,87.1,92.4,98.6|31.12,62.14,92.14|28.1,31.15,62.13,93.3,97.9|31.17,62.12,93.17,111.2|31.17,64.10,95.9,106.9|32.16,63.11,99.10,110.2,114.2|32.16,64.11,76.2,102.10,115.1|33.14,63.15,102.8|33.14,63.14,100.11|35.11,64.9,74.3,98.14,115.2|35.11,64.9,74.3,98.14,116.2|34.10,64.8,74.3,98.16|34.10,64.7,98.15|34.9,65.6,98.15|34.8,65.5,98.15,119.1|34.6,68.1,98.1,106.6,119.1|33.8,108.4,120.2|33.6,109.2,118.3|33.5,109.2,117.3|33.4,117.2|33.4,117.1|33.4|33.3|34.4"></svg>
+</section>
+
 <!-- 11 · COMPETENCIA -->
 <section class="s" id="competencia" data-toc="Lo que nos diferencia" aria-label="Competencia">
   <div class="kick"><span><b>07</b>Competencia</span></div>
@@ -1200,15 +1209,6 @@ a{color:inherit}
     </div>
     <p class="src">Selección a partir del análisis propio de 20 competidores y sustitutos.</p>
   </div>
-</section>
-
-<!-- 12 · BENCHMARK -->
-<section class="s bm" id="competidores" data-toc="Competidores y sustitutos" aria-label="Mapeo de competidores y sustitutos">
-  <div class="kick"><span><b>07</b>Competidores y sustitutos</span></div>
-  <div class="over">
-    <h2>Las herramientas existentes vienen, sobre todo, <em>del norte</em></h2>
-  </div>
-  <svg id="bmap" viewBox="90 110 1430 790" role="img" aria-label="Mapa de competidores y sustitutos. Europa: Sedex, Sourcemap, EcoVadis, Circulor y Sustify. Norteamérica: Climate Designers, GreenStory y Textile Exchange. Chile: Proyecta Impacto y Circula Metrics. Circularia nace en Chile." data-rle="34.2,46.2,49.1,51.1|32.6,43.9|28.27|26.30,75.8,90.3|24.31,63.7,75.7,91.3|20.34,63.6,92.4|17.37,64.5,82.1,92.7|16.17,35.19,65.2,79.5,90.9,107.4|16.17,38.15,78.5,87.1,89.12,106.6|16.18,39.14,77.3,83.22,107.4|4.2,7.2,16.20,40.13,67.1,69.2,77.4,83.29,113.2,121.2|2.10,13.24,40.13,65.8,76.1,78.44|1.31,33.6,40.11,64.59|1.31,33.6,40.9,51.5,64.62|1.37,41.7,51.4,63.63|1.37,41.5,51.3,55.1,62.60,124.2|1.27,30.8,42.4,59.1,61.62|1.27,32.7,43.2,58.2,61.59|3.4,11.19,32.7,57.2,62.47,113.3|1.1,3.4,13.27,56.4,62.47,113.3|1.3,13.28,56.53,113.3|1.1,13.28,55.55,113.3|15.27,57.53|16.26,58.52|17.23,57.54|16.20,56.5,62.10,73.37|16.19,56.49,107.2|16.18,56.10,67.38,106.3|17.17,57.7,67.42|19.14,56.46,104.3|19.14,55.47|20.7,28.1,30.3,55.47|20.7,30.3,54.48|22.5,28.7,53.28,83.17,101.1|23.7,32.6,54.27,84.6,91.7,101.1|25.7,54.25,85.4,92.6,100.3|27.4,34.2,54.25,84.4,92.5,100.3|29.10,54.24,85.4,93.4,100.3|30.11,55.23,85.3,93.4,99.5|32.11,56.21,87.1,92.4,98.6|31.12,62.14,92.14|28.1,31.15,62.13,93.3,97.9|31.17,62.12,93.17,111.2|31.17,64.10,95.9,106.9|32.16,63.11,99.10,110.2,114.2|32.16,64.11,76.2,102.10,115.1|33.14,63.15,102.8|33.14,63.14,100.11|35.11,64.9,74.3,98.14,115.2|35.11,64.9,74.3,98.14,116.2|34.10,64.8,74.3,98.16|34.10,64.7,98.15|34.9,65.6,98.15|34.8,65.5,98.15,119.1|34.6,68.1,98.1,106.6,119.1|33.8,108.4,120.2|33.6,109.2,118.3|33.5,109.2,117.3|33.4,117.2|33.4,117.1|33.4|33.3|34.4"></svg>
 </section>
 
 <!-- 14 · MODELO DE NEGOCIO -->
@@ -1510,9 +1510,6 @@ a{color:inherit}
       <li><span>Ley REP</span><div><a href="https://www.bcn.cl/leychile/navegar?idNorma=1090894" target="_blank" rel="noopener">Ley 20.920 (2016). Marco para la gestión de residuos, la responsabilidad extendida del productor y el fomento al reciclaje.</a></div></li>
       <li><span>Res. Exenta 3914</span><div><a href="https://www.bcn.cl/leychile/navegar?idNorma=1214684" target="_blank" rel="noopener">Ministerio del Medio Ambiente (2025). Declara a los textiles producto prioritario. Diario Oficial, 4 de julio de 2025.</a></div></li>
       <li><span>Alto Hospicio · 39 mil t</span><div><a href="https://www.t13.cl/noticia/nacional/el-desierto-atacama-cementerio-toxico-moda-desechable-08-11-2021" target="_blank" rel="noopener">AFP (2021). «El desierto de Atacama, el cementerio tóxico de la moda desechable». T13, 8 de noviembre de 2021.</a></div></li>
-      <li><span>Ropa con etiqueta</span><div><a href="https://www.biobiochile.cl/noticias/sociedad/debate/2022/01/23/hasta-con-etiqueta-periodista-muestra-las-montanas-de-ropa-botada-en-desierto-de-atacama.shtml" target="_blank" rel="noopener">BioBioChile (2022). «Hasta con etiqueta: periodista registra las montañas de ropa botada en Desierto de Atacama». 23 de enero de 2022.</a></div></li>
-      <li><span>Demanda 2022</span><div><a href="https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2022/04/01/vertederos-ilegales-ingresan-demanda-contra-fisco-y-municipio-de-alto-hospicio-por-dano-ambiental.shtml" target="_blank" rel="noopener">BioBioChile (2022). Ingresan demanda contra el Fisco y el municipio de Alto Hospicio por daño ambiental. 1 de abril de 2022.</a></div></li>
-      <li><span>Fallo 2025</span><div><a href="https://www.emol.com/noticias/Nacional/2025/09/05/1177135/vertederos-irregulares-altohospicio-condena-estado.html" target="_blank" rel="noopener">Emol (2025). «Tribunal Ambiental condena al Estado ante daño ambiental provocado por vertederos irregulares en Alto Hospicio». 5 de septiembre de 2025.</a></div></li>
       <li><span>TAM · SAM · SOM</span><div>Estimación propia, modelo bottom-up. Postulaciones a Semilla Inicia 2026 y Start-Up Chile. Latinoamérica: estimación preliminar, en revisión.</div></li>
       <li><span>Competencia</span><div>Análisis propio de 20 competidores y sustitutos.</div></li>
       <li><span>Metodología</span><div>Matriz de aplicación multicriterio con trazabilidad relacional, versión 0.1 (documento interno).</div></li>
@@ -1709,17 +1706,16 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
  [G,L].forEach(arr=>arr.forEach((e,i)=>{e.addEventListener('pointerenter',()=>on(i));e.addEventListener('pointerleave',()=>on(null))}));
  if(!CALM){svg.classList.add('pre-in');onSee(svg,()=>svg.classList.remove('pre-in'),.3)}
 })();
-/* 02 · caso: barras proporcionales */
-(function(){const b=document.getElementById('cbar');if(!b||CALM)return;b.classList.add('pre-in');onSee(b,()=>b.classList.remove('pre-in'),.4)})();
-/* 02 · mapa de transformación: hoy, con Circularia, oportunidad */
+/* 02 · mapa de transformación: hoy, con Circularia, oportunidades que vemos */
 (function(){const box=document.getElementById('zm');if(!box)return;const svg=box.querySelector('svg'),P=[...box.querySelectorAll('.zp')];
  const T=[[['Información','fragmentada'],['Un registro común','del producto'],['Trazabilidad de','cada decisión']],
   [['Decisiones','intuitivas'],['Criterios','explícitos'],['Aprendizaje','que se','acumula']],
   [['Intervención','tardía'],['Evaluación','desde el diseño'],['Menos rediseños,','mermas y','sobreproducción']],
   [['Falta de visión','sistémica'],['Relaciones entre','etapas del ciclo'],['Productos pensados','para su posconsumo']],
   [['Rentabilidad','difícil de','demostrar'],['Tres','dimensiones','en un mapa'],['Datos para','invertir en','circularidad']]];
- const TR=[142,272,402],RG=[78,205,337,467],NM=['HOY','CON CIRCULARIA','OPORTUNIDAD'],LC=['#A6A6A6','#FFFFFF','#C8F400'],LH=23,ang=k=>-Math.PI/2+k*2*Math.PI/5;
+ const TR=[142,272,402],RG=[78,205,337,467],NM=['HOY','CON CIRCULARIA','OPORTUNIDADES QUE VEMOS'],LC=['#A6A6A6','#C8F400','#FFFFFF'],LH=23,ang=k=>-Math.PI/2+k*2*Math.PI/5;
  let h='<defs><radialGradient id="zg"><stop offset="0" stop-color="#1c1c1c"/><stop offset="1" stop-color="#050505"/></radialGradient></defs>';
+ h+='<path class="zb" d="M0 -337A337 337 0 1 1 0 337A337 337 0 1 1 0 -337ZM0 -205A205 205 0 1 0 0 205A205 205 0 1 0 0 -205Z"/>';
  h+='<circle class="zr z4" r="487"/><circle class="zr z3" r="467"/><circle class="zr z2" r="337"/><circle class="zr z1" r="205"/>';
  const sector=(k,r0,r1)=>{const a0=ang(k)-Math.PI/5,a1=ang(k)+Math.PI/5,P=(r,a)=>`${(Math.cos(a)*r).toFixed(1)} ${(Math.sin(a)*r).toFixed(1)}`;return `M${P(r0,a0)}L${P(r1,a0)}A${r1} ${r1} 0 0 1 ${P(r1,a1)}L${P(r0,a1)}A${r0} ${r0} 0 0 0 ${P(r0,a0)}Z`};
  T.forEach((_,k)=>{h+=`<path class="zw" data-k="${k}" d="${sector(k,78,467)}"/>`});
@@ -1729,11 +1725,14 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
  NM.forEach((n,j)=>h+=`<text class="zl l${j}" x="0" y="${RG[j+1]-16}" text-anchor="middle" fill="${LC[j]}">${n}</text>`);
  h+='<circle r="78" fill="url(#zg)" stroke="rgba(255,255,255,.6)" stroke-width="1.3"/><text class="zc" text-anchor="middle"><tspan x="0" y="-3">Empresa</tspan><tspan x="0" y="22">productora</tspan></text>';
  T.forEach((_,k)=>{h+=`<path class="zh" data-k="${k}" d="${sector(k,78,487)}"/>`});
- svg.innerHTML=h;const TX=[...svg.querySelectorAll('.zt')],W=[...svg.querySelectorAll('.zw')];
- const on=k=>{box.classList.add('hov');TX.forEach(t=>t.classList.toggle('on',+t.dataset.k===k));W.forEach(w=>w.classList.toggle('on',+w.dataset.k===k));P.forEach(p=>p.classList.toggle('on',+p.dataset.k===k))};
- svg.querySelectorAll('.zh').forEach(z=>{const k=+z.dataset.k;z.addEventListener('pointerenter',()=>on(k));z.addEventListener('click',()=>on(k))});
- svg.addEventListener('pointerleave',()=>box.classList.remove('hov'));
- if(!CALM){svg.classList.add('pre-in');onSee(svg,()=>svg.classList.remove('pre-in'),.3)}
+ T.forEach((_,k)=>{const x=Math.cos(ang(k))*487,y=Math.sin(ang(k))*487;h+=`<g class="zn" data-k="${k}" style="cursor:pointer"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="19"/><text x="${x.toFixed(1)}" y="${(y+5).toFixed(1)}" text-anchor="middle">0${k+1}</text></g>`});
+ svg.innerHTML=h;const TX=[...svg.querySelectorAll('.zt')],W=[...svg.querySelectorAll('.zw')],NB=[...svg.querySelectorAll('.zn')];
+ const on=k=>{box.classList.add('hov');[...TX,...W,...NB].forEach(t=>t.classList.toggle('on',+t.dataset.k===k));P.forEach(p=>p.classList.toggle('on',+p.dataset.k===k))};
+ let cur=0,tour=null;const stop=()=>{if(tour){clearInterval(tour);tour=null}};
+ svg.querySelectorAll('.zh,.zn').forEach(z=>{const k=+z.dataset.k;z.addEventListener('pointerenter',()=>{stop();on(k)});z.addEventListener('click',()=>{stop();on(k)})});
+ box.querySelector('.zm-p').addEventListener('pointerenter',stop);
+ on(0);
+ if(!CALM){svg.classList.add('pre-in');onSee(svg,()=>{svg.classList.remove('pre-in');tour=setInterval(()=>{cur=(cur+1)%5;on(cur)},4200)},.3)}
 })();
 /* 03 · Venn de cuatro fuerzas */
 (function(){const box=document.getElementById('fz');if(!box)return;const svg=box.querySelector('svg'),B=[...box.querySelectorAll('.fb')];
@@ -1775,41 +1774,68 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
  show(0);
  if(!CALM){svg.classList.add('pre-in');onSee(svg,()=>{N.forEach((n,i)=>n.style.transitionDelay=(i*110)+'ms');svg.classList.remove('pre-in')},.3)}
 })();
-/* 05 · radar arrastrable: familias de impacto o ejes del prototipo */
-(function(){const box=document.getElementById('radar');if(!box)return;const svg=box.querySelector('svg'),tip=document.getElementById('rtip'),lg=document.getElementById('rlg'),crit=document.getElementById('rcrit'),list=document.getElementById('rvals');
- const M={f:[['Diseño y circularidad',3],['Materiales e insumos',2.5],['Agua',1.5],['Energía y clima',3],['Químicos y toxicidad',2],['Trabajo y derechos',3.5],['Economía',4],['Territorio y comunidad',3]],
-  x:[['Materiales',3.5,'a'],['Energía',2.5,'a'],['Residuos',2,'a'],['Costo',4,'e'],['Sobreproducción',2.5,'e'],['Vida útil',3.5,'e'],['Condiciones laborales',3,'s'],['Cadena local',4,'s'],['Acceso y uso',3.5,'s']]};
- const COL={a:'#0AA3C2',e:'#B58E00',s:'#8F6BF2'},RM=210,MX=5,CR=2,fm=v=>v.toLocaleString('es-CL',{minimumFractionDigits:1,maximumFractionDigits:1});
- let mode='f',drag=null;
- const A=()=>M[mode],ang=i=>-Math.PI/2+i*2*Math.PI/A().length,pt=(i,v)=>[Math.cos(ang(i))*RM*v/MX,Math.sin(ang(i))*RM*v/MX];
- const wrap=(t,x,up)=>{const w=t.split(' ');if(t.length<13||w.length<2)return t;let best=1,bd=1e9;for(let j=1;j<w.length;j++){const d=Math.abs(w.slice(0,j).join(' ').length-w.slice(j).join(' ').length);if(d<bd){bd=d;best=j}}return `<tspan x="${x.toFixed(1)}" dy="${up?-22:-9}">${w.slice(0,best).join(' ')}</tspan><tspan x="${x.toFixed(1)}" dy="22">${w.slice(best).join(' ')}</tspan>`};
- function draw(){const ax=A();let h='';
-  for(let l=1;l<=5;l++)h+=`<polygon class="gr${l===CR?' g2':''}" points="${ax.map((_,i)=>pt(i,l).map(n=>n.toFixed(1)).join(',')).join(' ')}"/>`;
-  ax.forEach((a,i)=>{const [x,y]=pt(i,5),[lx,ly]=pt(i,5.6),c=Math.cos(ang(i)),sn=Math.sin(ang(i));
-   h+=`<line class="sp" x1="0" y1="0" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/><text class="al" data-i="${i}" x="${lx.toFixed(1)}" y="${(ly+(Math.abs(c)<.25?(sn>0?18:-4):6)).toFixed(1)}" text-anchor="${Math.abs(c)<.25?'middle':c>0?'start':'end'}">${wrap(a[0],lx,Math.abs(c)<.25&&sn<0)}</text>`});
-  for(let l=1;l<=5;l++){const [x,y]=pt(0,l);h+=`<text class="lv" x="${x+7}" y="${y+4}">${l}</text>`}
-  h+='<polygon class="ar"/>';
-  ax.forEach((a,i)=>h+=`<g class="pt" tabindex="0" role="slider" aria-label="${a[0]}" aria-valuemin="0" aria-valuemax="5" data-i="${i}"><circle class="hit" r="22"/><circle class="ring" r="15"/><circle class="dot" r="8" fill="${a[2]?COL[a[2]]:'#C8F400'}"/></g>`);
-  svg.innerHTML=h;lg.hidden=mode!=='x';
-  svg.querySelectorAll('.pt').forEach(g=>{const i=+g.dataset.i;
-   g.addEventListener('pointerdown',e=>{drag=i;g.setPointerCapture(e.pointerId);g.classList.add('drag');e.preventDefault()});
-   g.addEventListener('pointermove',e=>{if(drag!==i){tipAt(i,g);return}const m=svg.getScreenCTM();if(!m)return;const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());
-    const v=(q.x*Math.cos(ang(i))+q.y*Math.sin(ang(i)))/RM*MX;set(i,v);tipAt(i,g)});
-   g.addEventListener('pointerup',()=>{drag=null;g.classList.remove('drag')});
-   g.addEventListener('pointerleave',()=>{if(drag===null)tip.style.display='none'});
-   g.addEventListener('keydown',e=>{const d={ArrowUp:.5,ArrowRight:.5,ArrowDown:-.5,ArrowLeft:-.5}[e.key];if(d){set(i,A()[i][1]+d);e.preventDefault()}});
-   g.addEventListener('focus',()=>tipAt(i,g));g.addEventListener('blur',()=>tip.style.display='none')});
+/* 05 · radar en dos niveles: 9 ejes del prototipo sobre 8 familias de impacto */
+(function(){const box=document.getElementById('radar');if(!box)return;const svg=box.querySelector('svg'),tip=document.getElementById('rtip'),crit=document.getElementById('rcrit'),sl=document.getElementById('rsl');
+ const LV=[{n:'NIVEL 1 · 9 EJES',s:'Lo que muestra la herramienta',ax:[['Materiales',3.5,'a'],['Energía',2.5,'a'],['Residuos',2,'a'],['Costo',4,'e'],['Sobreproducción',2.5,'e'],['Vida útil',3.5,'e'],['Condiciones laborales',3,'s'],['Cadena local',4,'s'],['Acceso y uso',3.5,'s']]},
+  {n:'NIVEL 2 · 8 FAMILIAS DE IMPACTO',s:'La base metodológica',ax:[['Materiales e insumos',2.5],['Agua',1.5],['Energía y clima',3],['Químicos y toxicidad',2],['Diseño y circularidad',3],['Economía',4],['Trabajo y derechos',3.5],['Territorio y comunidad',3]]}];
+ const COL={a:'#0AA3C2',e:'#B58E00',s:'#8F6BF2'},RM=188,H=262,G=205,MX=5,CR=2,fm=v=>v.toLocaleString('es-CL',{minimumFractionDigits:1,maximumFractionDigits:1});
+ let t=CALM?1:0,drag=null;
+ const ang=(l,i)=>-Math.PI/2+i*2*Math.PI/LV[l].ax.length;
+ const pr=(x,y,l)=>{const th=-t*30*Math.PI/180,c=Math.cos(th),sn=Math.sin(th),k=1-.5*t,off=(l?1:-1)*G*t;return [x*c-y*sn,(x*sn+y*c)*k+off]};
+ const pa=(l,i,v)=>pr(Math.cos(ang(l,i))*RM*v/MX,Math.sin(ang(l,i))*RM*v/MX,l);
+ const F=a=>a.map(n=>n.toFixed(1)).join(',');
+ const wrap=t=>{const w=t.split(' ');if(t.length<13||w.length<2)return [t];let b=1,bd=1e9;for(let j=1;j<w.length;j++){const d=Math.abs(w.slice(0,j).join(' ').length-w.slice(j).join(' ').length);if(d<bd){bd=d;b=j}}return [w.slice(0,b).join(' '),w.slice(b).join(' ')]};
+ let h='<g class="cns">'+[0,1,2,3,4].map(()=>'<line class="cn"/>').join('')+'</g>';
+ [1,0].forEach(l=>{const L=LV[l];h+=`<g class="lv lv${l}" data-l="${l}"><polygon class="pl"/>`;
+  for(let q=1;q<=5;q++)h+=`<polygon class="gr${q===CR?' g2':''}" data-q="${q}"/>`;
+  L.ax.forEach((_,i)=>h+=`<line class="sp" data-i="${i}"/>`);
+  L.ax.forEach((a,i)=>h+=`<text class="al" data-i="${i}"></text>`);
+  h+=`<text class="ln"><tspan class="s1">${L.n}</tspan><tspan class="s2"></tspan></text><polygon class="ar"/>`;
+  L.ax.forEach((a,i)=>h+=`<g class="pt" tabindex="0" role="slider" aria-label="${L.n.split(' · ')[1].toLowerCase()}: ${a[0]}" aria-valuemin="0" aria-valuemax="5" data-i="${i}"><circle class="hit" r="20"/><circle class="ring" r="14"/><circle class="dot" r="7.5" fill="${a[2]?COL[a[2]]:'#C8F400'}"/></g>`);
+  h+='</g>'});
+ svg.innerHTML=h;
+ const G0=[...svg.querySelectorAll('.lv')];const gl=l=>G0.find(g=>+g.dataset.l===l);
+ function layout(){const corners=[[-H,-H],[H,-H],[H,H],[-H,H]];
+  const cl=[...svg.querySelectorAll('.cn')];corners.forEach((c,j)=>{const a=pr(c[0],c[1],0),b=pr(c[0],c[1],1);cl[j].setAttribute('x1',a[0]);cl[j].setAttribute('y1',a[1]);cl[j].setAttribute('x2',b[0]);cl[j].setAttribute('y2',b[1])});
+  {const a=pr(0,0,0),b=pr(0,0,1);cl[4].setAttribute('x1',a[0]);cl[4].setAttribute('y1',a[1]);cl[4].setAttribute('x2',b[0]);cl[4].setAttribute('y2',b[1])}
+  svg.querySelector('.cns').style.opacity=Math.min(1,t*1.6);
+  [0,1].forEach(l=>{const g=gl(l),L=LV[l],n=L.ax.length;
+   g.querySelector('.pl').setAttribute('points',corners.map(c=>F(pr(c[0],c[1],l))).join(' '));
+   g.querySelectorAll('.gr').forEach(p=>{const q=+p.dataset.q;p.setAttribute('points',L.ax.map((_,i)=>F(pa(l,i,q))).join(' '))});
+   g.querySelectorAll('.sp').forEach(e=>{const i=+e.dataset.i,o=pr(0,0,l),a=pa(l,i,5);e.setAttribute('x1',o[0]);e.setAttribute('y1',o[1]);e.setAttribute('x2',a[0]);e.setAttribute('y2',a[1])});
+   const o=pr(0,0,l);
+   g.querySelectorAll('.al').forEach(e=>{const i=+e.dataset.i,[x,y]=pa(l,i,5.75),dx=x-o[0],dy=y-o[1],d=Math.hypot(dx,dy)||1,cx=dx/d,cy=dy/d,ln=wrap(L.ax[i][0]);
+    const anc=Math.abs(cx)<.3?'middle':cx>0?'start':'end',y0=y+(Math.abs(cx)<.3?(cy>0?14:-6-(ln.length-1)*19):5-(ln.length-1)*9.5);
+    e.setAttribute('text-anchor',anc);e.innerHTML=ln.map((s,q)=>`<tspan x="${x.toFixed(1)}" y="${(y0+q*19).toFixed(1)}">${s}</tspan>`).join('')});
+   g.querySelectorAll('.al').forEach(e=>e.style.opacity=l===1?Math.max(0,Math.min(1,(t-.35)/.35)):1);
+   const ln=g.querySelector('.ln'),lc=l===0?pr(-H,-H,0):pr(-H,H,1),up=l===0;
+   ln.setAttribute('x',lc[0]);ln.setAttribute('y',lc[1]+(up?-34:30));ln.setAttribute('text-anchor',t>.5?'end':'start');
+   const s2=ln.querySelector('.s2');s2.setAttribute('x',lc[0]);s2.setAttribute('dy',18);s2.textContent=L.s;
+   if(t>.5){const bc=pr(-H,H,l);ln.setAttribute('x',bc[0]-16);ln.setAttribute('y',bc[1]-2);s2.setAttribute('x',bc[0]-16)}else{s2.setAttribute('x',lc[0])}
+  });
   upd()}
- function set(i,v){A()[i][1]=Math.max(0,Math.min(MX,Math.round(v*2)/2));upd()}
- function upd(){const ax=A();svg.querySelector('.ar').setAttribute('points',ax.map((a,i)=>pt(i,a[1]).map(n=>n.toFixed(1)).join(',')).join(' '));
-  svg.querySelectorAll('.pt').forEach(g=>{const i=+g.dataset.i,[x,y]=pt(i,ax[i][1]);g.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);g.classList.toggle('cr',ax[i][1]<=CR);g.setAttribute('aria-valuenow',ax[i][1])});
-  svg.querySelectorAll('.al').forEach(t=>t.classList.toggle('cr',ax[+t.dataset.i][1]<=CR));
-  const c=ax.filter(a=>a[1]<=CR).map(a=>a[0]);crit.textContent=c.length?c.join(', '):'Ninguno';
-  list.innerHTML=ax.map(a=>`<li class="${a[1]<=CR?'cr':''}"><span>${a[0]}</span><b>${fm(a[1])}</b></li>`).join('')}
- function tipAt(i,g){const a=A()[i],b=box.getBoundingClientRect(),r=g.getBoundingClientRect();tip.innerHTML=`<b>${a[0]}</b><br>${fm(a[1])} de 5${a[1]<=CR?' · punto crítico':''}`;tip.style.display='block';
+ function upd(){[0,1].forEach(l=>{const g=gl(l),L=LV[l];
+   g.querySelector('.ar').setAttribute('points',L.ax.map((a,i)=>F(pa(l,i,a[1]))).join(' '));
+   g.querySelectorAll('.pt').forEach(e=>{const i=+e.dataset.i,[x,y]=pa(l,i,L.ax[i][1]);e.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);e.classList.toggle('cr',L.ax[i][1]<=CR);e.setAttribute('aria-valuenow',L.ax[i][1])});
+   g.querySelectorAll('.al').forEach(e=>e.classList.toggle('cr',L.ax[+e.dataset.i][1]<=CR));
+   document.getElementById('rv'+l).innerHTML=L.ax.map(a=>`<li class="${a[1]<=CR?'cr':''}"><span>${a[0]}</span><b>${fm(a[1])}</b></li>`).join('')});
+  const c=l=>LV[l].ax.filter(a=>a[1]<=CR).map(a=>a[0]).join(', ')||'ninguno';
+  crit.innerHTML=`<i>Ejes</i>${c(0)}<br><i>Familias</i>${c(1)}`}
+ function set(l,i,v){LV[l].ax[i][1]=Math.max(0,Math.min(MX,Math.round(v*2)/2));upd()}
+ function tipAt(l,i,g){const a=LV[l].ax[i],b=box.getBoundingClientRect(),r=g.getBoundingClientRect();tip.innerHTML=`<b>${a[0]}</b><br>${fm(a[1])} de 5${a[1]<=CR?' · punto crítico':''}`;tip.style.display='block';
   tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,r.left-b.left+r.width/2-tip.offsetWidth/2))+'px';tip.style.top=(r.top-b.top-tip.offsetHeight-10)+'px'}
- document.querySelectorAll('.rd-tabs button').forEach(bt=>bt.addEventListener('click',()=>{mode=bt.dataset.m;document.querySelectorAll('.rd-tabs button').forEach(o=>o.setAttribute('aria-selected',o===bt));draw()}));
- draw();
+ svg.querySelectorAll('.pt').forEach(g=>{const i=+g.dataset.i,l=+g.closest('.lv').dataset.l;
+  g.addEventListener('pointerdown',e=>{drag=g;g.setPointerCapture(e.pointerId);g.classList.add('drag');e.preventDefault()});
+  g.addEventListener('pointermove',e=>{if(drag!==g){tipAt(l,i,g);return}const m=svg.getScreenCTM();if(!m)return;const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());
+   const o=pr(0,0,l),a=pa(l,i,MX),dx=a[0]-o[0],dy=a[1]-o[1];set(l,i,((q.x-o[0])*dx+(q.y-o[1])*dy)/(dx*dx+dy*dy)*MX);tipAt(l,i,g)});
+  g.addEventListener('pointerup',()=>{drag=null;g.classList.remove('drag')});
+  g.addEventListener('pointerleave',()=>{if(!drag)tip.style.display='none'});
+  g.addEventListener('keydown',e=>{const d={ArrowUp:.5,ArrowRight:.5,ArrowDown:-.5,ArrowLeft:-.5}[e.key];if(d){set(l,i,LV[l].ax[i][1]+d);tipAt(l,i,g);e.preventDefault()}});
+  g.addEventListener('focus',()=>tipAt(l,i,g));g.addEventListener('blur',()=>tip.style.display='none')});
+ let user=false;
+ sl.addEventListener('input',()=>{user=true;t=sl.value/100;layout()});
+ sl.value=t*100;layout();
+ if(!CALM)onSee(box,()=>{if(user)return;setTimeout(()=>tween(1600,x=>{if(user)return;t=x;sl.value=Math.round(x*100);layout()}),250)},.35);
 })();
 </script>
 </body>

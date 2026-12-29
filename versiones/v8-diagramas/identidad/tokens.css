@@ -1,0 +1,30 @@
+/* Circularia: variables de identidad. Fuente: identidad/index.html */
+:root{
+  /* marca: negro, lime, blanco, gris y un acento amarillo */
+  --black:#000000; --lime:#C8F400; --white:#FFFFFF; --gray:#A6A6A6; --yellow:#FAFF22;
+  /* nombres de uso, compartidos por la herramienta, la guía y el pitch */
+  --carbon:var(--black); --graphite:#141414; --mineral:var(--gray);
+  --synthetic-green:var(--lime); --acid:var(--yellow); --deep-green:#3F4D00; /* lime oscuro: texto sobre blanco */
+
+  /* dimensiones de impacto, sobre fondo oscuro */
+  --dim-ambiental:#0AA3C2; --dim-economico:#B58E00; --dim-social:#8F6BF2;
+
+  /* estado: siempre con ícono y texto */
+  --ok:#C8F400; --riesgo:#FF8A3D; --critico:#FF4D7A;
+
+  /* secuencial: menor a mayor magnitud, del negro al lime y al amarillo */
+  --seq-1:#161616; --seq-2:#333333; --seq-3:#55601C; --seq-4:#7E9409; --seq-5:#A2CC00; --seq-6:#C8F400; --seq-7:#FAFF22;
+
+  /* divergente: peor, referencia, mejor */
+  --div-1:#A184FF; --div-2:#7A60CC; --div-3:#4A4263; --div-4:#3A3A3A; --div-5:#4F5C10; --div-6:#8DAA00; --div-7:#C8F400;
+
+  /* tipografía: Bai Jamjuree para interfaz y titulares, STIX Two Text para citas e informes. El logotipo va dibujado */
+  --font-sans:'Bai Jamjuree','Helvetica Neue',Arial,sans-serif;
+  --font-serif:'STIX Two Text','Times New Roman',serif;
+  --font-mono:var(--font-sans);
+}
+/* dimensiones sobre fondo blanco */
+.sobre-blanco{ --dim-ambiental:#0089A6; --dim-economico:#A67F00; --dim-social:#7A52E0; }
+
+/* estado como texto o trazo sobre fondo blanco */
+.sobre-blanco{ --ok:#3F4D00; --riesgo:#B24700; --critico:#C41848; }
