@@ -609,6 +609,114 @@ table.comp{width:100%;border-collapse:collapse}
  .comp tbody th{white-space:normal;font-size:17px}
 }
 
+/* ================= sistema editorial =================
+   Bai Jamjuree: titulares, cifras, rótulos y datos.
+   STIX Two Text: todo lo que se lee como frase (bajadas, afirmaciones, citas).
+   Un solo estilo de rótulo. El lima marca datos y el elemento activo, no adorna. */
+.s h2{font-size:clamp(32px,3.3vw,50px);font-weight:500;letter-spacing:-.025em;line-height:1.06}
+.s h2 em{font-family:var(--font-serif);font-style:italic;font-weight:400;color:inherit;letter-spacing:-.01em}
+.title h1 em{font-family:var(--font-serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.s .lead,.s .sol p,.s .prod-t p,.enu .lead{font-family:var(--font-serif);font-size:clamp(20px,1.6vw,25px);line-height:1.45;color:#CFCFCF;letter-spacing:0}
+.s .big{font-family:var(--font-serif);font-weight:400;letter-spacing:-.015em;line-height:1.18;font-size:clamp(30px,3.2vw,50px);max-width:1180px}
+.s .big .d{color:var(--lime);font-style:italic}
+.hl{font-weight:400;font-style:italic;color:var(--white)}
+.s .quote mark{font-style:italic}
+/* rótulo único */
+.kick,.s .tag,.prob .i,.ch .i,.route .i,.roles .i,.askq .i,.arch h3,.crit-h,.fun-h,.intv-h,.now h3,.prod h3,.mono.lbl,.ben .ind span,.qe .mono,.ent th,.comp thead th,.refs li span{
+  font-family:var(--font-sans)!important;font-size:12.5px!important;font-weight:500!important;letter-spacing:.1em!important;text-transform:uppercase!important;line-height:1.3!important}
+.s .tag{background:none;padding:0;color:var(--mineral)}
+.team .tag{color:var(--mineral)}
+.qe .mono{display:block;margin-bottom:8px}
+.qe .small{font-family:var(--font-serif);font-size:19px;color:#CFCFCF}
+.hash span::before{content:none}
+.hash span+span::before{content:'/';color:var(--mineral);margin:0 14px 0 0}
+.hash{gap:14px;font-family:var(--font-sans);letter-spacing:.02em;color:var(--mineral)}
+a{color:inherit}
+.src a,.refs a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.35)}
+.src a:hover,.refs a:hover{color:var(--lime);text-decoration-color:var(--lime)}
+.src{font-family:var(--font-sans);opacity:.75}
+.refs{columns:1;max-width:1100px}
+.refs li{grid-template-columns:200px 1fr}
+.refs div{font-family:var(--font-serif);font-size:18px;line-height:1.5;color:#CFCFCF}
+/* problemas en filas */
+.plist{margin-top:48px;border-top:1px solid rgba(255,255,255,.18)}
+.plist .prob{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.12);border-top:0}
+.plist .prob h3{margin:0!important;font-size:24px!important}
+.plist .prob p{font-family:var(--font-serif);font-size:19px!important;line-height:1.4}
+.plist .prob p b{font-weight:400;color:var(--white)}
+.plist .prob .cons{margin:0;font-family:var(--font-sans);font-size:15px!important}
+.plist .prob .cons::before{content:none}
+/* beneficios: lista desplazada */
+.blist{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin:40px 0 0 calc(100%/3 - 20px)}
+.blist .ben{border-top:1px solid rgba(255,255,255,.16);padding:18px 0 22px}
+.blist .ben h3{font-size:22px;margin:0 0 6px}
+.blist .ben p{font-family:var(--font-serif);font-size:18px}
+.blist .ben .ind{font-family:var(--font-sans);font-size:14.5px;color:var(--mineral)}
+.blist .ben .ind span{display:inline;margin-right:8px;color:var(--lime)}
+/* sin cajas: flujo */
+.flow li{border:0;border-radius:0;border-bottom:1px solid rgba(255,255,255,.1);padding:11px 0 11px 4px}
+.flow li:hover{background:none;color:var(--lime)}
+.flow li.end{border-bottom:0;color:var(--lime)}
+.flow li.dims{border-bottom:1px solid rgba(255,255,255,.1);padding:10px 0;display:flex;gap:18px}
+.flow li.dims span{border:0;padding:0;text-align:left;font-size:15px;color:var(--mineral)}
+.flow li.dims span::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:var(--dim-ambiental)}
+.flow li.dims span:nth-child(2)::before{background:var(--dim-social)}.flow li.dims span:nth-child(3)::before{background:var(--dim-economico)}
+.flow::before{background:rgba(255,255,255,.18)}
+/* polera: línea de tiempo sin cajas */
+.chain{gap:28px}
+.ch{border:0;border-radius:0;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.14)}
+.ch.d0{background:none;color:inherit;border-top-color:var(--lime)}
+.ch.d0 .i{color:var(--lime)}.ch.d0 p{color:var(--white)}
+.ch p{font-family:var(--font-serif);font-size:16.5px}
+.ch:not(.d0):hover{background:none;border-top-color:var(--lime)}
+.chain::before{background:rgba(255,255,255,.18)}
+/* madurez e hitos: escalonados, sin cajas */
+.mat,.mile{gap:0 48px;align-items:start}
+.mat>div,.mile>div{border:0;border-radius:0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.18)}
+.mat>div:nth-child(2),.mile>div:nth-child(2){margin-top:56px}
+.mat>div:nth-child(3),.mile>div:nth-child(3){margin-top:112px}
+.mat .ok,.mile .ok{border-top:2px solid var(--lime)}
+.mat .ok .tag,.mile .ok .tag{background:none;color:var(--lime)}
+/* roles: lista de definiciones */
+.roles{display:grid;grid-template-columns:220px 1fr;gap:0;max-width:980px;margin-left:calc(100%/3 - 20px)}
+.roles>div{display:contents}
+.roles>div>*{border-top:1px solid rgba(255,255,255,.14);padding:16px 0}
+.roles .hi{background:none;color:inherit}
+.roles .hi .i{color:var(--lime)}
+.roles p{font-family:var(--font-serif);font-size:20px}
+.roles .hi p{font-size:26px;color:var(--white)}
+/* ruta: escalera ascendente */
+.route{gap:0;align-items:end}
+.route li{border:0;border-radius:0;padding:14px 18px 0 0;border-top:1px solid rgba(255,255,255,.22)}
+.route li:nth-child(1){margin-bottom:0}.route li:nth-child(2){margin-bottom:28px}.route li:nth-child(3){margin-bottom:56px}.route li:nth-child(4){margin-bottom:84px}.route li:nth-child(5){margin-bottom:112px;border-top-style:dashed}
+.route .hoy{background:none;color:inherit;border-top:2px solid var(--lime)}
+.route .hoy .i{color:var(--lime)}.route .hoy small{color:var(--lime)}.route .hoy p{color:#CFCFCF}
+.route li:not(:last-child)::after{content:none}
+.route p{font-family:var(--font-serif);font-size:17px}
+/* cifras */
+.nums{border-top:0;padding-top:0}
+.nums.ev>div:last-child b{font-size:clamp(64px,7vw,120px)}
+.matu{border:0;padding:0;border-radius:0}
+/* equipo */
+.team .exp{font-family:var(--font-serif);font-size:15.5px}
+.team .area{font-family:var(--font-sans);font-weight:500}
+.crit{display:block;list-style:none}
+.crit li{border:0;border-radius:0;padding:9px 0;border-top:1px solid rgba(255,255,255,.12);font-size:17px}
+.crit li::before{content:'';display:inline-block;width:6px;height:6px;background:var(--lime);margin:0 12px 2px 0}
+
+.qe br{display:none}
+.ent tbody th{font-size:15.5px!important;text-transform:none!important;letter-spacing:0!important;font-weight:500!important}
+.ent td{font-family:var(--font-serif)}
+
+@media (max-width:860px){
+ .plist .prob{grid-template-columns:36px 1fr;gap:6px 14px}.plist .prob p,.plist .prob .cons{grid-column:2}
+ .blist,.roles{margin-left:0;grid-template-columns:1fr}
+ .roles{grid-template-columns:1fr}.roles>div>*:last-child{border-top:0;padding-top:0}
+ .mat>div,.mile>div{margin-top:24px!important}
+ .route li{margin-bottom:0!important}
+ .refs li{grid-template-columns:1fr}
+}
+
 @media print{
   .page{display:block}
   .toc,.topbar{display:none}
@@ -648,7 +756,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="que-es" data-toc="Qué es Circularia" aria-label="Qué es Circularia">
   <div class="kick"><span><b>01</b>Circularia</span></div>
   <div class="over">
-    <p class="big" style="margin:0;font-size:clamp(30px,3.5vw,56px)">Una plataforma de <span class="d">Product Intelligence</span> que integra información del ciclo de vida con un modelo multicriterio, para anticipar impactos ambientales, sociales y económicos, identificar puntos críticos y decidir mejor desde el diseño.</p>
+    <p class="big" style="margin:0">Circularia es una plataforma de inteligencia de producto. Cruza la información del ciclo de vida con un modelo multicriterio para que una empresa vea los impactos ambientales, sociales y económicos de un producto <span class="d">antes de fabricarlo.</span></p>
     <div class="cols qe" style="--c:5;--g:32px;padding-top:40px">
       <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Para quién</span><br>Empresas productoras y marcas que deciden sobre el desarrollo de sus productos.</p>
       <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Dónde</span><br>Chile y Latinoamérica, partiendo por la moda y el sector textil.</p>
@@ -671,7 +779,7 @@ table.comp{width:100%;border-collapse:collapse}
     <div class="bar80" aria-hidden="true"><i id="f80"></i><b></b></div>
     <div class="bar80-l" aria-hidden="true"><span>Diseño</span><span>Producción, uso y fin de vida</span></div>
     <p class="lead" style="margin-top:48px">Al elegir los materiales, definir los procesos y establecer los atributos del producto, también se condicionan sus impactos futuros.</p>
-    <p class="src">Fuente: European Commission, DG Energy y DG Enterprise and Industry (2012).</p>
+    <p class="src">Fuentes: <a href="https://build-up.ec.europa.eu/sites/default/files/content/Brochure-Ecodesign-Your-Future-15022012.pdf" target="_blank" rel="noopener">European Commission (2012), <i>Ecodesign your future</i></a> · <a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_2013/IP_22_2013_EN.pdf" target="_blank" rel="noopener">European Commission (2022)</a>.</p>
   </div>
 </section>
 
@@ -679,8 +787,8 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="cuatro-problemas" data-toc="Cinco problemas de fondo" aria-label="Cinco problemas">
   <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
-    <h2>Las empresas deciden con información <em>fragmentada</em></h2>
-    <div class="cols grow align" style="--c:5;--g:32px;--r:4;margin-top:56px;align-content:start">
+    <h2>Por qué hoy se decide <em>tarde</em></h2>
+    <div class="plist">
       <div class="prob"><span class="i">01</span><h3>Información fragmentada</h3><p>Diseño, producción, compras, marketing y ventas trabajan con <b>información desconectada</b>.</p><p class="cons">Pérdida de trazabilidad y coordinación.</p></div>
       <div class="prob"><span class="i">02</span><h3>Decisiones intuitivas</h3><p>Dependen de la <b>experiencia individual</b> y de información incompleta.</p><p class="cons">Más incertidumbre y riesgo de error.</p></div>
       <div class="prob"><span class="i">03</span><h3>Intervención tardía</h3><p>Los impactos aparecen cuando <b>cambiar el producto ya es complejo</b>.</p><p class="cons">Sobrecostos y mejoras que se pierden.</p></div>
@@ -711,14 +819,14 @@ table.comp{width:100%;border-collapse:collapse}
     <h2>Fuerzas que están transformando la <em>industria textil</em></h2>
     <div class="cols" style="--c:3;--g:56px;margin-top:32px">
       <div>
-        <h3>Presión ambiental</h3><p class="q">Más consumo y más residuos textiles</p>
+        <h3>Presión ambiental</h3>
         <div class="rows">
           <div class="r"><span class="v">32<small> kg</small></span><p>de textiles consumidos por persona al año en Chile</p></div>
-          <div class="r"><span class="v">572<small> mil t</small></span><p>o más de residuos textiles se generan al año en Chile</p></div>
+          <div class="r"><span class="v">572<small> mil t</small></span><p>de residuos textiles al año en Chile (estimación 2018)</p></div>
         </div>
       </div>
       <div>
-        <h3>Presión regulatoria</h3><p class="q">Un marco regulatorio que avanza</p>
+        <h3>Presión regulatoria</h3>
         <div class="rows">
           <div class="r"><span class="y">2016</span><p><b style="color:var(--white);font-weight:500">Ley 20.920 (REP).</b> Responsabilidad extendida del productor. Vigente.</p></div>
           <div class="r"><span class="y">2025</span><p><b style="color:var(--white);font-weight:500">Res. Exenta 3914.</b> Declara a los textiles producto prioritario. Vigente.</p></div>
@@ -726,7 +834,7 @@ table.comp{width:100%;border-collapse:collapse}
         </div>
       </div>
       <div>
-        <h3>Presión económica</h3><p class="q">Márgenes que se pierden por decidir tarde</p>
+        <h3>Presión económica</h3>
         <div class="rows">
           <div class="r"><span class="y">01</span><p><b style="color:var(--white);font-weight:500">Sobrecostos</b> por rediseños y reprocesos.</p></div>
           <div class="r"><span class="y">02</span><p><b style="color:var(--white);font-weight:500">Desperdicio</b> de materiales, mermas y descartes.</p></div>
@@ -735,7 +843,7 @@ table.comp{width:100%;border-collapse:collapse}
         </div>
       </div>
     </div>
-    <p class="src">Ministerio del Medio Ambiente, Estrategia de Economía Circular para Textiles al 2040 · Ley 20.920 · Resolución Exenta 3914 (2025). Detalle en Fuentes.</p>
+    <p class="src">Fuentes: <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2025/10/REX6770_Estrategia-Textiles.pdf" target="_blank" rel="noopener">MMA, Estrategia de Economía Circular para Textiles al 2040</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1090894" target="_blank" rel="noopener">Ley 20.920</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214684" target="_blank" rel="noopener">Resolución Exenta 3914 (2025)</a>.</p>
   </div>
 </section>
 
@@ -745,8 +853,8 @@ table.comp{width:100%;border-collapse:collapse}
   <div class="over">
     <div class="sol">
       <div>
-        <h2 style="font-size:52px">Convertimos decisiones de diseño en <em>inteligencia de producto</em></h2>
-        <p style="margin-top:30px">Circularia integra información del ciclo de vida con un <b>modelo de evaluación multicriterio</b> que relaciona variables ambientales, sociales y económicas para <b>anticipar impactos</b>, <b>detectar puntos críticos</b> y <b>orientar mejores decisiones</b> de producto.</p>
+        <h2>Circularia muestra las consecuencias de una decisión <em>antes de tomarla</em></h2>
+        <p style="margin-top:30px">La plataforma cruza variables ambientales, sociales y económicas en un modelo multicriterio. El resultado es un mapa de impactos con los puntos críticos de cada producto y las alternativas para mejorarlo.</p>
         <p class="small muted" style="margin-top:20px;font-size:18px">La inteligencia artificial no reemplaza, sino que potencia el conocimiento.</p>
       </div>
       <div class="flow-w">
@@ -770,7 +878,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="como-funciona" data-toc="Cómo funciona: la matriz multicriterio" aria-label="Cómo funciona">
   <div class="kick"><span><b>05</b>Cómo funciona</span></div>
   <div class="over">
-    <h2>Un modelo de inteligencia de producto que <em>conecta todo el ciclo de vida</em></h2>
+    <h2>Lo que hay detrás de <em>la evaluación</em></h2>
     <div class="nums" id="nums">
       <div><b data-n="6">6</b><span>Etapas</span></div>
       <div><b data-n="22">22</b><span>Subetapas</span></div>
@@ -800,8 +908,8 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="una-decision" data-toc="Una decisión, muchas consecuencias" aria-label="Ejemplo: una polera de algodón y poliéster">
   <div class="kick"><span><b>05</b>Cómo funciona</span></div>
   <div class="over">
-    <h2>Una decisión, <em>muchas consecuencias</em></h2>
-    <p class="lead">¿Qué pasa cuando una empresa decide fabricar una polera con mezcla de algodón y poliéster?</p>
+    <h2>Ejemplo: una polera de <em>algodón y poliéster</em></h2>
+    <p class="lead">La mezcla se elige en diseño, pero sus efectos aparecen en cada etapa que sigue.</p>
     <div class="chain" id="chain">
       <div class="ch d0"><span class="i">A · Diseño</span><p>Composición, durabilidad prevista, reciclabilidad y costo objetivo.</p></div>
       <div class="ch"><span class="i">B · Producción</span><p>Consumo de recursos, procesos de transformación y condiciones productivas.</p></div>
@@ -816,7 +924,7 @@ table.comp{width:100%;border-collapse:collapse}
       <div><b>S</b><h3>Secundaria</h3><p>Identifica consecuencias indirectas o complementarias.</p></div>
       <div><b>H</b><h3>Heredada</h3><p>Mantiene la trazabilidad de una decisión o atributo definido antes.</p></div>
     </div>
-    <p class="src">Ejemplo ilustrativo de las variables que la metodología permite evaluar. Abajo, los cuatro tipos de relación que conectan una decisión con sus consecuencias.</p>
+    <p class="src">Ejemplo ilustrativo. Abajo, los cuatro tipos de relación con que la metodología une una decisión a sus efectos.</p>
   </div>
 </section>
 
@@ -838,7 +946,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="madurez" data-toc="Prototipo, metodología y evolución" aria-label="Niveles de madurez">
   <div class="kick"><span><b>05</b>Producto</span></div>
   <div class="over">
-    <h2>Lo que funciona, lo que construimos y <em>lo que viene</em></h2>
+    <h2>En qué punto está <em>cada parte</em></h2>
     <div class="mat">
       <div class="ok"><span class="tag">Prototipo funcional</span><ul>
         <li>Registro de proyectos</li><li>Evaluación en 6 etapas</li><li>Visualización en 9 ejes</li><li>Identificación de puntos críticos</li><li>Visualización dinámica</li><li>Reporte PDF</li></ul></div>
@@ -854,8 +962,8 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="beneficios" data-toc="Beneficios para la empresa" aria-label="Beneficios">
   <div class="kick"><span><b>05</b>Beneficios</span></div>
   <div class="over">
-    <h2>Lo que gana <em>la empresa</em></h2>
-    <div class="cols align" style="--c:3;--g:40px 48px;margin-top:44px">
+    <h2>Qué gana la empresa y <em>cómo medirlo</em></h2>
+    <div class="blist">
       <div class="ben"><h3>Mejores decisiones de producto</h3><p>Evaluar alternativas antes de comprometer recursos.</p><p class="ind"><span>Indicador</span>Alternativas evaluadas.</p></div>
       <div class="ben"><h3>Menos sobrecostos</h3><p>Identificar problemas antes de producir.</p><p class="ind"><span>Indicador</span>Costos de rediseño y reprocesos evitados.</p></div>
       <div class="ben"><h3>Eficiencia operacional</h3><p>Integrar la información entre áreas.</p><p class="ind"><span>Indicador</span>Tiempo destinado a reunir y consolidar información.</p></div>
@@ -873,7 +981,7 @@ table.comp{width:100%;border-collapse:collapse}
   <div class="over">
     <div class="mk2">
       <div>
-        <h2 style="font-size:48px">Partimos por la moda en Chile, <em>pensando en Latinoamérica</em></h2>
+        <h2 style="font-size:48px">Chile primero, <em>después Latinoamérica</em></h2>
         <table class="mk-tb">
           <thead><tr><th scope="col"><span class="sr">Nivel</span></th><th scope="col">Chile · RM</th><th scope="col">Latinoamérica*</th></tr></thead>
           <tbody>
@@ -895,11 +1003,11 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="competencia" data-toc="Lo que nos diferencia" aria-label="Competencia">
   <div class="kick"><span><b>07</b>Competencia</span></div>
   <div class="over">
-    <h2>Lo que nos <em>diferencia</em></h2>
+    <h2>Con quién <em>nos comparamos</em></h2>
     <div class="cmp2">
       <div>
-        <p class="quote" style="font-size:clamp(24px,2.2vw,34px)">Una metodología <mark>multicriterio, anticipatoria y relacional</mark> que integra lo ambiental, lo social y lo económico en las decisiones de diseño, adaptada a las condiciones productivas de Latinoamérica.</p>
-        <p class="crit-h">Criterios de comparación más relevantes</p>
+        <p class="quote" style="font-size:clamp(24px,2.2vw,34px)">Nos diferencia el método: evalúa en conjunto lo ambiental, lo social y lo económico, anticipa lo que una decisión de diseño provoca en las etapas siguientes y parte de cómo se produce en Latinoamérica.</p>
+        <p class="crit-h">Lo que más pesa al comparar</p>
         <ul class="crit"><li>Relaciones entre etapas del ciclo de vida</li><li>Anticipación de impactos posteriores</li><li>Cuestionario dinámico y condicional</li><li>Adaptación al contexto latinoamericano</li></ul>
       </div>
       <table class="comp">
@@ -956,7 +1064,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="clientes" data-toc="Quién compra y quién usa" aria-label="Quién compra y quién usa">
   <div class="kick"><span><b>08</b>Modelo de negocio</span></div>
   <div class="over">
-    <h2>Quién compra, quién usa y <em>quién se beneficia</em></h2>
+    <h2>Quién paga y <em>quién la usa</em></h2>
     <div class="roles">
       <div><span class="i">Cliente</span><p>Empresa productora, retailer con marca propia o marca que decide sobre sus productos.</p></div>
       <div><span class="i">Comprador económico</span><p>Gerencia general, de producto, operaciones, innovación o sostenibilidad, según la empresa.</p></div>
@@ -974,7 +1082,7 @@ table.comp{width:100%;border-collapse:collapse}
   <div class="over">
     <div class="chn3">
       <div class="chn-h">
-        <h2>Venta directa y consultiva, <em>de persona a persona</em></h2>
+        <h2>Venta directa y <em>consultiva</em></h2>
         <p class="lead">Apoyada en las redes de las fundadoras y en referidos del ecosistema empresarial. En un mercado B2B, la confianza y la evidencia de resultados deciden la adopción.</p>
       </div>
       <div class="chn-n"><b>20+</b><p>empresas a contactar, con tomadores de decisión de las áreas prioritarias.</p></div>
@@ -997,7 +1105,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="salida" data-toc="Escalamiento" aria-label="Escalamiento">
   <div class="kick"><span><b>09</b>Salida al mercado</span></div>
   <div class="over">
-    <h2>Primero profundidad en moda, <em>luego geografía</em></h2>
+    <h2>Cómo pensamos <em>crecer</em></h2>
     <ol class="route">
       <li class="hoy"><span class="i">01 · Hoy</span><b>Chile</b><small>Moda y textil</small><p>Validar el producto, la disposición a pagar y el modelo comercial.</p></li>
       <li><span class="i">02</span><b>Chile</b><small>Moda y textil</small><p>Consolidar clientes recurrentes y estandarizar la implementación.</p></li>
@@ -1005,7 +1113,7 @@ table.comp{width:100%;border-collapse:collapse}
       <li><span class="i">04</span><b>Latinoamérica</b><small>Moda y textil</small><p>Escalar comercialmente.</p></li>
       <li><span class="i">05</span><b>Mercados validados</b><small>Nuevas industrias</small><p>Decoración y mobiliario, packaging y diseño gráfico.</p></li>
     </ol>
-    <p class="lead" style="margin-top:40px">Cada industria nueva exige revisar materiales, indicadores, taxonomías, procesos, evidencias y reglas de activación. Por eso, primero se profundiza y después se diversifica.</p>
+    <p class="lead" style="margin-top:40px">Cada industria nueva obliga a rehacer materiales, indicadores, procesos y reglas de activación. Por eso nos quedamos en moda hasta probar el modelo en otro país.</p>
   </div>
 </section>
 <!-- 13c · ENTREVISTAS -->
@@ -1013,7 +1121,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="evidencia" data-toc="Validación: la evidencia que tenemos" aria-label="Evidencia de validación">
   <div class="kick"><span><b>09</b>Validación</span></div>
   <div class="over">
-    <h2>Hemos contrastado el problema con <em>actores de la industria</em></h2>
+    <h2>Qué hemos validado <em>hasta ahora</em></h2>
     <div class="nums ev">
       <div><b data-n="4">4</b><span>Entrevistas en profundidad documentadas, en análisis.</span></div>
       <div><b data-n="6">6</b><span>Cartas de apoyo de profesionales de retail, industria textil, internacionalización, tecnología y cultura organizacional.</span></div>
@@ -1074,7 +1182,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="hitos" data-toc="Estado actual y próximos pasos" aria-label="Hitos">
   <div class="kick"><span><b>10</b>Hitos</span></div>
   <div class="over">
-    <h2>Dónde estamos y <em>qué sigue</em></h2>
+    <h2>Avance del <em>proyecto</em></h2>
     <div class="mile">
       <div class="ok"><span class="tag">Logrado</span><ul><li>Prototipo funcional</li><li>Entrevistas y pruebas preliminares</li><li>Análisis competitivo</li><li>Fondo Semilla Inicia Mujeres 2026</li></ul></div>
       <div class="dev"><span class="tag">En curso</span><ul><li>Taxonomía de impactos</li><li>Arquitectura multicriterio</li><li>Validación de las relaciones entre variables</li></ul></div>
@@ -1087,7 +1195,7 @@ table.comp{width:100%;border-collapse:collapse}
 <section class="s" id="equipo" data-toc="Equipo" aria-label="Equipo">
   <div class="kick"><span><b>11</b>Equipo</span></div>
   <div class="over">
-    <h2 style="max-width:1300px">Un equipo que integra industria, diseño, sostenibilidad, <em>tecnología, regulación y estrategia</em></h2>
+    <h2>Equipo</h2>
     <div class="team">
       <div><div class="ph ph-img"><img src="img/natalia.jpg" alt="Natalia Yáñez G." loading="lazy"></div><span class="tag">Socia fundadora</span><h3>Natalia Yáñez G.</h3><p class="role muted">Diseñadora y académica</p><p class="area">Negocio y estrategia</p><p class="exp">Más de 15 años en diseño, sostenibilidad, innovación aplicada, emprendimiento y dirección académica.</p></div>
       <div><div class="ph ph-img"><img src="img/javiera.jpg" alt="Javiera Alvear S." loading="lazy" style="object-position:50% 30%"></div><span class="tag">Socia fundadora</span><h3>Javiera Alvear S.</h3><p class="role muted">Diseñadora y académica</p><p class="area">Creativo y producto</p><p class="exp">Diseñadora industrial, candidata a Magíster en Ciencias del Diseño. Identidad, experiencia de usuario y visualización de información.</p></div>
@@ -1222,13 +1330,13 @@ table.comp{width:100%;border-collapse:collapse}
   <div class="over">
     <h2 style="font-size:44px;margin-bottom:36px">Fuentes</h2>
     <ul class="refs">
-      <li><span>TAM · SAM · SOM</span>Estimación propia de Circularia, modelo bottom-up. Postulaciones a Semilla Inicia 2026 y Start-Up Chile. Latinoamérica: estimación preliminar, en revisión.</li>
-      <li><span>Hasta 80 % en diseño</span>European Commission, Directorate-General for Energy y Directorate-General for Enterprise and Industry (2012).</li>
-      <li><span>32 kg · 572 mil t</span>Ministerio del Medio Ambiente, Gobierno de Chile. Estrategia de Economía Circular para Textiles al 2040.</li>
-      <li><span>Ley REP</span>Ley 20.920 (2016), marco para la gestión de residuos y la responsabilidad extendida del productor.</li>
-      <li><span>Res. Exenta 3914</span>Declara a los textiles producto prioritario. Publicada el 4 de julio de 2025.</li>
-      <li><span>Competencia</span>Análisis propio de 20 competidores y sustitutos.</li>
-      <li><span>Metodología</span>Matriz de aplicación multicriterio con trazabilidad relacional, versión 0.1 (documento interno).</li>
+      <li><span>Hasta 80 % en diseño</span><div><a href="https://build-up.ec.europa.eu/sites/default/files/content/Brochure-Ecodesign-Your-Future-15022012.pdf" target="_blank" rel="noopener">European Commission (2012). <i>Ecodesign your future: how ecodesign can help the environment by making products smarter</i>.</a><br><a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_2013/IP_22_2013_EN.pdf" target="_blank" rel="noopener">European Commission (2022). Comunicado IP/22/2013 sobre productos sostenibles.</a></div></li>
+      <li><span>32 kg · 572 mil t</span><div><a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2025/10/REX6770_Estrategia-Textiles.pdf" target="_blank" rel="noopener">Ministerio del Medio Ambiente (2025). Resolución que aprueba la Estrategia de Economía Circular para Textiles al 2040.</a> Los 572 mil t corresponden a una estimación para 2018.</div></li>
+      <li><span>Ley REP</span><div><a href="https://www.bcn.cl/leychile/navegar?idNorma=1090894" target="_blank" rel="noopener">Ley 20.920 (2016). Marco para la gestión de residuos, la responsabilidad extendida del productor y el fomento al reciclaje.</a></div></li>
+      <li><span>Res. Exenta 3914</span><div><a href="https://www.bcn.cl/leychile/navegar?idNorma=1214684" target="_blank" rel="noopener">Ministerio del Medio Ambiente (2025). Declara a los textiles producto prioritario. Diario Oficial, 4 de julio de 2025.</a></div></li>
+      <li><span>TAM · SAM · SOM</span><div>Estimación propia, modelo bottom-up. Postulaciones a Semilla Inicia 2026 y Start-Up Chile. Latinoamérica: estimación preliminar, en revisión.</div></li>
+      <li><span>Competencia</span><div>Análisis propio de 20 competidores y sustitutos.</div></li>
+      <li><span>Metodología</span><div>Matriz de aplicación multicriterio con trazabilidad relacional, versión 0.1 (documento interno).</div></li>
     </ul>
   </div>
 </section>

@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head><meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circularia — Evaluación de sostenibilidad para procesos de producción</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400&family=STIX+Two+Text:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='-1%20-1%208%208'%3E%3Crect%20x='-1'%20y='-1'%20width='8'%20height='8'%20fill='%23000'/%3E%3Cg%20fill='%23C8F400'%3E%3Cpath%20d='M2.33%200H4V1H2V.33A.33%20.33%200%200%201%202.33%200Z'/%3E%3Cpath%20d='M1.33%201H2V2H1V1.33A.33%20.33%200%200%201%201.33%201Z'/%3E%3Cpath%20d='M4%201H5V2H4Z'/%3E%3Cpath%20d='M0%202H1V4H.33A.33%20.33%200%200%201%200%203.67Z'/%3E%3Cpath%20d='M5%202H6V3A1%201%200%200%201%205%204Z'/%3E%3Cpath%20d='M1%204H2V5H1.33A.33%20.33%200%200%201%201%204.67Z'/%3E%3Cpath%20d='M2%205H4A1%201%200%200%201%203%206H2Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="identidad/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="m6" viewBox="0 0 6 6"><g fill="currentColor"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g></symbol>
+<symbol id="lk" viewBox="0 0 2576 469"><g transform="scale(78.1667)" style="fill:var(--sym,#C8F400)"><path d="M2.33 0H4V1H2V.33A.33 .33 0 0 1 2.33 0Z"/><path d="M1.33 1H2V2H1V1.33A.33 .33 0 0 1 1.33 1Z"/><path d="M4 1H5V2H4Z"/><path d="M0 2H1V4H.33A.33 .33 0 0 1 0 3.67Z"/><path d="M5 2H6V3A1 1 0 0 1 5 4Z"/><path d="M1 4H2V5H1.33A.33 .33 0 0 1 1 4.67Z"/><path d="M2 5H4A1 1 0 0 1 3 6H2Z"/></g><g fill="currentColor" fill-rule="evenodd"><path d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(582 0)" d="M690 146H779L809 182L792 202L766 172H702L681 197V272L704 299H769L795 269L812 289L782 325H690L656 284V187Z"/><path d="M1467 146H1492V275L1512 299H1568L1588 275V146H1613V286L1580 325H1500L1467 286Z"/><path d="M1696 146H1721V299H1813V325H1696Z"/><path d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/><path transform="translate(1070 0)" d="M1033 146H1100C1143 146 1165 164 1165 197C1165 222 1153 238 1128 244L1163 286V325H1138V295L1099 248H1058V325H1033ZM1058 172V222H1102C1127 222 1140 213 1140 197C1140 181 1127 172 1102 172Z"/><path transform="translate(1415 0)" d="M879 146H956V172H930V299H956V325H879V299H905V172H879Z"/><path transform="translate(556 0)" d="M1878 325V197C1878 162 1903 145 1949 145C1995 145 2020 162 2020 197V325H1995V254H1903V325ZM1903 228H1995V199C1995 180 1980 170 1949 170C1918 170 1903 180 1903 199Z"/></g></symbol>
+</defs></svg>
+
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+  <section class="i-hero">
+    <canvas id="introField" aria-hidden="true"></canvas>
+    <div class="i-in">
+      <header class="i-top"><svg viewBox="0 0 2576 469" role="img" aria-label="Circularia"><use href="#lk"/></svg><a class="btn" href="identidad/">Identidad</a></header>
+      <div>
+        <h1 id="introTitle">Cada decisión de diseño deja una huella</h1>
+        <p>Circularia la vuelve visible mientras decides materiales, producción, consumo y fin de vida.</p>
+        <div class="i-act"><button type="button" class="btn" id="introStart">Comenzar evaluación</button><a href="#introMore" id="introMoreLink">Cómo funciona</a></div>
+      </div>
+      <div class="i-px"><label for="introPx">Tamaño del píxel</label><input type="range" id="introPx" min="6" max="64" value="24"></div>
+    </div>
+  </section>
+  <section class="i-band i-what" id="introMore">
+    <p>Una herramienta para equipos que quieren medir el impacto de un producto antes de fabricarlo. Respondes decisiones concretas y ves, al instante, dónde se concentra el problema.</p>
+    <div class="i-nums"><div><b>9</b>ejes de impacto</div><div><b>4</b>etapas del ciclo</div><div><b>3</b>dimensiones</div></div>
+  </section>
+  <section class="i-band">
+    <h2>Tres dimensiones en una sola forma</h2>
+    <div class="i-dims">
+      <section style="--c:#0AA3C2"><div><h3>Ambiental</h3><p>Lo que el producto toma y devuelve al planeta.</p></div><ul><li>Materiales</li><li>Energía</li><li>Residuos</li></ul></section>
+      <section style="--c:#B58E00"><div><h3>Económica</h3><p>La viabilidad y el riesgo comercial de cada decisión.</p></div><ul><li>Costo</li><li>Sobreproducción</li><li>Vida útil comercial</li></ul></section>
+      <section style="--c:#8F6BF2"><div><h3>Social</h3><p>Las personas y el territorio detrás de la cadena.</p></div><ul><li>Condiciones laborales</li><li>Cadena local</li><li>Acceso y uso</li></ul></section>
+    </div>
+  </section>
+  <section class="i-band i-how">
+    <h2>De la ficha al reporte en cuatro pasos</h2>
+    <ol class="i-steps"><li><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="6" y="6" width="60" height="60" rx="0" transform="rotate(0 36 36)" fill="currentColor"/></svg><h3>Ficha</h3><p>Define el proyecto: tipo de producto, escala, mercado y palabras clave.</p></li><li><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="10" y="10" width="52" height="52" rx="9" transform="rotate(24 36 36)" fill="currentColor"/></svg><h3>Decide por etapa</h3><p>Diseño, producción, consumo y posconsumo. Cada opción mueve los ejes en tiempo real.</p></li><li><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="14" y="14" width="44" height="44" rx="16" transform="rotate(48 36 36)" fill="currentColor"/></svg><h3>Lee la araña</h3><p>Un polígono pequeño es buena señal. Si se expande, ahí está el punto crítico.</p></li><li><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="18" y="18" width="36" height="36" rx="18" transform="rotate(0 36 36)" fill="currentColor"/></svg><h3>Reporta</h3><p>Obtén puntos críticos, variación por etapa y un reporte PDF para compartir.</p></li></ol>
+    <button type="button" class="btn btn--primary" id="introStart2">Comenzar evaluación</button>
+  </section>
+</div>
+
+<div id="app">
+  <header class="app-header">
+    <button type="button" class="logo" id="appLogo" aria-label="Circularia, volver a la introducción"><svg viewBox="0 0 2576 469" aria-hidden="true"><use href="#lk"/></svg></button>
+    <div id="stepperWrap"></div>
+    <button type="button" id="themeToggle" class="theme-toggle">Modo claro</button>
+  </header>
+  <main class="split">
+    <section id="panelForm" class="panel panel-form" aria-label="Formulario de evaluación"></section>
+    <section id="panelChart" class="panel panel-chart" aria-label="Visualización de impacto"></section>
+  </main>
+</div>
+
+<script>
+/* ============ DATA ============ */
+const BASE = 5;
+const RANGE = 8;
+
+const AXES = [
+  { id:'materiales', label:'Materiales', dim:'env' },
+  { id:'energia', label:'Energía', dim:'env' },
+  { id:'residuos', label:'Residuos', dim:'env' },
+  { id:'costo', label:'Costo', dim:'eco' },
+  { id:'sobreproduccion', label:'Sobreproducción', dim:'eco' },
+  { id:'vidaUtil', label:'Vida útil comercial', dim:'eco' },
+  { id:'condicionesLaborales', label:'Condiciones laborales', dim:'soc' },
+  { id:'cadenaLocal', label:'Cadena local', dim:'soc' },
+  { id:'accesoUso', label:'Acceso y uso', dim:'soc' }
+];
+
+const CATEGORY_OPTIONS = {
+  tipoProducto: [
+    {id:'vestuario', label:'Vestuario'},
+    {id:'accesorio', label:'Accesorio'},
+    {id:'mobiliario', label:'Mobiliario'},
+    {id:'objeto', label:'Objeto'},
+    {id:'packaging', label:'Packaging'},
+    {id:'editorial', label:'Editorial'}
+  ],
+  escala: [
+    {id:'pieza-unica', label:'Pieza única'},
+    {id:'serie-corta', label:'Serie corta'},
+    {id:'serie-media', label:'Serie media'},
+    {id:'industrial', label:'Industrial'}
+  ],
+  mercado: [
+    {id:'local', label:'Local'},
+    {id:'nacional', label:'Nacional'},
+    {id:'regional-latam', label:'Regional LATAM'},
+    {id:'exportacion', label:'Exportación'}
+  ]
+};
+const CATEGORY_GROUPS = Object.keys(CATEGORY_OPTIONS);
+
+const STAGES = [
+  { id:'diseno', label:'Diseño', decisions:[
+    { id:'material', label:'Material principal', options:[
+      {id:'reciclado', label:'Reciclado o reutilizado', impact:{materiales:-2, residuos:-1}},
+      {id:'monovirgen', label:'Monomaterial virgen certificado', impact:{costo:1}},
+      {id:'mezcla', label:'Mezcla no separable', impact:{materiales:2, residuos:2}}
+    ]},
+    { id:'desmontaje', label:'Diseño para desmontaje', options:[
+      {id:'total', label:'Total', impact:{residuos:-2, materiales:-1}},
+      {id:'parcial', label:'Parcial', impact:{residuos:-1}},
+      {id:'ninguno', label:'Ninguno', impact:{residuos:1, materiales:1}}
+    ]},
+    { id:'componentes', label:'Cantidad de componentes y procesos', options:[
+      {id:'minima', label:'Mínima', impact:{energia:-1, costo:-1, residuos:-1}},
+      {id:'media', label:'Media', impact:{}},
+      {id:'alta', label:'Alta', impact:{energia:2, costo:1, residuos:1}}
+    ]},
+    { id:'modular', label:'Diseño modular o actualizable', options:[
+      {id:'si', label:'Sí', impact:{vidaUtil:-2, residuos:-1, accesoUso:-1}},
+      {id:'parcialMod', label:'Parcial', impact:{vidaUtil:-1}},
+      {id:'no', label:'No', impact:{vidaUtil:1, residuos:1}}
+    ]}
+  ]},
+  { id:'produccion', label:'Producción', decisions:[
+    { id:'modeloProduccion', label:'Modelo de producción', options:[
+      {id:'demanda', label:'Bajo demanda', impact:{sobreproduccion:-2, residuos:-1, costo:1}},
+      {id:'preventa', label:'Preventa', impact:{sobreproduccion:-1}},
+      {id:'stock', label:'Stock por temporada', impact:{sobreproduccion:2, residuos:1}}
+    ]},
+    { id:'proveedores', label:'Proveedores', options:[
+      {id:'localesTraz', label:'Locales con trazabilidad', impact:{cadenaLocal:-2, condicionesLaborales:-1, energia:-1}},
+      {id:'nacionales', label:'Nacionales', impact:{cadenaLocal:-1}},
+      {id:'importados', label:'Importados sin trazabilidad', impact:{cadenaLocal:2, condicionesLaborales:1, energia:1}}
+    ]},
+    { id:'energiaProceso', label:'Energía del proceso', options:[
+      {id:'renovable', label:'Renovable', impact:{energia:-2}},
+      {id:'mixta', label:'Mixta', impact:{}},
+      {id:'fosil', label:'Fósil', impact:{energia:2}}
+    ]},
+    { id:'mermas', label:'Gestión de mermas', options:[
+      {id:'reintegradas', label:'Reintegradas al proceso', impact:{residuos:-2, costo:-1}},
+      {id:'subproducto', label:'Vendidas como subproducto', impact:{residuos:-1}},
+      {id:'descartadas', label:'Descartadas', impact:{residuos:2}}
+    ]}
+  ]},
+  { id:'consumo', label:'Consumo', decisions:[
+    { id:'durabilidad', label:'Durabilidad esperada', options:[
+      {id:'larga', label:'Larga', impact:{vidaUtil:-2, residuos:-1}},
+      {id:'mediaDur', label:'Media', impact:{}},
+      {id:'corta', label:'Corta, tendencia de temporada', impact:{vidaUtil:2, sobreproduccion:1, residuos:1}}
+    ]},
+    { id:'reparabilidad', label:'Reparabilidad', options:[
+      {id:'servicio', label:'Servicio de reparación ofrecido', impact:{vidaUtil:-2, accesoUso:-2, residuos:-1}},
+      {id:'repuestos', label:'Repuestos disponibles', impact:{vidaUtil:-1, accesoUso:-1}},
+      {id:'noReparable', label:'No reparable', impact:{vidaUtil:1, residuos:1, accesoUso:1}}
+    ]},
+    { id:'empaque', label:'Empaque y distribución', options:[
+      {id:'retornable', label:'Sin empaque o retornable', impact:{residuos:-2, materiales:-1, costo:-1}},
+      {id:'reciclable', label:'Reciclable', impact:{residuos:-1}},
+      {id:'unUso', label:'Plástico de un uso', impact:{residuos:2, materiales:1}}
+    ]}
+  ]},
+  { id:'posconsumo', label:'Posconsumo', decisions:[
+    { id:'retorno', label:'Programa de retorno', options:[
+      {id:'takeback', label:'Take-back activo', impact:{residuos:-2, cadenaLocal:-1, accesoUso:-1}},
+      {id:'puntoRecepcion', label:'Punto de recepción', impact:{residuos:-1}},
+      {id:'ningunoRet', label:'Ninguno', impact:{residuos:1}}
+    ]},
+    { id:'inventario', label:'Destino del inventario no vendido', options:[
+      {id:'reventaDonacion', label:'Reventa o donación', impact:{sobreproduccion:-2, costo:-1}},
+      {id:'outlet', label:'Outlet', impact:{sobreproduccion:-1}},
+      {id:'destruccion', label:'Destrucción', impact:{sobreproduccion:2, residuos:1}}
+    ]},
+    { id:'reciclabilidad', label:'Reciclabilidad al fin de vida', options:[
+      {id:'totalRec', label:'Total', impact:{residuos:-2, materiales:-1}},
+      {id:'parcialRec', label:'Parcial', impact:{residuos:-1}},
+      {id:'nula', label:'Nula', impact:{residuos:2, materiales:1}}
+    ]}
+  ]}
+];
+
+const STEP_SHORT = ['Ficha','Diseño','Producción','Consumo','Posconsumo','Resultados'];
+const STEP_LABELS = ['Ficha del proyecto','Etapa de Diseño','Etapa de Producción','Etapa de Consumo','Etapa de Posconsumo','Resultados y reporte'];
+
+/* ============ STATE ============ */
+function createInitialState(){
+  return {
+    ficha:{ nombre:'', equipo:'', categorias:{}, hashtags:[] },
+    selections:{},
+    activeStep:0,
+    view:'global',
+    theme:'dark',
+    ui:{ fichaError:null, confirmingReset:false }
+  };
+}
+let state = createInitialState();
+let charts = { main:null, resultRadar:null, bars:{} };
+
+/* ============ SCORING ============ */
+function clamp(v,min,max){ return Math.max(min, Math.min(max, v)); }
+
+function findOption(decisionId, optionId){
+  for(const stage of STAGES){
+    const decision = stage.decisions.find(d=>d.id===decisionId);
+    if(decision) return decision.options.find(o=>o.id===optionId) || null;
+  }
+  return null;
+}
+
+function computeAxisValues(s){
+  const raw = AXES.map(()=>0);
+  Object.entries(s.selections).forEach(([decisionId, optionId])=>{
+    const option = findOption(decisionId, optionId);
+    if(!option) return;
+    AXES.forEach((axis,i)=>{
+      const v = option.impact[axis.id];
+      if(v) raw[i]+=v;
+    });
+  });
+  return raw.map(v=>clamp(BASE+v, 0, BASE+RANGE));
+}
+
+function computeStageDelta(s, stageId){
+  const stage = STAGES.find(st=>st.id===stageId);
+  const raw = AXES.map(()=>0);
+  if(!stage) return raw;
+  stage.decisions.forEach(decision=>{
+    const optionId = s.selections[decision.id];
+    if(!optionId) return;
+    const option = decision.options.find(o=>o.id===optionId);
+    if(!option) return;
+    AXES.forEach((axis,i)=>{
+      const v = option.impact[axis.id];
+      if(v) raw[i]+=v;
+    });
+  });
+  return raw;
+}
+
+function computeDimensionDelta(values){
+  const groups={env:[],eco:[],soc:[]};
+  AXES.forEach((axis,i)=>groups[axis.dim].push(values[i]-BASE));
+  const avg=(arr)=>arr.reduce((a,b)=>a+b,0)/arr.length;
+  return { env:avg(groups.env), eco:avg(groups.eco), soc:avg(groups.soc) };
+}
+
+function computeCriticalPoints(){
+  const items=[];
+  STAGES.forEach(stage=>{
+    stage.decisions.forEach(decision=>{
+      const optId = state.selections[decision.id];
+      if(!optId) return;
+      const option = decision.options.find(o=>o.id===optId);
+      const score = Object.values(option.impact||{}).reduce((a,b)=>a+b,0);
+      if(score>0) items.push({ stageLabel: stage.label, decisionLabel: decision.label, optionLabel: option.label, score });
+    });
+  });
+  items.sort((a,b)=>b.score-a.score);
+  return items.slice(0,3);
+}
+
+/* ============ HELPERS ============ */
+/* número con signo, un decimal y coma: +0,7 / −1,3 / 0 */
+function fmtDelta(v){
+  const x = Math.round(v*10)/10;
+  return (x>0?'+':(x<0?'−':''))+String(Math.abs(x)).replace('.',',');
+}
+
+function escapeHtml(str){
+  return String(str==null?'':str).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+const escapeAttr = escapeHtml;
+
+function axisLabel(id){
+  const axis = AXES.find(a=>a.id===id);
+  return axis ? axis.label : id;
+}
+
+function fichaValid(){
+  const f = state.ficha;
+  return !!(f.nombre && f.nombre.trim() && f.categorias.tipoProducto && f.categorias.escala && f.categorias.mercado);
+}
+
+function stageDecisionsComplete(stage){
+  return stage.decisions.every(d=>state.selections[d.id]);
+}
+
+function stepComplete(index){
+  if(index===0) return fichaValid();
+  if(index>=1 && index<=4) return stageDecisionsComplete(STAGES[index-1]);
+  return false;
+}
+
+function decisionFeedback(option){
+  if(!option) return '';
+  const entries = Object.entries(option.impact||{});
+  if(entries.length===0) return 'Sin variación en los ejes.';
+  const contrae = entries.filter(([,v])=>v<0).map(([k,v])=>axisLabel(k)+' ('+fmtDelta(v)+')');
+  const expande = entries.filter(([,v])=>v>0).map(([k,v])=>axisLabel(k)+' ('+fmtDelta(v)+')');
+  const parts=[];
+  if(contrae.length) parts.push('Contrae: '+contrae.join(', '));
+  if(expande.length) parts.push('Expande: '+expande.join(', '));
+  return parts.join('. ');
+}
+
+/* ============ CHARTS ============ */
+/* mode 'paper' = reporte impreso, siempre sobre blanco */
+function chartColors(mode){
+  const night = mode!=='paper' && state.theme==='dark';
+  const ink = night ? '255,255,255' : '0,0,0';
+  return {
+    ink: 'rgb('+ink+')',
+    gridFaint: 'rgba('+ink+',0.13)',
+    gridStrong: 'rgba('+ink+',0.6)',
+    fill: 'rgba('+ink+',0.12)',
+    muted: night ? '#8C8C8C' : '#5C5C5C',
+    surface: night ? '#000000' : '#ffffff'
+  };
+}
+const CHART_FONT = "'Bai Jamjuree','Helvetica Neue',Arial,sans-serif";
+/* mismos valores que identidad/tokens.css: la versión clara es la validada sobre blanco */
+function dimColors(mode){
+  return mode!=='paper' && state.theme==='dark'
+    ? { env:'#0AA3C2', eco:'#B58E00', soc:'#8F6BF2' }
+    : { env:'#0089A6', eco:'#A67F00', soc:'#7A52E0' };
+}
+
+function createRadarChart(canvas, mode){
+  const values = computeAxisValues(state);
+  const colors = chartColors(mode);
+  const dims = dimColors(mode);
+  const pointColors = AXES.map(a=>dims[a.dim]);
+  return new Chart(canvas.getContext('2d'), {
+    type:'radar',
+    data:{
+      labels: AXES.map(a=>a.label),
+      datasets:[
+        { label:'Línea base', data: AXES.map(()=>BASE), borderColor: colors.gridStrong, borderDash:[4,4], borderWidth:1.5, pointRadius:0, fill:false, order:2 },
+        { label:'Proyecto', data: values, borderColor: colors.ink, borderWidth:2, backgroundColor: colors.fill, pointBackgroundColor: pointColors, pointBorderColor: colors.surface, pointBorderWidth:2, pointRadius:6, fill:true, order:1 }
+      ]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      animation:{ duration:400, easing:'easeOutQuart' },
+      scales:{ r:{
+        min:0, max:BASE+RANGE,
+        ticks:{ stepSize:1, display:false, backdropColor:'transparent' },
+        grid:{ circular:false, color:(ctx)=> ctx.tick && ctx.tick.value===BASE ? colors.gridStrong : colors.gridFaint },
+        angleLines:{ display:true, color: colors.gridFaint },
+        pointLabels:{ color: colors.ink, font:{ family:CHART_FONT, size:14, weight:'400' } }
+      }},
+      plugins:{ legend:{ display:false }, tooltip:{ enabled:true } }
+    }
+  });
+}
+
+
+/* ===== Araña de impacto (SVG, en píxeles reales del contenedor) ===== */
+let techRadarPrev = null;
+function createTechRadar(container){
+  const W = Math.max(280, container.clientWidth), H = Math.max(320, container.clientHeight);
+  const compact = W<520;
+  const CX=W/2, CY=H/2, MAXV=BASE+RANGE;
+  const R = Math.min(W/2-(compact?92:150), H/2-52);
+  const n = AXES.length;
+  const ang = i => -Math.PI/2 + i*2*Math.PI/n;
+  const rad = v => (v/MAXV)*R;
+  const xy = (i,r) => [CX+r*Math.cos(ang(i)), CY+r*Math.sin(ang(i))];
+  const ptsOf = vals => vals.map((v,i)=>xy(i,rad(v)).map(c=>c.toFixed(1)).join(',')).join(' ');
+  const target = computeAxisValues(state);
+  const from = techRadarPrev && techRadarPrev.length===n ? techRadarPrev.slice() : AXES.map(()=>BASE);
+
+  let svg = '';
+  for(let v=2; v<=MAXV; v+=2) svg += '<polygon points="'+ptsOf(AXES.map(()=>v))+'" fill="none" stroke="var(--line)"/>';
+  svg += '<polygon points="'+ptsOf(AXES.map(()=>MAXV))+'" fill="none" stroke="var(--line)"/>';
+  AXES.forEach((a,i)=>{ const p=xy(i,R); svg+='<line x1="'+CX+'" y1="'+CY+'" x2="'+p[0].toFixed(1)+'" y2="'+p[1].toFixed(1)+'" stroke="var(--line)"/>'; });
+  svg += '<polygon points="'+ptsOf(AXES.map(()=>BASE))+'" fill="none" stroke="var(--control)" stroke-width="1.5" stroke-dasharray="4 4"/>';
+  svg += '<polygon id="trPoly" points="'+ptsOf(from)+'" fill="var(--text)" fill-opacity=".12" stroke="var(--text)" stroke-width="2" stroke-linejoin="round"/>';
+  AXES.forEach((a,i)=>{
+    const p=xy(i,rad(from[i]));
+    svg += '<circle id="trNode'+i+'" cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="7" fill="var(--'+a.dim+')" stroke="var(--bg)" stroke-width="2"><title>'+escapeHtml(a.label)+': '+target[i]+' (base '+BASE+')</title></circle>';
+  });
+  AXES.forEach((a,i)=>{
+    const c=Math.cos(ang(i)), sn=Math.sin(ang(i)), d=target[i]-BASE;
+    const words=a.label.split(' ');
+    const lines = compact && words.length>1 && Math.abs(c)>.25 ? [words[0], words.slice(1).join(' ')] : [a.label];
+    const x=CX+(R+16)*c, anchor = Math.abs(c)<0.25 ? 'middle' : (c>0?'start':'end');
+    /* siempre se reserva la línea de la variación, para que la etiqueta no salte */
+    const y=CY+(R+16)*sn + (sn<-.5 ? -18-(lines.length-1)*17 : (sn>.5 ? 10 : -2));
+    lines.forEach((t,k)=>{ svg += '<text x="'+x.toFixed(1)+'" y="'+(y+k*17).toFixed(1)+'" text-anchor="'+anchor+'">'+escapeHtml(t)+'</text>'; });
+    if(d!==0) svg += '<text class="tr-delta '+(d>0?'up':'down')+'" x="'+x.toFixed(1)+'" y="'+(y+lines.length*17+1).toFixed(1)+'" text-anchor="'+anchor+'">'+(d>0?'▲ ':'▼ ')+fmtDelta(d)+'</text>';
+  });
+
+  container.innerHTML = '<div class="tech-radar"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Araña de impacto: '+AXES.map((a,i)=>a.label+' '+target[i]).join(', ')+'">'+svg+'</svg></div>';
+
+  const poly = container.querySelector('#trPoly');
+  const nodes = AXES.map((a,i)=>container.querySelector('#trNode'+i));
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const dur = reduce ? 0 : 650;
+  let raf=null, t0=null, alive=true;
+  const ease = t => 1-Math.pow(1-t,3);
+  const cur = from.slice();
+  function step(ts){
+    if(!alive) return;
+    if(t0===null) t0=ts;
+    const k = dur? Math.min(1,(ts-t0)/dur) : 1, e=ease(k);
+    for(let i=0;i<n;i++) cur[i] = from[i]+(target[i]-from[i])*e;
+    poly.setAttribute('points', ptsOf(cur));
+    cur.forEach((v,i)=>{ const p=xy(i,rad(v)); nodes[i].setAttribute('cx',p[0].toFixed(1)); nodes[i].setAttribute('cy',p[1].toFixed(1)); });
+    if(k<1) raf=requestAnimationFrame(step); else techRadarPrev = target.slice();
+  }
+  raf=requestAnimationFrame(step);
+
+  return { destroy(){ alive=false; if(raf) cancelAnimationFrame(raf); techRadarPrev = target.slice(); } };
+}
+
+/* Imágenes estáticas (Chart.js fuera de pantalla, tinta negra sobre papel) para el reporte PDF */
+function offscreenChartImage(build, w, h){
+  const holder = document.createElement('div');
+  holder.style.cssText = 'position:fixed;left:-9999px;top:0;width:'+w+'px;height:'+h+'px;background:#fff;';
+  const canvas = document.createElement('canvas');
+  holder.appendChild(canvas);
+  document.body.appendChild(holder);
+  let src = '';
+  try{
+    const chart = build(canvas);
+    chart.stop(); chart.update('none');
+    src = chart.toBase64Image();
+    chart.destroy();
+  } finally { holder.remove(); }
+  return src;
+}
+function radarImageForReport(){ return offscreenChartImage(c=>createRadarChart(c,'paper'), 640, 520); }
+function barImageForReport(stageId){ return offscreenChartImage(c=>createZoomChart(c,stageId,'paper'), 520, 260); }
+
+function createZoomChart(canvas, stageId, mode){
+  const deltas = computeStageDelta(state, stageId);
+  const colors = chartColors(mode);
+  const dims = dimColors(mode);
+  const barColors = AXES.map(a=>dims[a.dim]);
+  return new Chart(canvas.getContext('2d'), {
+    type:'bar',
+    data:{ labels: AXES.map(a=>a.label), datasets:[{ label:'Variación', data: deltas, backgroundColor: barColors, maxBarThickness:14 }] },
+    options:{
+      indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      animation:{ duration:400, easing:'easeOutQuart' },
+      scales:{
+        x:{ min:-8, max:8, ticks:{ color: colors.muted, stepSize:4, font:{ family:CHART_FONT, size:13 }, callback:v=>fmtDelta(v) }, grid:{ color:(ctx)=> ctx.tick && ctx.tick.value===0 ? colors.gridStrong : colors.gridFaint } },
+        y:{ ticks:{ color: colors.ink, autoSkip:false, font:{ family:CHART_FONT, size:13 } }, grid:{ display:false } }
+      },
+      plugins:{ legend:{ display:false }, tooltip:{ callbacks:{ label:c=>'Variación '+fmtDelta(c.raw) } } }
+    }
+  });
+}
+
+function destroyCharts(){
+  if(charts.main){ charts.main.destroy(); charts.main=null; }
+  if(charts.resultRadar){ charts.resultRadar.destroy(); charts.resultRadar=null; }
+  Object.keys(charts.bars).forEach(k=>{ if(charts.bars[k]){ charts.bars[k].destroy(); } });
+  charts.bars = {};
+}
+
+/* ============ RENDER ============ */
+function chipGroupHTML(groupId, options, selectedId, ariaLabel){
+  return '<div class="chip-group" role="radiogroup" aria-label="'+escapeAttr(ariaLabel)+'" data-group="'+groupId+'">'
+    + options.map((opt,i)=>{
+        const checked = opt.id===selectedId;
+        const tabIdx = checked ? 0 : (selectedId ? -1 : (i===0 ? 0 : -1));
+        return '<button type="button" class="chip'+(checked?' is-selected':'')+'" role="radio" aria-checked="'+checked+'" tabindex="'+tabIdx+'" data-group="'+groupId+'" data-value="'+opt.id+'">'+escapeHtml(opt.label)+'</button>';
+      }).join('')
+    + '</div>';
+}
+
+function stepperHTML(){
+  return '<ol class="stepper" role="tablist" aria-label="Pasos de la evaluación">'
+    + STEP_LABELS.map((label,i)=>{
+        const complete = stepComplete(i);
+        const active = state.activeStep===i;
+        const status = active ? 'current' : (complete ? 'complete' : 'pending');
+        const statusText = status==='complete' ? 'completo' : (status==='current' ? 'en curso' : 'pendiente');
+        return '<li><button type="button" class="step step--'+status+'" data-step="'+i+'" role="tab" aria-selected="'+active+'" aria-label="Paso '+(i+1)+': '+escapeAttr(label)+' ('+statusText+')">'
+          + (complete?'<svg class="step-check" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11l6 6L19 5" fill="none" stroke="currentColor" stroke-width="3"/></svg>':'')
+          + '<span class="step-label">'+STEP_SHORT[i]+'</span>'
+          + '</button></li>';
+      }).join('')
+    + '</ol>';
+}
+
+function renderHeader(){
+  const wrap = document.getElementById('stepperWrap');
+  wrap.innerHTML = stepperHTML();
+  const cur = wrap.querySelector('.step--current');
+  wrap.scrollLeft += cur.getBoundingClientRect().left - wrap.getBoundingClientRect().left - 40;
+  const toggle = document.getElementById('themeToggle');
+  toggle.textContent = state.theme==='dark' ? 'Modo claro' : 'Modo oscuro';
+}
+
+function dimensionIndicatorsHTML(values){
+  const delta = computeDimensionDelta(values);
+  const dims=[['env','Ambiental'],['eco','Económica'],['soc','Social']];
+  return '<div class="dim-indicators" aria-live="polite">'
+    + dims.map(([key,label])=>{
+        const v = delta[key];
+        const st = v<-0.05 ? 'contrae' : (v>0.05 ? 'expande' : 'neutro');
+        const cls = st==='expande' ? ' up' : (st==='contrae' ? ' down' : '');
+        const mark = st==='expande' ? '▲ ' : (st==='contrae' ? '▼ ' : '');
+        return '<div class="dim-indicator dim-indicator--'+key+'">'
+          + '<span class="dim-indicator-label">'+label+'</span>'
+          + '<span class="dim-indicator-value">'+fmtDelta(v)+'</span>'
+          + '<span class="dim-indicator-state'+cls+'">'+mark+st+'</span>'
+          + '</div>';
+      }).join('')
+    + '</div>';
+}
+
+function selectFieldHTML(group,label,required){
+  const sel = state.ficha.categorias[group];
+  return '<div class="field"><label for="sel-'+group+'">'+label+(required?'&nbsp;<span class="req">*</span>':'')+'</label>'
+    + '<div class="select-wrap"><select id="sel-'+group+'" data-group="'+group+'" class="'+(sel?'':'is-empty')+'">'
+    + '<option value=""'+(sel?'':' selected')+' disabled>Selecciona…</option>'
+    + CATEGORY_OPTIONS[group].map(o=>'<option value="'+o.id+'"'+(o.id===sel?' selected':'')+'>'+escapeHtml(o.label)+'</option>').join('')
+    + '</select></div></div>';
+}
+
+function formFichaHTML(){
+  const f = state.ficha;
+  return '<h2 class="form-title">Ficha del proyecto</h2><p class="form-lead">Define el contexto antes de tomar decisiones.</p>'
+    + '<div class="field"><label for="inputNombre">Nombre del proyecto&nbsp;<span class="req">*</span></label>'
+    + '<input type="text" id="inputNombre" value="'+escapeAttr(f.nombre)+'" placeholder="Ej. Abrigo modular Q3"></div>'
+    + '<div class="field"><label for="inputEquipo">Equipo / marca</label>'
+    + '<input type="text" id="inputEquipo" value="'+escapeAttr(f.equipo)+'" placeholder="Ej. Estudio Nación"></div>'
+    + '<div class="selects-grid">'
+    + selectFieldHTML('tipoProducto','Tipo de producto',true)
+    + selectFieldHTML('escala','Escala de producción',true)
+    + selectFieldHTML('mercado','Mercado',true)
+    + '</div>'
+    + '<div class="field"><span class="field-label">Palabras clave</span>'
+    + '<div class="hashtag-box" id="hashtagBox">'
+    + f.hashtags.map(tag=>'<span class="hashtag-chip">#'+escapeHtml(tag)+'<button type="button" class="hashtag-remove" data-tag="'+escapeAttr(tag)+'" aria-label="Quitar #'+escapeHtml(tag)+'">×</button></span>').join('')
+    + '<input type="text" id="hashtagInput" placeholder="'+(f.hashtags.length>=8?'Máximo alcanzado':'Escribe y presiona espacio')+'" '+(f.hashtags.length>=8?'disabled':'')+'>'
+    + '</div></div>'
+    + (state.ui.fichaError ? '<p class="form-error" role="alert">'+escapeHtml(state.ui.fichaError)+'</p>' : '');
+}
+
+function uiOpen(){ if(!state.ui.open) state.ui.open={}; return state.ui.open; }
+function firstUnanswered(stage){ return stage.decisions.find(d=>!state.selections[d.id]) || null; }
+function isDecisionOpen(stage, decision){
+  const o = uiOpen()[decision.id];
+  if(o!==undefined) return o;
+  const fu = firstUnanswered(stage);
+  return !!fu && fu.id===decision.id;
+}
+
+function formStageHTML(stage){
+  const total = stage.decisions.length;
+  const done = stage.decisions.filter(d=>state.selections[d.id]).length;
+  return '<h2 class="form-title">'+escapeHtml(stage.label)+'</h2>'
+    + '<div class="stage-meter"><span>'+done+' de '+total+' decisiones</span><div class="stage-meter-bar"><span style="transform:scaleX('+(done/total)+')"></span></div></div>'
+    + '<div class="decisions">'
+    + stage.decisions.map(decision=>{
+        const selectedId = state.selections[decision.id];
+        const option = decision.options.find(o=>o.id===selectedId);
+        const open = isDecisionOpen(stage, decision);
+        return '<section class="acc'+(open?' is-open':'')+(selectedId?' is-done':'')+'">'
+          + '<h3 class="acc-title"><button type="button" class="acc-head" id="acc-head-'+decision.id+'" data-acc="'+decision.id+'" aria-expanded="'+open+'" aria-controls="acc-body-'+decision.id+'">'
+          + '<span class="acc-name">'+escapeHtml(decision.label)+'</span>'
+          + '<span class="acc-val">'+(option?escapeHtml(option.label):'Sin definir')+'</span><span class="acc-chev" aria-hidden="true"></span></button></h3>'
+          + '<div class="acc-body" id="acc-body-'+decision.id+'" role="region" aria-labelledby="acc-head-'+decision.id+'"><div class="acc-inner">'
+          + chipGroupHTML(decision.id, decision.options, selectedId, decision.label)
+          + '<p class="decision-feedback" id="feedback-'+decision.id+'" aria-live="polite">'+(selectedId?decisionFeedback(option):'')+'</p>'
+          + '</div></div></section>';
+      }).join('')
+    + '</div>';
+}
+
+function crumbsHTML(){
+  const step = state.activeStep;
+  const proj = (state.ficha.nombre||'').trim();
+  const here = STEP_LABELS[step];
+  const items = [
+    '<li><button type="button" class="crumb" data-home="1">Inicio</button></li>',
+    '<li><button type="button" class="crumb" data-step="0">'+escapeHtml(proj||'Proyecto sin nombre')+'</button></li>'
+  ];
+  if(step>0) items.push('<li aria-current="step"><span class="crumb">'+escapeHtml(here)+'</span></li>');
+  else items[1] = '<li aria-current="step"><span class="crumb">'+escapeHtml(proj||'Proyecto sin nombre')+'</span></li>';
+  return '<nav class="crumbs" aria-label="Miga de pan"><div class="crumbs-row"><ol>'+items.join('')+'</ol>'
+    + '<span class="crumbs-count">Paso '+(step+1)+' de 6</span></div></nav>';
+}
+
+function formResultsHTML(){
+  const critical = computeCriticalPoints();
+  return '<h2 class="form-title">Resultados y reporte</h2>'
+    + '<p class="form-lead">'+escapeHtml(state.ficha.nombre||'Proyecto sin nombre')+'. Evaluación de ciclo de vida.</p>'
+    + '<section class="results-block"><h3>Puntos críticos</h3>'
+    + (critical.length
+        ? '<ol class="critical-list">'+critical.map(c=>'<li><span class="critical-stage">'+escapeHtml(c.stageLabel)+'</span><span>'+escapeHtml(c.decisionLabel)+': '+escapeHtml(c.optionLabel)+'</span><span class="critical-score">▲ '+fmtDelta(c.score)+'</span></li>').join('')+'</ol>'
+        : '<p class="empty-note">No hay decisiones que expandan el polígono. Buen trabajo.</p>')
+    + '</section>'
+    + '<section class="results-actions">'
+    + '<button type="button" id="btnReport" class="btn btn--primary">Generar reporte PDF</button>'
+    + '<div class="io-row"><button type="button" id="btnExport" class="btn">Exportar JSON</button>'
+    + '<button type="button" id="btnImport" class="btn">Importar JSON</button>'
+    + '<input type="file" id="fileImport" accept="application/json" hidden></div>'
+    + (state.ui.confirmingReset
+        ? '<div class="reset-confirm"><p>¿Seguro que quieres reiniciar? Se perderá todo el progreso.</p><div><button type="button" id="btnResetConfirm" class="btn btn--danger">Sí, reiniciar</button><button type="button" id="btnResetCancel" class="btn">Cancelar</button></div></div>'
+        : '<button type="button" id="btnReset" class="btn btn--danger">Reiniciar</button>')
+    + '</section>';
+}
+
+function navButtonsHTML(){
+  const isFirst = state.activeStep===0;
+  const isLast = state.activeStep>=5;
+  const dl = computeDimensionDelta(computeAxisValues(state));
+  const fm = fmtDelta;
+  return '<div class="form-nav">'
+    + (!isFirst ? '<button type="button" id="btnPrev" class="btn">Anterior</button>' : '<span></span>')
+    + '<div class="nav-delta" aria-hidden="true"><span class="a"><i></i>A '+fm(dl.env)+'</span><span class="e"><i></i>E '+fm(dl.eco)+'</span><span class="s"><i></i>S '+fm(dl.soc)+'</span></div>'
+    + (!isLast ? '<button type="button" id="btnNext" class="btn btn--primary">Siguiente</button>' : '')
+    + '</div>';
+}
+
+function renderForm(){
+  const panel = document.getElementById('panelForm');
+  let inner;
+  if(state.activeStep===0) inner = formFichaHTML();
+  else if(state.activeStep>=1 && state.activeStep<=4) inner = formStageHTML(STAGES[state.activeStep-1]);
+  else inner = formResultsHTML();
+  const old = panel.querySelector('.form-scroll');
+  const sameStep = panel.dataset.step===String(state.activeStep);
+  const top = old && sameStep ? old.scrollTop : 0;
+  panel.innerHTML = crumbsHTML() + '<div class="form-scroll">'+inner+'</div>' + (state.activeStep<=4 ? navButtonsHTML() : '');
+  panel.querySelector('.form-scroll').scrollTop = top;
+  if(!sameStep && panel.dataset.step!==undefined) window.scrollTo(0,0);
+  panel.dataset.step = state.activeStep;
+}
+
+function chartPanelStageHTML(stage){
+  return '<div class="chart-toolbar"><div class="segmented" role="tablist" aria-label="Vista del gráfico">'
+    + '<button type="button" class="seg-btn'+(state.view==='global'?' is-active':'')+'" role="tab" aria-selected="'+(state.view==='global')+'" data-view="global">Araña global</button>'
+    + '<button type="button" class="seg-btn'+(state.view==='zoom'?' is-active':'')+'" role="tab" aria-selected="'+(state.view==='zoom')+'" data-view="zoom">Zoom de etapa</button>'
+    + '</div></div>'
+    + (state.view==='global'
+        ? '<div class="chart-canvas-wrap" id="mainChart"></div>'
+        : '<div class="chart-canvas-wrap"><canvas id="mainChart" role="img" aria-label="Gráfico de zoom de la etapa '+stage.label+'"></canvas></div>')
+    + dimensionIndicatorsHTML(computeAxisValues(state));
+}
+
+function chartPanelResultsHTML(){
+  const values = computeAxisValues(state);
+  return '<h2 class="panel-title">Araña global</h2>'
+    + '<div class="chart-canvas-wrap chart-canvas-wrap--lg" id="resultRadar"></div>'
+    + dimensionIndicatorsHTML(values)
+    + '<h3 class="panel-subtitle">Variación por etapa</h3>'
+    + '<div class="stage-grid">'
+    + STAGES.map(st=>'<div class="stage-grid-item"><h4>'+escapeHtml(st.label)+'</h4><div class="chart-canvas-wrap chart-canvas-wrap--sm"><canvas id="bar-'+st.id+'" role="img" aria-label="Barras de variación de la etapa '+escapeHtml(st.label)+'"></canvas></div></div>').join('')
+    + '</div>';
+}
+
+function renderChartPanel(){
+  destroyCharts();
+  const panel = document.getElementById('panelChart');
+  if(state.activeStep===0){
+    panel.innerHTML = '<div class="chart-toolbar"><span class="chart-hint">Araña global. Todos los ejes parten en la línea base.</span></div>'
+      + '<div class="chart-canvas-wrap" id="mainChart"></div>'
+      + dimensionIndicatorsHTML(computeAxisValues(state));
+    charts.main = createTechRadar(document.getElementById('mainChart'));
+    return;
+  }
+  if(state.activeStep>=1 && state.activeStep<=4){
+    const stage = STAGES[state.activeStep-1];
+    panel.innerHTML = chartPanelStageHTML(stage);
+    const canvas = document.getElementById('mainChart');
+    charts.main = state.view==='global' ? createTechRadar(canvas) : createZoomChart(canvas, stage.id);
+    return;
+  }
+  panel.innerHTML = chartPanelResultsHTML();
+  charts.resultRadar = createTechRadar(document.getElementById('resultRadar'));
+  STAGES.forEach(st=>{ charts.bars[st.id] = createZoomChart(document.getElementById('bar-'+st.id), st.id); });
+}
+
+let lastWidth = window.innerWidth;
+window.addEventListener('resize', ()=>{
+  if(window.innerWidth===lastWidth) return;
+  lastWidth = window.innerWidth;
+  renderChartPanel();
+});
+
+function render(){
+  renderHeader();
+  renderForm();
+  renderChartPanel();
+}
+
+/* ============ EVENTS ============ */
+function normalizeTag(raw){
+  return raw.toLowerCase().replace(/#/g,'').replace(/\s+/g,'');
+}
+
+function commitHashtag(raw){
+  const tag = normalizeTag(raw);
+  if(!tag) return;
+  if(state.ficha.hashtags.length>=8) return;
+  if(state.ficha.hashtags.includes(tag)) return;
+  state.ficha.hashtags.push(tag);
+  render();
+  const input=document.getElementById('hashtagInput');
+  if(input) input.focus();
+}
+
+function removeLastHashtag(){
+  if(state.ficha.hashtags.length===0) return;
+  state.ficha.hashtags.pop();
+  render();
+  const input=document.getElementById('hashtagInput');
+  if(input) input.focus();
+}
+
+function handleRemoveHashtag(tag){
+  state.ficha.hashtags = state.ficha.hashtags.filter(t=>t!==tag);
+  render();
+  const input=document.getElementById('hashtagInput');
+  if(input) input.focus();
+}
+
+function handleChipSelect(chipEl, keepOpen){
+  const group = chipEl.dataset.group;
+  const value = chipEl.dataset.value;
+  if(CATEGORY_GROUPS.includes(group)) state.ficha.categorias[group]=value;
+  else {
+    state.selections[group]=value;
+    if(!keepOpen){
+      const stage = STAGES.find(st=>st.decisions.some(d=>d.id===group));
+      uiOpen()[group]=false;
+      const next = stage && firstUnanswered(stage);
+      if(next) uiOpen()[next.id]=true;
+      else uiOpen()[group]=true;
+    }
+  }
+  render();
+  const newChip = document.querySelector('.chip[data-group="'+CSS.escape(group)+'"][data-value="'+CSS.escape(value)+'"]');
+  const head = document.getElementById('acc-head-'+group);
+  if(newChip && (!head || head.getAttribute('aria-expanded')==='true')) newChip.focus();
+  else if(head) head.focus();
+}
+
+function handleAccToggle(id){
+  const stage = STAGES.find(st=>st.decisions.some(d=>d.id===id));
+  if(!stage) return;
+  const dec = stage.decisions.find(d=>d.id===id);
+  uiOpen()[id] = !isDecisionOpen(stage, dec);
+  render();
+  const h = document.getElementById('acc-head-'+id);
+  if(h) h.focus();
+}
+
+function handleFichaSelect(group, value){
+  state.ficha.categorias[group]=value;
+  if(state.ui.fichaError && fichaValid()) state.ui.fichaError=null;
+  render();
+  const el = document.getElementById('sel-'+group);
+  if(el) el.focus();
+}
+
+function handleStepClick(index){
+  if(index===state.activeStep) return;
+  if(state.activeStep===0 && index!==0 && !fichaValid()){
+    state.ui.fichaError='Completa el nombre y una opción por categoría antes de continuar.';
+    render();
+    return;
+  }
+  state.ui.fichaError=null;
+  state.activeStep=index;
+  state.view='global';
+  render();
+}
+
+function handleNext(){ handleStepClick(Math.min(5, state.activeStep+1)); }
+function handlePrev(){
+  state.activeStep = Math.max(0, state.activeStep-1);
+  state.view='global';
+  render();
+}
+
+function handleViewChange(view){ state.view=view; render(); }
+
+function handleThemeToggle(){
+  state.theme = state.theme==='dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', state.theme);
+  renderHeader();
+  document.getElementById('themeToggle').focus();
+  renderChartPanel();
+}
+
+function handleExport(){
+  const data = { ficha: state.ficha, selections: state.selections, activeStep: state.activeStep, view: state.view, theme: state.theme };
+  const blob = new Blob([JSON.stringify(data,null,2)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href=url;
+  const safeName = (state.ficha.nombre||'circularia').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'') || 'circularia';
+  a.download = safeName+'.json';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+function handleImportFile(file){
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = ()=>{
+    try{
+      const data = JSON.parse(reader.result);
+      state.ficha = Object.assign({nombre:'',equipo:'',categorias:{},hashtags:[]}, data.ficha);
+      state.selections = data.selections || {};
+      state.activeStep = typeof data.activeStep==='number' ? data.activeStep : 0;
+      state.view = data.view==='zoom' ? 'zoom' : 'global';
+      if(data.theme==='dark' || data.theme==='light'){
+        state.theme = data.theme;
+        document.documentElement.setAttribute('data-theme', state.theme);
+      }
+      state.ui.fichaError=null;
+      render();
+    }catch(err){
+      state.activeStep=0;
+      state.ui.fichaError='El archivo no es un JSON válido de Circularia.';
+      render();
+    }
+  };
+  reader.readAsText(file);
+}
+
+function handleResetRequest(){ state.ui.confirmingReset=true; render(); }
+function handleResetCancel(){ state.ui.confirmingReset=false; render(); }
+function handleResetConfirm(){
+  const theme = state.theme;
+  state = createInitialState();
+  techRadarPrev = null;
+  state.theme = theme;
+  document.documentElement.setAttribute('data-theme', state.theme);
+  render();
+}
+
+function bindEvents(){
+  const appEl = document.getElementById('app');
+
+  appEl.addEventListener('click', (e)=>{
+    const chip = e.target.closest('.chip[role="radio"]');
+    if(chip){ handleChipSelect(chip); return; }
+    const acc = e.target.closest('.acc-head[data-acc]');
+    if(acc){ handleAccToggle(acc.dataset.acc); return; }
+    if(e.target.closest('.crumb[data-home]')){ const lg=document.getElementById('appLogo'); if(lg) lg.click(); return; }
+    const step = e.target.closest('.step[data-step], .crumb[data-step]');
+    if(step){ handleStepClick(Number(step.dataset.step)); return; }
+    const seg = e.target.closest('.seg-btn[data-view]');
+    if(seg){ handleViewChange(seg.dataset.view); return; }
+    if(e.target.closest('#btnNext')){ handleNext(); return; }
+    if(e.target.closest('#btnPrev')){ handlePrev(); return; }
+    const removeTag = e.target.closest('.hashtag-remove');
+    if(removeTag){ handleRemoveHashtag(removeTag.dataset.tag); return; }
+    if(e.target.closest('#btnExport')){ handleExport(); return; }
+    if(e.target.closest('#btnImport')){ document.getElementById('fileImport').click(); return; }
+    if(e.target.closest('#btnReset')){ handleResetRequest(); return; }
+    if(e.target.closest('#btnResetConfirm')){ handleResetConfirm(); return; }
+    if(e.target.closest('#btnResetCancel')){ handleResetCancel(); return; }
+    if(e.target.closest('#btnReport')){ handleGenerateReport(); return; }
+    if(e.target.closest('#themeToggle')){ handleThemeToggle(); return; }
+  });
+
+  appEl.addEventListener('keydown', (e)=>{
+    if(e.target && e.target.id==='hashtagInput'){
+      if(e.key==='Enter' || e.key===',' || e.key===' '){
+        e.preventDefault();
+        commitHashtag(e.target.value);
+        e.target.value='';
+      } else if(e.key==='Backspace' && e.target.value===''){
+        removeLastHashtag();
+      }
+      return;
+    }
+    const chip = e.target.closest ? e.target.closest('.chip[role="radio"]') : null;
+    if(chip && ['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)){
+      e.preventDefault();
+      const group = chip.closest('.chip-group');
+      const chips = Array.from(group.querySelectorAll('.chip'));
+      const idx = chips.indexOf(chip);
+      const dir = (e.key==='ArrowRight'||e.key==='ArrowDown') ? 1 : -1;
+      const nextChip = chips[(idx+dir+chips.length)%chips.length];
+      handleChipSelect(nextChip, true);
+    }
+  });
+
+  appEl.addEventListener('input', (e)=>{
+    if(e.target.id==='inputNombre'){
+      state.ficha.nombre = e.target.value;
+      if(state.ui.fichaError && fichaValid()){
+        state.ui.fichaError=null;
+        const el=document.querySelector('.form-error');
+        if(el) el.remove();
+      }
+      renderHeader();
+      return;
+    }
+    if(e.target.id==='inputEquipo'){ state.ficha.equipo = e.target.value; return; }
+  });
+
+  appEl.addEventListener('change', (e)=>{
+    if(e.target.matches && e.target.matches('select[data-group]')){ handleFichaSelect(e.target.dataset.group, e.target.value); return; }
+    if(e.target.id==='fileImport'){ handleImportFile(e.target.files[0]); e.target.value=''; }
+  });
+}
+
+/* ============ REPORT ============ */
+const REPORT_LOGO = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2576 469" role="img" aria-label="Circularia">'+document.getElementById('lk').innerHTML+'</svg>';
+
+function buildReportHTML(radarImg, barImgs){
+  const f = state.ficha;
+  const fecha = new Date().toLocaleDateString('es-CL', { year:'numeric', month:'long', day:'numeric' });
+  const values = computeAxisValues(state);
+  const dimDelta = computeDimensionDelta(values);
+  const critical = computeCriticalPoints();
+  const categoriaLabel = (group,id)=>{
+    const opt = CATEGORY_OPTIONS[group].find(o=>o.id===id);
+    return opt ? opt.label : '—';
+  };
+  const stageRows = STAGES.map(stage=>{
+    const rows = stage.decisions.map(d=>{
+      const optId = state.selections[d.id];
+      const opt = d.options.find(o=>o.id===optId);
+      const impactStr = opt ? (Object.entries(opt.impact||{}).map(([k,v])=>axisLabel(k)+' '+fmtDelta(v)).join(', ') || 'Sin variación') : '—';
+      return '<tr><td>'+escapeHtml(d.label)+'</td><td>'+(opt?escapeHtml(opt.label):'Sin responder')+'</td><td>'+impactStr+'</td></tr>';
+    }).join('');
+    return '<section class="report-section"><h3>'+escapeHtml(stage.label)+'</h3>'
+      + '<table><thead><tr><th>Decisión</th><th>Opción elegida</th><th>Impacto</th></tr></thead><tbody>'+rows+'</tbody></table></section>';
+  }).join('');
+  const barImgsHtml = barImgs.map(b=>'<figure><img src="'+b.src+'" alt="Barras de variación, '+escapeHtml(b.label)+'"><figcaption>'+escapeHtml(b.label)+'</figcaption></figure>').join('');
+  return '<!DOCTYPE html><html lang="es"><head><meta name="robots" content="noindex"><meta charset="UTF-8">'
+    + '<title>Reporte Circularia, '+escapeHtml(f.nombre||'Proyecto')+'</title>'
+    + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&family=STIX+Two+Text&display=swap">'
+    + '<style>'
+    + '*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font:14px/1.5 "Bai Jamjuree",Arial,sans-serif;color:#000;background:#fff;margin:0 auto;padding:32px;max-width:860px}'
+    + 'h1,h2,h3,p{margin:0}h1{font:400 44px/1.05 "STIX Two Text",Georgia,serif;letter-spacing:-.025em;margin:44px 0 10px}h2{font-weight:500;font-size:22px;letter-spacing:-.02em;margin-bottom:14px}h3{font-weight:500;font-size:17px;margin-bottom:8px}'
+    + '.report-header{border-bottom:1px solid #000;padding-bottom:20px;margin-bottom:32px}.report-header svg{height:26px;width:auto;display:block}'
+    + '.report-meta,.hashtags{color:#5C5C5C}.chip-list{display:flex;flex-wrap:wrap;gap:4px 20px;margin:14px 0 4px}.hashtags span{margin-right:10px}'
+    + '.report-section{margin-bottom:36px;break-inside:avoid}'
+    + 'table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border-top:1px solid #D9D9D9;padding:8px 12px 8px 0;text-align:left;vertical-align:top}th{font-weight:500;color:#5C5C5C}'
+    + 'figure{width:calc(50% - 12px);margin:0}figure img{width:100%}figcaption{font-weight:500;border-top:1px solid #D9D9D9;padding:8px 0}figure{display:flex;flex-direction:column-reverse}.charts-row{display:flex;flex-wrap:wrap;gap:20px 24px}'
+    + '.dim-summary{display:flex;gap:24px}.dim-summary div{flex:1;border-top:4px solid;padding-top:10px}.dim-summary b{display:block;font-weight:500;font-size:34px;line-height:1.15;letter-spacing:-.04em}'
+    + '.critical-list{padding-left:20px;margin:0}.critical-list li{padding:4px 0}'
+    + '@media print{@page{size:A4;margin:15mm}body{padding:0;max-width:none}}'
+    + '</style></head><body>'
+    + '<header class="report-header">'+REPORT_LOGO+'<h1>'+escapeHtml(f.nombre||'Proyecto sin nombre')+'</h1>'
+    + '<p class="report-meta">'+escapeHtml(f.equipo?f.equipo+'. ':'')+'Reporte generado el '+fecha+'</p>'
+    + '<div class="chip-list"><span>'+escapeHtml(categoriaLabel('tipoProducto', f.categorias.tipoProducto))+'</span>'
+    + '<span>'+escapeHtml(categoriaLabel('escala', f.categorias.escala))+'</span>'
+    + '<span>'+escapeHtml(categoriaLabel('mercado', f.categorias.mercado))+'</span></div>'
+    + '<div class="hashtags">'+f.hashtags.map(t=>'<span>#'+escapeHtml(t)+'</span>').join('')+'</div></header>'
+    + '<section class="report-section"><h2>Araña global</h2><img src="'+radarImg+'" alt="Gráfico de araña global" style="max-width:420px;display:block;"></section>'
+    + '<section class="report-section"><h2>Variación por etapa</h2><div class="charts-row">'+barImgsHtml+'</div></section>'
+    + '<section class="report-section"><h2>Resumen por dimensión</h2><div class="dim-summary">'
+    + '<div style="border-color:#0089A6">Ambiental<b>'+fmtDelta(dimDelta.env)+'</b></div>'
+    + '<div style="border-color:#A67F00">Económica<b>'+fmtDelta(dimDelta.eco)+'</b></div>'
+    + '<div style="border-color:#7A52E0">Social<b>'+fmtDelta(dimDelta.soc)+'</b></div>'
+    + '</div></section>'
+    + '<section class="report-section"><h2>Puntos críticos</h2>'
+    + (critical.length ? '<ol class="critical-list">'+critical.map(c=>'<li>'+escapeHtml(c.stageLabel)+'. '+escapeHtml(c.decisionLabel)+': '+escapeHtml(c.optionLabel)+' ('+fmtDelta(c.score)+')</li>').join('')+'</ol>' : '<p>No hay decisiones que expandan el polígono.</p>')
+    + '</section>'
+    + stageRows
+    + '<script>addEventListener("load",function(){(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){window.print();});});<\/script>'
+    + '<\/body><\/html>';
+}
+
+function handleGenerateReport(){
+  if(!charts.resultRadar) return;
+  const radarImg = radarImageForReport();
+  const barImgs = STAGES.map(st=>({ label: st.label, src: barImageForReport(st.id) }));
+  const html = buildReportHTML(radarImg, barImgs);
+  const win = window.open('', '_blank');
+  if(!win) return;
+  win.document.open();
+  win.document.write(html);
+  win.document.close();
+}
+
+/* ============ INIT ============ */
+document.documentElement.setAttribute('data-theme', state.theme);
+bindEvents();
+render();
+</script>
+<script src="identidad/materia.js"></script>
+<script src="js/portada.js"></script>
+</body>
+</html>
