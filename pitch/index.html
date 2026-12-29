@@ -717,6 +717,158 @@ a{color:inherit}
  .refs li{grid-template-columns:1fr}
 }
 
+/* ================= diagramas (#3) ================= */
+.lbl,.zp .i,.zp dt,.rd-tabs button,.tagp dt,.tagp-h span,.cf-d .lbl,.ctl span,.cb .cl,.fb h3,.rd-v .k{font-family:var(--font-sans)!important;font-size:12.5px!important;font-weight:500!important;letter-spacing:.1em!important;text-transform:uppercase!important;line-height:1.3!important}
+/* 01 · Venn */
+.qe-g{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:40px;align-items:start;margin-top:44px}
+.qe-l{list-style:none;position:relative;z-index:1;align-self:end}
+.qe-l li{display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:baseline;padding:13px 0;border-top:1px solid rgba(255,255,255,.12);transition:opacity .25s}
+.qe-l .lbl{color:var(--lime)}
+.qe-l p{font-family:var(--font-serif);font-size:18px;line-height:1.4;color:#CFCFCF}
+.qe-g.hov .qe-l li{opacity:.3}.qe-g.hov .qe-l li.on{opacity:1}
+.venn5{position:relative;z-index:2;margin-top:-110px;pointer-events:none;display:flex;justify-content:center}
+.venn5 svg{width:100%;max-height:66vh;height:auto;display:block;overflow:visible}
+.venn5 .vc{pointer-events:all}
+.venn5 circle,.venn4 circle{fill:var(--c,#C8F400);fill-opacity:.035;stroke:var(--c,#C8F400);stroke-opacity:.6;stroke-width:1.4;transform-box:fill-box;transform-origin:center;transition:fill-opacity .25s,stroke-opacity .25s,transform 1s cubic-bezier(.2,.7,.2,1),opacity 1s}
+.venn5 text,.venn4 text{font:500 15px var(--font-sans);letter-spacing:.1em;paint-order:stroke;stroke:#000;stroke-width:6px;stroke-linejoin:round;transition:fill .25s,opacity .6s .7s}
+.venn5 text{fill:#C8F400}
+.venn5 .vc.on circle,.venn4 .vc.on circle{fill-opacity:.15;stroke-opacity:1}
+.venn5 .vc.on text{fill:#fff}
+.venn5 svg.pre-in circle,.venn4 svg.pre-in circle{transform:scale(.15);opacity:0}
+.venn5 svg.pre-in text,.venn4 svg.pre-in text{opacity:0}
+.venn5 .vc:nth-child(2) circle,.venn4 .vc:nth-child(2) circle{transition-delay:.1s}.venn5 .vc:nth-child(3) circle,.venn4 .vc:nth-child(3) circle{transition-delay:.2s}.venn5 .vc:nth-child(4) circle,.venn4 .vc:nth-child(4) circle{transition-delay:.3s}.venn5 .vc:nth-child(5) circle{transition-delay:.4s}
+/* 02 · tamaños */
+#problema .pre-s{font-size:clamp(19px,1.6vw,24px);color:#CFCFCF}
+#problema .lead-l{font-size:clamp(24px,2.3vw,36px);line-height:1.3;color:var(--white);max-width:1150px}
+/* 02 · caso */
+.caso{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:72px;align-items:end;margin-top:48px}
+.cb{display:grid;grid-template-columns:1fr auto;gap:8px 20px;align-items:end;margin-bottom:30px}
+.cb .cl{grid-column:1/-1;color:var(--mineral)}
+.cb .tr{height:14px;background:rgba(255,255,255,.06)}
+.cb .tr i{display:block;height:100%;width:var(--w);background:rgba(255,255,255,.55);transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.cb b{font:500 clamp(36px,3.4vw,56px)/1 var(--font-sans);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.cb.out .tr i{background:var(--lime)}.cb.out b,.cb.out .cl{color:var(--lime)}
+.cbar.pre-in .tr i{transform:scaleX(0)}
+.cb.out .tr i{transition-delay:.5s}
+.ctl{list-style:none;margin-top:32px}
+.ctl li{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
+.ctl span{color:var(--lime)}
+.ctl p{font-family:var(--font-serif);font-size:18px;line-height:1.42;color:#CFCFCF}
+/* 02 · mapa de transformación */
+.zm{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:12px}
+.zm-map svg{width:100%;height:auto;max-height:82vh;display:block;overflow:visible;margin:0 auto}
+.zm .zr{fill:none}
+.zm .zr.z1{stroke:rgba(255,255,255,.22);stroke-width:1}
+.zm .zr.z2{stroke:rgba(255,255,255,.4);stroke-width:1.1;stroke-dasharray:5 4}
+.zm .zr.z3{stroke:#C8F400;stroke-width:1.4;stroke-dasharray:7 4.5;stroke-opacity:.85}
+.zm .zr.z4{stroke:rgba(255,255,255,.08);stroke-width:.6}
+.zm .zs{stroke:rgba(255,255,255,.08)}
+.zm .zt{font-family:var(--font-sans);font-size:20px;transition:opacity .3s,fill .3s}
+.zm .zt.j0{fill:#A6A6A6}.zm .zt.j1{fill:#fff}.zm .zt.j2{fill:#C8F400}
+.zm .zl{font:500 12px var(--font-sans);letter-spacing:.24em}
+.zm .zc{font-family:var(--font-serif);font-style:italic;font-size:21px;fill:#fff}
+.zm .zh{fill:transparent;cursor:pointer}
+.zm.hov .zt{opacity:.22}.zm.hov .zt.on{opacity:1}
+.zm .zw{fill:#C8F400;fill-opacity:0;transition:fill-opacity .3s}.zm.hov .zw.on{fill-opacity:.05}
+.zm svg.pre-in .zt,.zm svg.pre-in .zl{opacity:0}
+.zm svg .zt,.zm svg .zl{transition:opacity .7s}
+.zm svg .j1,.zm svg .l1{transition-delay:.35s}.zm svg .j2,.zm svg .l2{transition-delay:.7s}
+.zm.hov svg .zt{transition-delay:0s}
+.zp{display:none}.zp.on{display:block}
+.zp .i{color:var(--lime)}
+.zp h3{font-size:30px;font-weight:500;letter-spacing:-.015em;margin:10px 0 18px}
+.zp dt{color:var(--mineral);padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}
+.zp dt.op{color:var(--lime);border-top-color:rgba(200,244,0,.5)}
+.zp dd{font-family:var(--font-serif);font-size:19px;line-height:1.45;color:#E6E6E6;margin:8px 0 16px}
+.zp dd span{color:var(--mineral)}
+/* 03 · fuerzas */
+.fz{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center;margin-top:28px}
+.venn4 svg{width:100%;max-height:64vh;height:auto;display:block;overflow:visible}
+.venn4 .vc{cursor:default}
+.venn4 .vm{font-family:var(--font-serif);font-style:italic;font-size:21px;letter-spacing:0;fill:#fff}
+.fz-l{display:grid;grid-template-columns:1fr 1fr;gap:36px 48px}
+.fb{border-top:2px solid var(--c);padding-top:14px;transition:opacity .25s}
+.now .fb h3{color:var(--c);margin-bottom:6px}
+.fb .rows{margin-top:6px}.now .fb .r{grid-template-columns:92px 1fr;gap:12px;padding:10px 0}.now .fb .r .v{font-size:30px}.now .fb .r .v small{font-size:15px}.now .fb .r .y{font:500 22px/1 var(--font-sans)}.fb:first-child .rows .r:first-child,.fb .rows .r:first-child{border-top:0}
+.fb .rows p{font-family:var(--font-serif);font-size:17px;line-height:1.4}
+.fb .rows p b{font-weight:400;color:var(--white)}
+.fz.hov .fb{opacity:.3}.fz.hov .fb.on{opacity:1}
+/* 05 · ciclo */
+.cf{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:48px;align-items:center;margin-top:36px}
+.tagp{position:relative;border:1px solid rgba(255,255,255,.28);border-radius:6px;padding:26px 24px 20px 24px;max-width:420px}
+.tagp::before{content:'';position:absolute;top:14px;right:16px;width:10px;height:10px;border-radius:50%;border:1px solid rgba(255,255,255,.4)}
+.tagp-h{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.tagp-h b{font-size:24px;font-weight:500;letter-spacing:-.01em}
+.tagp-h span{color:var(--mineral)}
+.tagp dl{display:grid;grid-template-columns:auto 1fr;gap:0 18px}
+.tagp dt,.tagp dd{padding:8px 0;border-top:1px solid rgba(255,255,255,.12)}
+.tagp dt{color:var(--mineral)}
+.tagp dd{font-size:16px;text-align:right;font-variant-numeric:tabular-nums}
+.tagp p{font-family:var(--font-serif);font-size:16px;line-height:1.4;color:var(--mineral);margin-top:12px}
+.cf-d{margin-top:30px;min-height:170px;max-width:440px}
+.cf-d .lbl{color:var(--lime)}
+.cf-d h3{font-size:22px;font-weight:500;margin:8px 0 10px;letter-spacing:-.01em}
+.cf-d p{font-family:var(--font-serif);font-size:18px;line-height:1.45;color:#CFCFCF}
+.cf-d p i{font-style:normal;color:var(--mineral);font-family:var(--font-sans);font-size:14px;display:block;margin-bottom:4px}
+.cf-loop svg{width:100%;height:auto;max-height:72vh;display:block;overflow:visible}
+.cf-loop .lp{fill:none;stroke:#fff;stroke-opacity:.7;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:.1 8}
+.cf-loop .lp.back{stroke:#C8F400;stroke-opacity:1}
+.cf-loop .lp.inner{stroke-opacity:.55}
+.cf-loop .nd{cursor:pointer;outline:none}
+.cf-loop .nd circle{fill:#000;stroke:rgba(255,255,255,.55);stroke-width:1.2;transition:fill .2s,stroke .2s}
+.cf-loop .nd path,.cf-loop .nd .ic{fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s}
+.cf-loop .nd text{font-family:var(--font-sans);font-size:19px;fill:#fff;stroke:none}
+.cf-loop .nd text tspan{fill:#C8F400}.cf-loop .nd text tspan.nm{fill:#fff}
+.cf-loop .nd.on circle,.cf-loop .nd:focus-visible circle{fill:#C8F400;stroke:#C8F400}
+.cf-loop .nd.on path,.cf-loop .nd.on .ic{stroke:#000}
+.cf-loop .bl{font-family:var(--font-sans);font-size:16px;fill:#CFCFCF}
+.cf-loop .bl.lime{fill:#C8F400}
+.cf-loop .cc{font-family:var(--font-serif);font-style:italic;font-size:19px;fill:#8C8C8C}
+.cf-loop svg.pre-in .nd,.cf-loop svg.pre-in .bl{opacity:0}
+.cf-loop .nd,.cf-loop .bl{transition:opacity .6s}
+#como-funciona .rel{margin-top:40px}
+/* 05 · radar */
+.rd{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:28px}
+.rd-tabs{display:flex;gap:28px;margin-bottom:8px}
+.rd-tabs button{background:none;border:0;border-bottom:1px solid transparent;color:var(--mineral);padding:6px 0;cursor:pointer}
+.rd-tabs button[aria-selected="true"]{color:var(--lime);border-bottom-color:var(--lime)}
+.rd-tabs button:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.rd-svg{position:relative}
+.rd-svg svg{width:100%;height:auto;max-height:66vh;display:block;overflow:visible;touch-action:none}
+.rd-svg .gr{fill:none;stroke:rgba(255,255,255,.12)}
+.rd-svg .gr.g2{stroke:rgba(255,255,255,.3);stroke-dasharray:3 4}
+.rd-svg .sp{stroke:rgba(255,255,255,.12)}
+.rd-svg .lv{font:400 12px var(--font-sans);fill:#8C8C8C}
+.rd-svg .al{font:400 19px var(--font-sans);fill:#fff}
+.rd-svg .al.cr{fill:#C8F400}
+.rd-svg .ar{fill:#C8F400;fill-opacity:.12;stroke:#C8F400;stroke-width:2;stroke-linejoin:round}
+.rd-svg .pt{cursor:grab;outline:none}.rd-svg .pt.drag{cursor:grabbing}
+.rd-svg .pt .hit{fill:transparent}
+.rd-svg .pt .dot{stroke:#000;stroke-width:2.5}
+.rd-svg .pt .ring{fill:none;stroke:#fff;stroke-width:1.4;stroke-dasharray:3 3;opacity:0}
+.rd-svg .pt.cr .ring{opacity:1}
+.rd-svg .pt:focus-visible .dot{stroke:#fff}
+.rd-lg[hidden]{display:none}.rd-lg{display:flex;gap:22px;margin-top:6px;font-size:14px;color:var(--mineral)}
+.rd-lg span::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:8px}
+.rd-crit{margin-top:22px;border-top:2px solid var(--lime);padding-top:12px}
+.rd-crit .lbl{color:var(--lime)}
+.rd-crit p{font-family:var(--font-serif);font-size:22px;color:#fff;margin-top:6px}
+.rd-v{list-style:none;margin:16px 0 18px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.rd-v li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid rgba(255,255,255,.1);font-size:15px;color:#CFCFCF}
+.rd-v li b{font-weight:500;font-variant-numeric:tabular-nums;color:#fff}
+.rd-v li.cr b,.rd-v li.cr{color:var(--lime)}
+@media (max-width:860px){
+ .qe-g,.zm,.fz,.cf,.rd,.caso{grid-template-columns:1fr;gap:32px}
+ .venn5{margin-top:0}
+ .zm-map{display:none}.zp{display:block;margin-bottom:26px}.zm-n{display:none}
+ .fz-l{grid-template-columns:1fr}
+ .venn4 svg{max-width:360px;margin:0 auto}
+ .rd-v{grid-template-columns:1fr}
+ .cf-loop .nd text{font-size:32px}.cf-loop .nd text .nm{display:none}.cf-loop .bl{font-size:24px}.cf-loop .bl .l2{display:none}.cf-loop .cc{display:none}
+ .rd-svg .al{font-size:25px}.rd-svg .lv{display:none}
+ .qe-l li{grid-template-columns:1fr;gap:4px}
+}
+
 @media print{
   .page{display:block}
   .toc,.topbar{display:none}
@@ -757,12 +909,15 @@ a{color:inherit}
   <div class="kick"><span><b>01</b>Circularia</span></div>
   <div class="over">
     <p class="big" style="margin:0">Circularia es una plataforma de inteligencia de producto. Cruza la información del ciclo de vida con un modelo multicriterio para que una empresa vea los impactos ambientales, sociales y económicos de un producto <span class="d">antes de fabricarlo.</span></p>
-    <div class="cols qe" style="--c:5;--g:32px;padding-top:40px">
-      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Para quién</span><br>Empresas productoras y marcas que deciden sobre el desarrollo de sus productos.</p>
-      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Dónde</span><br>Chile y Latinoamérica, partiendo por la moda y el sector textil.</p>
-      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Cuándo</span><br>Desde la conceptualización del producto y durante todo su ciclo de vida.</p>
-      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Cómo</span><br>Integrando información, evaluando variables relacionadas y visualizando impactos.</p>
-      <p class="small muted"><span class="mono" style="color:var(--synthetic-green)">Para qué</span><br>Optimizar recursos, anticipar riesgos y avanzar hacia modelos circulares rentables.</p>
+    <div class="qe-g">
+      <ul class="qe-l">
+        <li><span class="lbl">Para quién</span><p>Empresas productoras y marcas que deciden sobre el desarrollo de sus productos.</p></li>
+        <li><span class="lbl">Dónde</span><p>Chile y Latinoamérica, partiendo por la moda y el sector textil.</p></li>
+        <li><span class="lbl">Cuándo</span><p>Desde la conceptualización del producto y durante todo su ciclo de vida.</p></li>
+        <li><span class="lbl">Cómo</span><p>Integrando información, evaluando variables relacionadas y visualizando impactos.</p></li>
+        <li><span class="lbl">Para qué</span><p>Optimizar recursos, anticipar riesgos y avanzar hacia modelos circulares rentables.</p></li>
+      </ul>
+      <div class="venn5" id="venn5"><svg viewBox="120 85 520 510" role="img" aria-label="Cinco círculos superpuestos: para quién, dónde, cuándo, cómo y para qué. Circularia está donde los cinco se cruzan."></svg></div>
     </div>
   </div>
 </section>
@@ -771,15 +926,41 @@ a{color:inherit}
 <section class="s" id="problema" data-toc="Hasta el 80 % del impacto se define en el diseño" aria-label="El impacto se decide en el diseño">
   <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
-    <p class="pre">Esta historia no empieza en el vertedero <em>sino en la mesa de diseño.</em></p>
+    <p class="pre pre-s">Esta historia no empieza en el vertedero <em>sino en la mesa de diseño.</em></p>
     <div class="stat80">
       <div><span class="upto">Hasta el</span><div class="n" aria-label="Hasta el 80 %"><span id="n80" aria-hidden="true">80</span>%</div></div>
       <p>del impacto ambiental de un producto puede quedar determinado en la <em>etapa de diseño</em>.</p>
     </div>
     <div class="bar80" aria-hidden="true"><i id="f80"></i><b></b></div>
     <div class="bar80-l" aria-hidden="true"><span>Diseño</span><span>Producción, uso y fin de vida</span></div>
-    <p class="lead" style="margin-top:48px">Al elegir los materiales, definir los procesos y establecer los atributos del producto, también se condicionan sus impactos futuros.</p>
+    <p class="lead lead-l" style="margin-top:48px">Al elegir los materiales, definir los procesos y establecer los atributos del producto, también se condicionan sus impactos futuros.</p>
     <p class="src">Fuentes: <a href="https://build-up.ec.europa.eu/sites/default/files/content/Brochure-Ecodesign-Your-Future-15022012.pdf" target="_blank" rel="noopener">European Commission (2012), <i>Ecodesign your future</i></a> · <a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_2013/IP_22_2013_EN.pdf" target="_blank" rel="noopener">European Commission (2022)</a>.</p>
+  </div>
+</section>
+
+<!-- 3b · CASO CERCANO -->
+<section class="s" id="caso" data-toc="Un caso cercano: Alto Hospicio" aria-label="Caso: ropa botada en el desierto de Atacama">
+  <div class="kick"><span><b>02</b>Problema</span></div>
+  <div class="over">
+    <h2>Lo que no se resuelve al principio <em>termina en alguna parte</em></h2>
+    <div class="caso">
+      <div class="caso-fig">
+        <p class="pre" style="margin-bottom:28px">Alto Hospicio, <em>región de Tarapacá.</em></p>
+        <div class="cbar" id="cbar" role="img" aria-label="De unas 59.000 toneladas de ropa que entran al año por la Zona Franca de Iquique, al menos 39.000 terminan botadas en el desierto.">
+          <div class="cb"><span class="cl">Entran al año por la Zona Franca de Iquique</span><div class="tr"><i style="--w:100%"></i></div><b>59.000 t</b></div>
+          <div class="cb out"><span class="cl">Terminan botadas en el desierto</span><div class="tr"><i style="--w:66.1%"></i></div><b>39.000 t</b></div>
+        </div>
+      </div>
+      <div class="caso-t">
+        <p class="lead" style="margin-top:0">Es ropa usada y excedente que llega desde Estados Unidos, Europa y Asia. Parte aparece sin uso, con la etiqueta puesta: alguien la diseñó, la fabricó y la transportó, y nunca encontró quien la usara.</p>
+        <ol class="ctl">
+          <li><span>2021</span><p>AFP estima que al menos 39.000 toneladas al año terminan en el desierto.</p></li>
+          <li><span>2022</span><p>Se presenta una demanda por daño ambiental contra el Fisco y la Municipalidad de Alto Hospicio.</p></li>
+          <li><span>2025</span><p>El Primer Tribunal Ambiental condena al Estado y le da seis meses para presentar un plan de reparación.</p></li>
+        </ol>
+      </div>
+    </div>
+    <p class="src">Fuentes: <a href="https://www.t13.cl/noticia/nacional/el-desierto-atacama-cementerio-toxico-moda-desechable-08-11-2021" target="_blank" rel="noopener">AFP en T13 (8 de noviembre de 2021)</a> · <a href="https://www.biobiochile.cl/noticias/sociedad/debate/2022/01/23/hasta-con-etiqueta-periodista-muestra-las-montanas-de-ropa-botada-en-desierto-de-atacama.shtml" target="_blank" rel="noopener">BioBioChile (23 de enero de 2022)</a> · <a href="https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2022/04/01/vertederos-ilegales-ingresan-demanda-contra-fisco-y-municipio-de-alto-hospicio-por-dano-ambiental.shtml" target="_blank" rel="noopener">BioBioChile (1 de abril de 2022)</a> · <a href="https://www.emol.com/noticias/Nacional/2025/09/05/1177135/vertederos-irregulares-altohospicio-condena-estado.html" target="_blank" rel="noopener">Emol (5 de septiembre de 2025)</a>.</p>
   </div>
 </section>
 
@@ -788,12 +969,17 @@ a{color:inherit}
   <div class="kick"><span><b>02</b>Problema</span></div>
   <div class="over">
     <h2>Por qué hoy se decide <em>tarde</em></h2>
-    <div class="plist">
-      <div class="prob"><span class="i">01</span><h3>Información fragmentada</h3><p>Diseño, producción, compras, marketing y ventas trabajan con <b>información desconectada</b>.</p><p class="cons">Pérdida de trazabilidad y coordinación.</p></div>
-      <div class="prob"><span class="i">02</span><h3>Decisiones intuitivas</h3><p>Dependen de la <b>experiencia individual</b> y de información incompleta.</p><p class="cons">Más incertidumbre y riesgo de error.</p></div>
-      <div class="prob"><span class="i">03</span><h3>Intervención tardía</h3><p>Los impactos aparecen cuando <b>cambiar el producto ya es complejo</b>.</p><p class="cons">Sobrecostos y mejoras que se pierden.</p></div>
-      <div class="prob"><span class="i">04</span><h3>Falta de visión sistémica</h3><p>No se ven las consecuencias de una decisión <b>en otras etapas</b> del ciclo de vida.</p><p class="cons">Optimización parcial e impactos que se desplazan.</p></div>
-      <div class="prob"><span class="i">05</span><h3>Rentabilidad difícil de demostrar</h3><p>Los atributos sostenibles <b>no se vinculan con indicadores económicos</b>.</p><p class="cons">Menos argumentos para invertir en circularidad.</p></div>
+    <p class="lead">Del centro hacia afuera: cómo se decide hoy, qué cambia con Circularia y qué oportunidades aparecen que antes no se veían.</p>
+    <div class="zm" id="zm">
+      <div class="zm-map"><svg viewBox="-525 -495 1050 990" role="img" aria-label="Mapa de transformación en tres anillos. Al centro, la empresa productora. Primer anillo, cinco problemas de hoy; segundo, lo que cambia con Circularia; tercero, las oportunidades."></svg></div>
+      <div class="zm-p">
+        <article class="zp on" data-k="0"><span class="i">01</span><h3>Información fragmentada</h3><dl><dt>Hoy</dt><dd>Diseño, producción, compras, marketing y ventas trabajan con información desconectada. <span>Se pierde trazabilidad y coordinación.</span></dd><dt>Con Circularia</dt><dd>Un solo registro del producto, que todas las áreas leen con los mismos criterios.</dd><dt class="op">Oportunidad</dt><dd>Saber por qué se tomó cada decisión y qué efecto tuvo, colección tras colección.</dd></dl></article>
+        <article class="zp" data-k="1"><span class="i">02</span><h3>Decisiones intuitivas</h3><dl><dt>Hoy</dt><dd>Dependen de la experiencia individual y de información incompleta. <span>Aumentan la incertidumbre y el riesgo de error.</span></dd><dt>Con Circularia</dt><dd>Cada alternativa se compara con criterios ambientales, sociales y económicos explícitos.</dd><dt class="op">Oportunidad</dt><dd>El conocimiento deja de depender de una persona y queda disponible para todo el equipo.</dd></dl></article>
+        <article class="zp" data-k="2"><span class="i">03</span><h3>Intervención tardía</h3><dl><dt>Hoy</dt><dd>Los impactos aparecen cuando cambiar el producto ya es complejo. <span>Hay sobrecostos y mejoras que se pierden.</span></dd><dt>Con Circularia</dt><dd>Los impactos se revisan antes de fabricar, cuando cambiar todavía es barato.</dd><dt class="op">Oportunidad</dt><dd>Menos rediseños, reprocesos, mermas y stock que no se vende.</dd></dl></article>
+        <article class="zp" data-k="3"><span class="i">04</span><h3>Falta de visión sistémica</h3><dl><dt>Hoy</dt><dd>No se ven las consecuencias de una decisión en otras etapas del ciclo de vida. <span>Los impactos se desplazan en vez de reducirse.</span></dd><dt>Con Circularia</dt><dd>Relaciones anticipatorias y heredadas conectan cada decisión con sus efectos en las etapas que siguen.</dd><dt class="op">Oportunidad</dt><dd>Diseñar pensando en la reparación, la reutilización y el reciclaje, y llegar preparados a las metas de la Ley REP para textiles.</dd></dl></article>
+        <article class="zp" data-k="4"><span class="i">05</span><h3>Rentabilidad difícil de demostrar</h3><dl><dt>Hoy</dt><dd>Los atributos sostenibles no se vinculan con indicadores económicos. <span>Faltan argumentos para invertir en circularidad.</span></dd><dt>Con Circularia</dt><dd>Las tres dimensiones se leen juntas, en un mapa integrado de impactos.</dd><dt class="op">Oportunidad</dt><dd>Mostrar con datos cuándo una decisión sostenible también cuida el margen.</dd></dl></article>
+        <p class="rid-n zm-n">Pasa el cursor por cada problema del mapa.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -817,33 +1003,30 @@ a{color:inherit}
   <div class="kick"><span><b>03</b>Por qué ahora</span></div>
   <div class="over">
     <h2>Fuerzas que están transformando la <em>industria textil</em></h2>
-    <div class="cols" style="--c:3;--g:56px;margin-top:32px">
-      <div>
-        <h3>Presión ambiental</h3>
-        <div class="rows">
-          <div class="r"><span class="v">32<small> kg</small></span><p>de textiles consumidos por persona al año en Chile</p></div>
+    <div class="fz" id="fz">
+      <div class="venn4"><svg viewBox="50 50 500 500" role="img" aria-label="Cuatro círculos superpuestos: presión ambiental, regulatoria, económica y cultural. Se cruzan en las decisiones de producto."></svg></div>
+      <div class="fz-l">
+        <div class="fb" style="--c:var(--dim-ambiental)"><h3>Ambiental</h3><div class="rows">
           <div class="r"><span class="v">572<small> mil t</small></span><p>de residuos textiles al año en Chile (estimación 2018)</p></div>
-        </div>
-      </div>
-      <div>
-        <h3>Presión regulatoria</h3>
-        <div class="rows">
-          <div class="r"><span class="y">2016</span><p><b style="color:var(--white);font-weight:500">Ley 20.920 (REP).</b> Responsabilidad extendida del productor. Vigente.</p></div>
-          <div class="r"><span class="y">2025</span><p><b style="color:var(--white);font-weight:500">Res. Exenta 3914.</b> Declara a los textiles producto prioritario. Vigente.</p></div>
-          <div class="r"><span class="y">2026+</span><p><b style="color:var(--white);font-weight:500">Metas sectoriales.</b> Recolección, valorización y otras obligaciones, en proceso regulatorio.</p></div>
-        </div>
-      </div>
-      <div>
-        <h3>Presión económica</h3>
-        <div class="rows">
-          <div class="r"><span class="y">01</span><p><b style="color:var(--white);font-weight:500">Sobrecostos</b> por rediseños y reprocesos.</p></div>
-          <div class="r"><span class="y">02</span><p><b style="color:var(--white);font-weight:500">Desperdicio</b> de materiales, mermas y descartes.</p></div>
-          <div class="r"><span class="y">03</span><p><b style="color:var(--white);font-weight:500">Sobreproducción:</b> stock que no se vende.</p></div>
-          <div class="r"><span class="y">04</span><p><b style="color:var(--white);font-weight:500">Pérdidas de inventario</b> que golpean el margen.</p></div>
-        </div>
+          <div class="r"><span class="v">39<small> mil t</small></span><p>de ropa botada al año en el desierto de Alto Hospicio (AFP, 2021)</p></div>
+        </div></div>
+        <div class="fb" style="--c:var(--lime)"><h3>Regulatoria y gobernanza</h3><div class="rows">
+          <div class="r"><span class="y">2016</span><p><b>Ley 20.920 (REP).</b> Responsabilidad extendida del productor.</p></div>
+          <div class="r"><span class="y">2025</span><p><b>Res. Exenta 3914.</b> Los textiles pasan a ser producto prioritario.</p></div>
+          <div class="r"><span class="y">2026+</span><p><b>Metas sectoriales</b> de recolección y valorización, en proceso regulatorio.</p></div>
+        </div></div>
+        <div class="fb" style="--c:var(--dim-economico)"><h3>Económica</h3><div class="rows">
+          <div class="r"><span class="y">01</span><p><b>Sobrecostos</b> por rediseños y reprocesos.</p></div>
+          <div class="r"><span class="y">02</span><p><b>Mermas y descartes</b> de materiales.</p></div>
+          <div class="r"><span class="y">03</span><p><b>Sobreproducción:</b> stock que no se vende y golpea el margen.</p></div>
+        </div></div>
+        <div class="fb" style="--c:var(--dim-social)"><h3>Cultural</h3><div class="rows">
+          <div class="r"><span class="v">32<small> kg</small></span><p>de textiles consumidos por persona al año en Chile</p></div>
+          <div class="r"><span class="y">2026</span><p><b>Consumidor poco conocido.</b> En nuestras entrevistas, las diferencias territoriales y culturales condicionan las ventas.</p></div>
+        </div></div>
       </div>
     </div>
-    <p class="src">Fuentes: <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2025/10/REX6770_Estrategia-Textiles.pdf" target="_blank" rel="noopener">MMA, Estrategia de Economía Circular para Textiles al 2040</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1090894" target="_blank" rel="noopener">Ley 20.920</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214684" target="_blank" rel="noopener">Resolución Exenta 3914 (2025)</a>.</p>
+    <p class="src">Fuentes: <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2025/10/REX6770_Estrategia-Textiles.pdf" target="_blank" rel="noopener">MMA, Estrategia de Economía Circular para Textiles al 2040</a> · <a href="https://www.t13.cl/noticia/nacional/el-desierto-atacama-cementerio-toxico-moda-desechable-08-11-2021" target="_blank" rel="noopener">AFP en T13 (2021)</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1090894" target="_blank" rel="noopener">Ley 20.920</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214684" target="_blank" rel="noopener">Resolución Exenta 3914 (2025)</a> · Entrevistas de validación (2026).</p>
   </div>
 </section>
 
@@ -875,7 +1058,7 @@ a{color:inherit}
 </section>
 
 <!-- 7b · CÓMO FUNCIONA -->
-<section class="s" id="como-funciona" data-toc="Cómo funciona: la matriz multicriterio" aria-label="Cómo funciona">
+<section class="s" id="como-funciona" data-toc="Cómo funciona: el ciclo de un producto" aria-label="Cómo funciona">
   <div class="kick"><span><b>05</b>Cómo funciona</span></div>
   <div class="over">
     <h2>Lo que hay detrás de <em>la evaluación</em></h2>
@@ -886,37 +1069,22 @@ a{color:inherit}
       <div><b data-n="3">3</b><span>Dimensiones</span></div>
       <div><b data-n="4">4</b><span>Tipos de relación</span></div>
     </div>
-    <div class="arch">
-      <div><h3>Etapas del ciclo de vida</h3><ol class="stg">
-        <li><i>A</i><b>Diseño</b><span>Anticipar impactos y definir atributos del producto.</span></li>
-        <li><i>B</i><b>Producción</b><span>Materiales, transformación y procesos productivos.</span></li>
-        <li><i>C</i><b>Comercialización</b><span>Distribución, venta y decisiones de mercado.</span></li>
-        <li><i>D</i><b>Consumo</b><span>Uso, mantenimiento, accesibilidad y duración.</span></li>
-        <li><i>E</i><b>Posconsumo</b><span>Recuperación, reparación, reutilización y extensión de vida.</span></li>
-        <li><i>F</i><b>Fin de vida</b><span>Valorización, transformación y disposición final.</span></li>
-      </ol></div>
-      <div><h3>Familias de impacto</h3><ol class="fam">
-        <li><i>01</i>Diseño y circularidad</li><li><i>02</i>Materiales e insumos</li><li><i>03</i>Agua</li><li><i>04</i>Energía y clima</li>
-        <li><i>05</i>Químicos y toxicidad</li><li><i>06</i>Trabajo y derechos</li><li><i>07</i>Economía</li><li><i>08</i>Territorio y comunidad</li>
-      </ol><p class="small muted" style="margin-top:18px">Cada familia se relaciona de forma transversal con las dimensiones ambiental, social y económica.</p></div>
-    </div>
-    <p class="matu"><b>Arquitectura metodológica en desarrollo y validación.</b> 1.474 relaciones iniciales registradas, pendientes de validación por subetapa.</p>
-  </div>
-</section>
-
-<!-- 7c · UNA DECISIÓN -->
-<section class="s" id="una-decision" data-toc="Una decisión, muchas consecuencias" aria-label="Ejemplo: una polera de algodón y poliéster">
-  <div class="kick"><span><b>05</b>Cómo funciona</span></div>
-  <div class="over">
-    <h2>Ejemplo: una polera de <em>algodón y poliéster</em></h2>
-    <p class="lead">La mezcla se elige en diseño, pero sus efectos aparecen en cada etapa que sigue.</p>
-    <div class="chain" id="chain">
-      <div class="ch d0"><span class="i">A · Diseño</span><p>Composición, durabilidad prevista, reciclabilidad y costo objetivo.</p></div>
-      <div class="ch"><span class="i">B · Producción</span><p>Consumo de recursos, procesos de transformación y condiciones productivas.</p></div>
-      <div class="ch"><span class="i">C · Comercialización</span><p>Precio, posicionamiento y coherencia entre lo que se comunica y la evidencia.</p></div>
-      <div class="ch"><span class="i">D · Consumo</span><p>Frecuencia de lavado, mantenimiento, resistencia y posible liberación de microfibras.</p></div>
-      <div class="ch"><span class="i">E · Posconsumo</span><p>Reparabilidad, reutilización y posibilidades de recuperación.</p></div>
-      <div class="ch"><span class="i">F · Fin de vida</span><p>Compatibilidad con las tecnologías de separación y reciclaje disponibles.</p></div>
+    <div class="cf">
+      <div class="cf-a">
+        <div class="tagp" aria-label="Ficha ilustrativa de una polera">
+          <div class="tagp-h"><b>Polera básica</b><span>Ficha ilustrativa</span></div>
+          <dl>
+            <dt>Composición</dt><dd>60 % algodón · 40 % poliéster</dd>
+            <dt>Tejido</dt><dd>Jersey de punto, 160 g/m²</dd>
+            <dt>Cuidado</dt><dd>Lavar a 30 °C</dd>
+            <dt>Origen</dt><dd>Hilado importado, confección local</dd>
+            <dt>Precio objetivo</dt><dd>$12.990</dd>
+          </dl>
+          <p>Circularia lee cada atributo y sigue sus efectos en las 6 etapas del ciclo.</p>
+        </div>
+        <div class="cf-d" id="cfd" aria-live="polite"></div>
+      </div>
+      <div class="cf-loop" id="loop"><svg viewBox="-20 20 780 620" role="img" aria-label="Ciclo de vida de la polera en seis etapas, de diseño a fin de vida, con tres caminos de regreso: reparación y reutilización, reciclaje de fibras y vuelta al diseño."></svg><p class="rid-n">Pasa el cursor por cada etapa para ver qué se evalúa en la polera.</p></div>
     </div>
     <div class="rel">
       <div><b>PA</b><h3>Anticipatoria</h3><p>Anticipa consecuencias que aparecerán en etapas posteriores.</p></div>
@@ -924,19 +1092,26 @@ a{color:inherit}
       <div><b>S</b><h3>Secundaria</h3><p>Identifica consecuencias indirectas o complementarias.</p></div>
       <div><b>H</b><h3>Heredada</h3><p>Mantiene la trazabilidad de una decisión o atributo definido antes.</p></div>
     </div>
-    <p class="src">Ejemplo ilustrativo. Abajo, los cuatro tipos de relación con que la metodología une una decisión a sus efectos.</p>
+    <p class="matu"><b>Arquitectura metodológica en desarrollo y validación.</b> 1.474 relaciones iniciales registradas, pendientes de validación por subetapa.</p>
   </div>
 </section>
 
 <!-- 8 · PRODUCTO -->
-<section class="s" id="producto" data-toc="Producto: el prototipo" aria-label="Producto">
+<section class="s" id="producto" data-toc="Producto: ejes y puntos críticos" aria-label="Producto">
   <div class="kick"><span><b>05</b>Producto</span></div>
   <div class="over">
-    <div class="prod">
-      <div class="amap"><svg id="axes" viewBox="-150 20 900 560" role="img" aria-label="Mapa interactivo de los ejes de visualización del prototipo: nueve ejes agrupados en tres dimensiones, en seis etapas. Cada concepto se puede arrastrar."></svg><p class="rid-n">Ejes de visualización del prototipo. Arrastra cada concepto y pasa el cursor para ver qué mide.</p><div class="ltip" id="atip"></div></div>
+    <h2>Lo que muestra <em>la herramienta</em></h2>
+    <div class="rd">
+      <div class="rd-c">
+        <div class="rd-tabs" role="tablist" aria-label="Qué ejes mostrar"><button role="tab" aria-selected="true" data-m="f">8 familias de impacto</button><button role="tab" aria-selected="false" data-m="x">9 ejes del prototipo</button></div>
+        <div class="rd-svg" id="radar"><svg viewBox="-390 -292 780 584" role="img" aria-label="Gráfico de radar interactivo. Cada punto se arrastra para cambiar su puntaje de 0 a 5."></svg><div class="ltip" id="rtip"></div></div>
+        <div class="rd-lg" id="rlg" hidden><span style="--c:#0AA3C2">Ambiental</span><span style="--c:#B58E00">Económico</span><span style="--c:#8F6BF2">Social</span></div>
+      </div>
       <div class="prod-t">
-        <p>La herramienta en línea registra el proyecto, evalúa las decisiones en 6 etapas y las muestra en 9 ejes agrupados en 3 dimensiones, con puntos críticos, visualización dinámica y reporte PDF.</p>
-        <p class="small muted">Los 9 ejes son la capa de visualización del prototipo. La metodología trabaja con 6 etapas y 8 familias de impacto; la correspondencia entre ambos modelos está en desarrollo.</p>
+        <p style="margin-top:0">La herramienta en línea registra el proyecto, evalúa las decisiones en 6 etapas y las muestra en 9 ejes agrupados en 3 dimensiones, con puntos críticos, visualización dinámica y reporte PDF.</p>
+        <div class="rd-crit"><span class="lbl">Puntos críticos</span><p id="rcrit"></p></div>
+        <ol class="rd-v" id="rvals" aria-label="Puntaje de cada eje"></ol>
+        <p class="small muted">Puntajes ilustrativos de 0 a 5; bajo 2 el eje se marca como punto crítico. Arrastra los puntos o usa las flechas del teclado. Los 9 ejes son la capa de visualización del prototipo; la metodología trabaja con 8 familias de impacto y la correspondencia entre ambos está en desarrollo.</p>
       </div>
     </div>
   </div>
@@ -1334,6 +1509,10 @@ a{color:inherit}
       <li><span>32 kg · 572 mil t</span><div><a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2025/10/REX6770_Estrategia-Textiles.pdf" target="_blank" rel="noopener">Ministerio del Medio Ambiente (2025). Resolución que aprueba la Estrategia de Economía Circular para Textiles al 2040.</a> Los 572 mil t corresponden a una estimación para 2018.</div></li>
       <li><span>Ley REP</span><div><a href="https://www.bcn.cl/leychile/navegar?idNorma=1090894" target="_blank" rel="noopener">Ley 20.920 (2016). Marco para la gestión de residuos, la responsabilidad extendida del productor y el fomento al reciclaje.</a></div></li>
       <li><span>Res. Exenta 3914</span><div><a href="https://www.bcn.cl/leychile/navegar?idNorma=1214684" target="_blank" rel="noopener">Ministerio del Medio Ambiente (2025). Declara a los textiles producto prioritario. Diario Oficial, 4 de julio de 2025.</a></div></li>
+      <li><span>Alto Hospicio · 39 mil t</span><div><a href="https://www.t13.cl/noticia/nacional/el-desierto-atacama-cementerio-toxico-moda-desechable-08-11-2021" target="_blank" rel="noopener">AFP (2021). «El desierto de Atacama, el cementerio tóxico de la moda desechable». T13, 8 de noviembre de 2021.</a></div></li>
+      <li><span>Ropa con etiqueta</span><div><a href="https://www.biobiochile.cl/noticias/sociedad/debate/2022/01/23/hasta-con-etiqueta-periodista-muestra-las-montanas-de-ropa-botada-en-desierto-de-atacama.shtml" target="_blank" rel="noopener">BioBioChile (2022). «Hasta con etiqueta: periodista registra las montañas de ropa botada en Desierto de Atacama». 23 de enero de 2022.</a></div></li>
+      <li><span>Demanda 2022</span><div><a href="https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2022/04/01/vertederos-ilegales-ingresan-demanda-contra-fisco-y-municipio-de-alto-hospicio-por-dano-ambiental.shtml" target="_blank" rel="noopener">BioBioChile (2022). Ingresan demanda contra el Fisco y el municipio de Alto Hospicio por daño ambiental. 1 de abril de 2022.</a></div></li>
+      <li><span>Fallo 2025</span><div><a href="https://www.emol.com/noticias/Nacional/2025/09/05/1177135/vertederos-irregulares-altohospicio-condena-estado.html" target="_blank" rel="noopener">Emol (2025). «Tribunal Ambiental condena al Estado ante daño ambiental provocado por vertederos irregulares en Alto Hospicio». 5 de septiembre de 2025.</a></div></li>
       <li><span>TAM · SAM · SOM</span><div>Estimación propia, modelo bottom-up. Postulaciones a Semilla Inicia 2026 y Start-Up Chile. Latinoamérica: estimación preliminar, en revisión.</div></li>
       <li><span>Competencia</span><div>Análisis propio de 20 competidores y sustitutos.</div></li>
       <li><span>Metodología</span><div>Matriz de aplicación multicriterio con trazabilidad relacional, versión 0.1 (documento interno).</div></li>
@@ -1468,35 +1647,6 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
   const b=box.getBoundingClientRect();tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,e.clientX-b.left+14))+'px';tip.style.top=(e.clientY-b.top-90)+'px'});
  svg.querySelector('#ihit').addEventListener('pointerleave',()=>{[ia,ib,ix].forEach(n=>n.style.display='none');tip.style.display='none'});
 })();
-/* 05: mapa del producto; cada concepto se arrastra y al pasar el cursor muestra qué mide y con qué se conecta */
-(function(){const svg=document.getElementById('axes');if(!svg)return;const box=svg.parentNode,tip=document.getElementById('atip'),NS='http://www.w3.org/2000/svg';
- const CX=300,CY=300,COL={a:'#0AA3C2',e:'#B58E00',s:'#8F6BF2'};
- const D=[['a','Ambiental','Lo que el producto toma y devuelve al planeta'],['e','Económico','La viabilidad y el riesgo comercial de cada decisión'],['s','Social','Las personas y el territorio detrás de la cadena']];
- const AX=[['Materiales','a','Fibras, origen y composición'],['Energía','a','Tipo y cantidad de energía en cada proceso'],['Residuos','a','Mermas, descartes y fin de vida'],['Costo','e','Costo de materiales y procesos'],['Sobreproducción','e','Stock que no se vende'],['Vida útil','e','Durabilidad y vigencia comercial'],['Condiciones laborales','s','El trabajo detrás de la cadena'],['Cadena local','s','Proveedores y producción cercanos'],['Acceso y uso','s','Cómo se usa y quién accede']];
- const ST=['Diseño','Producción','Comercialización','Consumo','Posconsumo','Fin de vida'];
- const N=[{id:'c',x:CX,y:CY,t:'c'}];
- D.forEach(([k,n,d],i)=>{const a=-Math.PI/2+i*2*Math.PI/3;N.push({id:k,x:CX+Math.cos(a)*100,y:CY+Math.sin(a)*100,t:'d',n,d,c:COL[k]})});
- AX.forEach(([n,k,d],i)=>{const a=-Math.PI/2+(i-1)*2*Math.PI/9;N.push({id:'x'+i,p:k,x:CX+Math.cos(a)*238,y:CY+Math.sin(a)*238,t:'x',n,d,c:COL[k],a})});
- const LK=N.filter(n=>n.t!=='c').map(n=>({a:n,b:n.t==='d'?N[0]:N.find(m=>m.id===n.p)}));
- let h='';ST.forEach((s,k)=>{const r=62+k*34;h+=`<rect class="ring" x="${CX-r}" y="${CY-r}" width="${2*r}" height="${2*r}" rx="${(k/5)*r}" fill="none" stroke="rgba(255,255,255,.16)"/><text x="${CX}" y="${CY+r-9}" text-anchor="middle" font-family="Bai Jamjuree, sans-serif" font-size="13" letter-spacing="1" fill="rgba(255,255,255,.45)">${s.toUpperCase()}</text>`});
- svg.innerHTML=h;const el=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
- LK.forEach(l=>l.el=el('line',{class:'lk',stroke:l.a.c,'stroke-width':l.a.t==='d'?2:1.5,'stroke-opacity':.75}));
- N.forEach(n=>{const g=el('g',{class:'nd'});n.g=g;el('circle',{r:26,fill:'transparent'},g);
-  if(n.t==='c'){el('use',{href:'#m6',x:-24,y:-24,width:48,height:48,color:'#C8F400'},g)}
-  else if(n.t==='d'){el('circle',{r:11,fill:n.c},g);const t=el('text',{y:-18,'text-anchor':'middle','font-size':18,'letter-spacing':1.5,fill:'#FFFFFF'},g);t.textContent=n.n.toUpperCase()}
-  else{el('rect',{x:-8,y:-8,width:16,height:16,rx:4,fill:n.c},g);const c=Math.cos(n.a),t=el('text',{x:Math.abs(c)<.2?0:(c>0?16:-16),y:Math.abs(c)<.2?(Math.sin(n.a)>0?28:-16):6,'text-anchor':Math.abs(c)<.2?'middle':(c>0?'start':'end'),'font-size':25,fill:'#FFFFFF'},g);t.textContent=n.n}});
- const place=()=>{N.forEach(n=>n.g.setAttribute('transform',`translate(${n.x} ${n.y})`));LK.forEach(l=>{l.el.setAttribute('x1',l.a.x);l.el.setAttribute('y1',l.a.y);l.el.setAttribute('x2',l.b.x);l.el.setAttribute('y2',l.b.y)})};place();
- const rel=n=>{const s=new Set([n]);LK.forEach(l=>{if(l.a===n)s.add(l.b);if(l.b===n)s.add(l.a)});if(n.t==='d')N.filter(m=>m.p===n.id).forEach(m=>s.add(m));if(n.t==='c')N.forEach(m=>s.add(m));return s};
- const hi=n=>{const s=rel(n);box.classList.add('hov');N.forEach(m=>m.g.classList.toggle('on',s.has(m)));LK.forEach(l=>l.el.classList.toggle('on',s.has(l.a)&&s.has(l.b)))};
- const lo=()=>{box.classList.remove('hov');N.forEach(m=>m.g.classList.remove('on'));LK.forEach(l=>l.el.classList.remove('on'));tip.style.display='none'};
- const pos=e=>{const m=svg.getScreenCTM();return new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse())};
- let drag=null,off=null;
- N.forEach(n=>{n.g.addEventListener('pointerenter',e=>{if(drag)return;hi(n);if(n.d){tip.innerHTML=`<b>${n.n}</b><br>${n.d}`;tip.style.display='block';const b=box.getBoundingClientRect(),r=n.g.getBoundingClientRect();tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,r.left-b.left))+'px';tip.style.top=(r.bottom-b.top+8)+'px'}});
-  n.g.addEventListener('pointerleave',()=>{if(!drag)lo()});
-  n.g.addEventListener('pointerdown',e=>{drag=n;const q=pos(e);off=[n.x-q.x,n.y-q.y];n.g.setPointerCapture(e.pointerId);n.g.classList.add('drag');tip.style.display='none';e.preventDefault()});
-  n.g.addEventListener('pointermove',e=>{if(drag!==n)return;const q=pos(e);n.x=Math.max(-100,Math.min(700,q.x+off[0]));n.y=Math.max(0,Math.min(600,q.y+off[1]));place()});
-  n.g.addEventListener('pointerup',()=>{n.g.classList.remove('drag');drag=null;lo()})});
-})();
 /* 06: tiras de mercado; el largo de cada tira es su valor en escala logarítmica */
 (function(){const svg=document.getElementById('strips');if(!svg)return;
  const D=[['Chile · RM','#C8F400',[['TAM',90,'90 millones'],['SAM',62.5,'62,5 millones'],['SOM',6,'6 millones']]],['Latinoamérica','#FFFFFF',[['TAM',1369,'1.369 millones'],['SAM',773.5,'773,5 millones'],['SOM',15.65,'15,65 millones']]]];
@@ -1546,6 +1696,120 @@ const tween=(ms,f)=>{if(CALM){f(1);return}const t0=performance.now();const k=now
  const c=document.getElementById('chain');if(c&&!CALM){c.classList.add('pre-in');onSee(c,()=>{[...c.children].forEach((d,i)=>d.style.transitionDelay=(i*140)+'ms');c.classList.remove('pre-in');setTimeout(()=>[...c.children].forEach(d=>d.style.transitionDelay=''),1500)},.3)}
  const fu=document.getElementById('fun');if(fu&&!CALM){fu.classList.add('pre-in');onSee(fu,()=>fu.classList.remove('pre-in'),.3)}
  document.querySelectorAll('.nums').forEach(n=>{const bs=[...n.querySelectorAll('b[data-n]')];const fmt=v=>Math.round(v).toLocaleString('es-CL');onSee(n,()=>tween(1400,e=>bs.forEach(b=>b.textContent=fmt(+b.dataset.n*e))),.3)});
+})();
+
+/* 01 · Venn de cinco conjuntos: para quién, dónde, cuándo, cómo y para qué */
+(function(){const box=document.getElementById('venn5');if(!box)return;const svg=box.querySelector('svg'),g=box.parentNode,L=[...g.querySelectorAll('.qe-l li')];
+ const C=[380,350],R=150,D=100,NM=['Para quién','Dónde','Cuándo','Cómo','Para qué'];
+ let h='';NM.forEach((n,i)=>{const a=-Math.PI/2+i*2*Math.PI/5,x=C[0]+Math.cos(a)*D,y=C[1]+Math.sin(a)*D,lx=C[0]+Math.cos(a)*184,ly=C[1]+Math.sin(a)*184;
+  h+=`<g class="vc"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${R}"/><text x="${lx.toFixed(1)}" y="${(ly+5).toFixed(1)}" text-anchor="middle">${n.toUpperCase()}</text></g>`});
+ h+=`<use href="#m6" x="${C[0]-16}" y="${C[1]-16}" width="32" height="32" color="#C8F400"/>`;
+ svg.innerHTML=h;const G=[...svg.querySelectorAll('.vc')];
+ const on=k=>{g.classList.toggle('hov',k!=null);G.forEach((e,i)=>e.classList.toggle('on',i===k));L.forEach((e,i)=>e.classList.toggle('on',i===k))};
+ [G,L].forEach(arr=>arr.forEach((e,i)=>{e.addEventListener('pointerenter',()=>on(i));e.addEventListener('pointerleave',()=>on(null))}));
+ if(!CALM){svg.classList.add('pre-in');onSee(svg,()=>svg.classList.remove('pre-in'),.3)}
+})();
+/* 02 · caso: barras proporcionales */
+(function(){const b=document.getElementById('cbar');if(!b||CALM)return;b.classList.add('pre-in');onSee(b,()=>b.classList.remove('pre-in'),.4)})();
+/* 02 · mapa de transformación: hoy, con Circularia, oportunidad */
+(function(){const box=document.getElementById('zm');if(!box)return;const svg=box.querySelector('svg'),P=[...box.querySelectorAll('.zp')];
+ const T=[[['Información','fragmentada'],['Un registro común','del producto'],['Trazabilidad de','cada decisión']],
+  [['Decisiones','intuitivas'],['Criterios','explícitos'],['Aprendizaje','que se','acumula']],
+  [['Intervención','tardía'],['Evaluación','desde el diseño'],['Menos rediseños,','mermas y','sobreproducción']],
+  [['Falta de visión','sistémica'],['Relaciones entre','etapas del ciclo'],['Productos pensados','para su posconsumo']],
+  [['Rentabilidad','difícil de','demostrar'],['Tres','dimensiones','en un mapa'],['Datos para','invertir en','circularidad']]];
+ const TR=[142,272,402],RG=[78,205,337,467],NM=['HOY','CON CIRCULARIA','OPORTUNIDAD'],LC=['#A6A6A6','#FFFFFF','#C8F400'],LH=23,ang=k=>-Math.PI/2+k*2*Math.PI/5;
+ let h='<defs><radialGradient id="zg"><stop offset="0" stop-color="#1c1c1c"/><stop offset="1" stop-color="#050505"/></radialGradient></defs>';
+ h+='<circle class="zr z4" r="487"/><circle class="zr z3" r="467"/><circle class="zr z2" r="337"/><circle class="zr z1" r="205"/>';
+ const sector=(k,r0,r1)=>{const a0=ang(k)-Math.PI/5,a1=ang(k)+Math.PI/5,P=(r,a)=>`${(Math.cos(a)*r).toFixed(1)} ${(Math.sin(a)*r).toFixed(1)}`;return `M${P(r0,a0)}L${P(r1,a0)}A${r1} ${r1} 0 0 1 ${P(r1,a1)}L${P(r0,a1)}A${r0} ${r0} 0 0 0 ${P(r0,a0)}Z`};
+ T.forEach((_,k)=>{h+=`<path class="zw" data-k="${k}" d="${sector(k,78,467)}"/>`});
+ T.forEach((_,k)=>{const a=ang(k)+Math.PI/5;h+=`<line class="zs" x1="${(Math.cos(a)*78).toFixed(1)}" y1="${(Math.sin(a)*78).toFixed(1)}" x2="${(Math.cos(a)*467).toFixed(1)}" y2="${(Math.sin(a)*467).toFixed(1)}"/>`});
+ T.forEach((row,k)=>row.forEach((ln,j)=>{const x=Math.cos(ang(k))*TR[j],y=Math.sin(ang(k))*TR[j],y0=y-(ln.length-1)*LH/2+6;
+  h+=`<text class="zt j${j}" data-k="${k}" text-anchor="middle">`+ln.map((t,q)=>`<tspan x="${x.toFixed(1)}" y="${(y0+q*LH).toFixed(1)}">${t}</tspan>`).join('')+'</text>'}));
+ NM.forEach((n,j)=>h+=`<text class="zl l${j}" x="0" y="${RG[j+1]-16}" text-anchor="middle" fill="${LC[j]}">${n}</text>`);
+ h+='<circle r="78" fill="url(#zg)" stroke="rgba(255,255,255,.6)" stroke-width="1.3"/><text class="zc" text-anchor="middle"><tspan x="0" y="-3">Empresa</tspan><tspan x="0" y="22">productora</tspan></text>';
+ T.forEach((_,k)=>{h+=`<path class="zh" data-k="${k}" d="${sector(k,78,487)}"/>`});
+ svg.innerHTML=h;const TX=[...svg.querySelectorAll('.zt')],W=[...svg.querySelectorAll('.zw')];
+ const on=k=>{box.classList.add('hov');TX.forEach(t=>t.classList.toggle('on',+t.dataset.k===k));W.forEach(w=>w.classList.toggle('on',+w.dataset.k===k));P.forEach(p=>p.classList.toggle('on',+p.dataset.k===k))};
+ svg.querySelectorAll('.zh').forEach(z=>{const k=+z.dataset.k;z.addEventListener('pointerenter',()=>on(k));z.addEventListener('click',()=>on(k))});
+ svg.addEventListener('pointerleave',()=>box.classList.remove('hov'));
+ if(!CALM){svg.classList.add('pre-in');onSee(svg,()=>svg.classList.remove('pre-in'),.3)}
+})();
+/* 03 · Venn de cuatro fuerzas */
+(function(){const box=document.getElementById('fz');if(!box)return;const svg=box.querySelector('svg'),B=[...box.querySelectorAll('.fb')];
+ const C=300,D=85,R=150,F=[['AMBIENTAL','#0AA3C2',-1,-1],['REGULATORIA','#C8F400',1,-1],['ECONÓMICA','#B58E00',1,1],['CULTURAL','#8F6BF2',-1,1]];
+ let h='';F.forEach(([n,c,sx,sy])=>{h+=`<g class="vc" style="--c:${c}"><circle cx="${C+sx*D}" cy="${C+sy*D}" r="${R}"/><text x="${C+sx*128}" y="${C+sy*128+5}" text-anchor="middle" fill="${c}">${n}</text></g>`});
+ h+=`<text class="vm" x="${C}" y="${C-4}" text-anchor="middle">Decisiones</text><text class="vm" x="${C}" y="${C+21}" text-anchor="middle">de producto</text>`;
+ svg.innerHTML=h;const G=[...svg.querySelectorAll('.vc')];
+ const on=k=>{box.classList.toggle('hov',k!=null);G.forEach((e,i)=>e.classList.toggle('on',i===k));B.forEach((e,i)=>e.classList.toggle('on',i===k))};
+ [G,B].forEach(arr=>arr.forEach((e,i)=>{e.addEventListener('pointerenter',()=>on(i));e.addEventListener('pointerleave',()=>on(null))}));
+ if(!CALM){svg.classList.add('pre-in');onSee(svg,()=>svg.classList.remove('pre-in'),.3)}
+})();
+/* 05 · ciclo de vida de la polera, con caminos de regreso */
+(function(){const box=document.getElementById('loop');if(!box)return;const svg=box.querySelector('svg'),det=document.getElementById('cfd');
+ const S=[['A','Diseño','Anticipar impactos y definir atributos del producto.','Composición, durabilidad prevista, reciclabilidad y costo objetivo.'],
+  ['B','Producción','Materiales, transformación y procesos productivos.','Consumo de recursos, procesos de transformación y condiciones productivas.'],
+  ['C','Comercialización','Distribución, venta y decisiones de mercado.','Precio, posicionamiento y coherencia entre lo que se comunica y la evidencia.'],
+  ['D','Consumo','Uso, mantenimiento, accesibilidad y duración.','Frecuencia de lavado, mantenimiento, resistencia y posible liberación de microfibras.'],
+  ['E','Posconsumo','Recuperación, reparación, reutilización y extensión de vida.','Reparabilidad, reutilización y posibilidades de recuperación.'],
+  ['F','Fin de vida','Valorización, transformación y disposición final.','Compatibilidad con las tecnologías de separación y reciclaje disponibles.']];
+ const IC=['<path d="M5 19l1-4L16 5l3 3L9 18z"/><path d="M14 7l3 3"/>','<path d="M4 20V11l5 3v-3l5 3V6h4l1 14z"/>','<path d="M4 12V4h8l8 8-8 8z"/><circle class="ic" cx="8.5" cy="8.5" r="1.4"/>',
+  '<path d="M8 4L3 7l2 4 3-1v10h8V10l3 1 2-4-5-3c-.8 1.6-2.2 2.4-4 2.4S8.8 5.6 8 4z"/>','<path d="M19 12a7 7 0 1 1-2.1-5"/><path d="M17 3v4h-4"/>','<path d="M4 7h16"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/>'];
+ const CX=440,CY=330,R=230,AN=[250,217,184,151,118,85],rad=d=>d*Math.PI/180,P=(d,r)=>[CX+Math.cos(rad(d))*r,CY+Math.sin(rad(d))*r];
+ const arc=(d0,d1,r0,r1)=>{let s='';for(let j=0;j<=90;j++){const t=j/90,e=t*t*(3-2*t),[x,y]=P(d0+(d1-d0)*t,r0+(r1-r0)*e);s+=(j?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}return s};
+ let h='<defs><marker id="ahw" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L9 5L0 9z" fill="#fff"/></marker><marker id="ahl" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L9 5L0 9z" fill="#C8F400"/></marker></defs>';
+ h+=`<path class="lp" d="${arc(250,85,R,R)}"/>`;
+ h+=`<path class="lp back" d="${arc(85,-103,R,R)}" marker-end="url(#ahl)"/>`;
+ h+=`<path class="lp inner" d="${arc(85,-58,R,R-58)}" marker-end="url(#ahw)"/>`;
+ h+=`<path class="lp inner" d="${arc(85,-12,R,R-116)}" marker-end="url(#ahw)"/>`;
+ const e2=P(-58,R-58),e3=P(-12,R-116),eL=P(-78,R+22);
+ h+=`<text class="bl" x="${(e2[0]-14).toFixed(1)}" y="${(e2[1]+5).toFixed(1)}" text-anchor="end">Reciclaje de fibras</text>`;
+ h+=`<text class="bl" x="${(e3[0]-14).toFixed(1)}" y="${(e3[1]+5).toFixed(1)}" text-anchor="end">Reparación y reutilización</text>`;
+ h+=`<text class="bl lime" x="${eL[0].toFixed(1)}" y="${(eL[1]-8).toFixed(1)}"><tspan>Vuelta al diseño</tspan><tspan class="l2" x="${eL[0].toFixed(1)}" dy="20">con datos para la próxima decisión</tspan></text>`;
+ h+=`<text class="cc" x="${CX+10}" y="${CY+70}" text-anchor="middle">El ciclo de una polera</text>`;
+ S.forEach(([l,n],i)=>{const [x,y]=P(AN[i],R),c=Math.cos(rad(AN[i])),[lx,ly]=P(AN[i],R+34),anc=Math.abs(c)<.2?'middle':c<0?'end':'start',dy=Math.abs(c)<.2?(Math.sin(rad(AN[i]))>0?22:-12):6;
+  h+=`<g class="nd${i?'':' on'}" tabindex="0" role="button" aria-label="${l}, ${n}" data-i="${i}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="20"/><g transform="translate(${(x-12).toFixed(1)} ${(y-12).toFixed(1)})">${IC[i]}</g><text x="${lx.toFixed(1)}" y="${(ly+dy).toFixed(1)}" text-anchor="${anc}"><tspan>${l}</tspan><tspan class="nm"> · ${n}</tspan></text></g>`});
+ svg.innerHTML=h;const N=[...svg.querySelectorAll('.nd')];
+ const show=i=>{N.forEach((n,j)=>n.classList.toggle('on',j===i));const [l,n,d,ex]=S[i];det.innerHTML=`<span class="lbl">${l} · ${n}</span><h3>${d}</h3><p><i>En la polera</i>${ex}</p>`};
+ N.forEach((n,i)=>{n.addEventListener('pointerenter',()=>show(i));n.addEventListener('focus',()=>show(i));n.addEventListener('click',()=>show(i))});
+ show(0);
+ if(!CALM){svg.classList.add('pre-in');onSee(svg,()=>{N.forEach((n,i)=>n.style.transitionDelay=(i*110)+'ms');svg.classList.remove('pre-in')},.3)}
+})();
+/* 05 · radar arrastrable: familias de impacto o ejes del prototipo */
+(function(){const box=document.getElementById('radar');if(!box)return;const svg=box.querySelector('svg'),tip=document.getElementById('rtip'),lg=document.getElementById('rlg'),crit=document.getElementById('rcrit'),list=document.getElementById('rvals');
+ const M={f:[['Diseño y circularidad',3],['Materiales e insumos',2.5],['Agua',1.5],['Energía y clima',3],['Químicos y toxicidad',2],['Trabajo y derechos',3.5],['Economía',4],['Territorio y comunidad',3]],
+  x:[['Materiales',3.5,'a'],['Energía',2.5,'a'],['Residuos',2,'a'],['Costo',4,'e'],['Sobreproducción',2.5,'e'],['Vida útil',3.5,'e'],['Condiciones laborales',3,'s'],['Cadena local',4,'s'],['Acceso y uso',3.5,'s']]};
+ const COL={a:'#0AA3C2',e:'#B58E00',s:'#8F6BF2'},RM=210,MX=5,CR=2,fm=v=>v.toLocaleString('es-CL',{minimumFractionDigits:1,maximumFractionDigits:1});
+ let mode='f',drag=null;
+ const A=()=>M[mode],ang=i=>-Math.PI/2+i*2*Math.PI/A().length,pt=(i,v)=>[Math.cos(ang(i))*RM*v/MX,Math.sin(ang(i))*RM*v/MX];
+ const wrap=(t,x,up)=>{const w=t.split(' ');if(t.length<13||w.length<2)return t;let best=1,bd=1e9;for(let j=1;j<w.length;j++){const d=Math.abs(w.slice(0,j).join(' ').length-w.slice(j).join(' ').length);if(d<bd){bd=d;best=j}}return `<tspan x="${x.toFixed(1)}" dy="${up?-22:-9}">${w.slice(0,best).join(' ')}</tspan><tspan x="${x.toFixed(1)}" dy="22">${w.slice(best).join(' ')}</tspan>`};
+ function draw(){const ax=A();let h='';
+  for(let l=1;l<=5;l++)h+=`<polygon class="gr${l===CR?' g2':''}" points="${ax.map((_,i)=>pt(i,l).map(n=>n.toFixed(1)).join(',')).join(' ')}"/>`;
+  ax.forEach((a,i)=>{const [x,y]=pt(i,5),[lx,ly]=pt(i,5.6),c=Math.cos(ang(i)),sn=Math.sin(ang(i));
+   h+=`<line class="sp" x1="0" y1="0" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/><text class="al" data-i="${i}" x="${lx.toFixed(1)}" y="${(ly+(Math.abs(c)<.25?(sn>0?18:-4):6)).toFixed(1)}" text-anchor="${Math.abs(c)<.25?'middle':c>0?'start':'end'}">${wrap(a[0],lx,Math.abs(c)<.25&&sn<0)}</text>`});
+  for(let l=1;l<=5;l++){const [x,y]=pt(0,l);h+=`<text class="lv" x="${x+7}" y="${y+4}">${l}</text>`}
+  h+='<polygon class="ar"/>';
+  ax.forEach((a,i)=>h+=`<g class="pt" tabindex="0" role="slider" aria-label="${a[0]}" aria-valuemin="0" aria-valuemax="5" data-i="${i}"><circle class="hit" r="22"/><circle class="ring" r="15"/><circle class="dot" r="8" fill="${a[2]?COL[a[2]]:'#C8F400'}"/></g>`);
+  svg.innerHTML=h;lg.hidden=mode!=='x';
+  svg.querySelectorAll('.pt').forEach(g=>{const i=+g.dataset.i;
+   g.addEventListener('pointerdown',e=>{drag=i;g.setPointerCapture(e.pointerId);g.classList.add('drag');e.preventDefault()});
+   g.addEventListener('pointermove',e=>{if(drag!==i){tipAt(i,g);return}const m=svg.getScreenCTM();if(!m)return;const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());
+    const v=(q.x*Math.cos(ang(i))+q.y*Math.sin(ang(i)))/RM*MX;set(i,v);tipAt(i,g)});
+   g.addEventListener('pointerup',()=>{drag=null;g.classList.remove('drag')});
+   g.addEventListener('pointerleave',()=>{if(drag===null)tip.style.display='none'});
+   g.addEventListener('keydown',e=>{const d={ArrowUp:.5,ArrowRight:.5,ArrowDown:-.5,ArrowLeft:-.5}[e.key];if(d){set(i,A()[i][1]+d);e.preventDefault()}});
+   g.addEventListener('focus',()=>tipAt(i,g));g.addEventListener('blur',()=>tip.style.display='none')});
+  upd()}
+ function set(i,v){A()[i][1]=Math.max(0,Math.min(MX,Math.round(v*2)/2));upd()}
+ function upd(){const ax=A();svg.querySelector('.ar').setAttribute('points',ax.map((a,i)=>pt(i,a[1]).map(n=>n.toFixed(1)).join(',')).join(' '));
+  svg.querySelectorAll('.pt').forEach(g=>{const i=+g.dataset.i,[x,y]=pt(i,ax[i][1]);g.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);g.classList.toggle('cr',ax[i][1]<=CR);g.setAttribute('aria-valuenow',ax[i][1])});
+  svg.querySelectorAll('.al').forEach(t=>t.classList.toggle('cr',ax[+t.dataset.i][1]<=CR));
+  const c=ax.filter(a=>a[1]<=CR).map(a=>a[0]);crit.textContent=c.length?c.join(', '):'Ninguno';
+  list.innerHTML=ax.map(a=>`<li class="${a[1]<=CR?'cr':''}"><span>${a[0]}</span><b>${fm(a[1])}</b></li>`).join('')}
+ function tipAt(i,g){const a=A()[i],b=box.getBoundingClientRect(),r=g.getBoundingClientRect();tip.innerHTML=`<b>${a[0]}</b><br>${fm(a[1])} de 5${a[1]<=CR?' · punto crítico':''}`;tip.style.display='block';
+  tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,r.left-b.left+r.width/2-tip.offsetWidth/2))+'px';tip.style.top=(r.top-b.top-tip.offsetHeight-10)+'px'}
+ document.querySelectorAll('.rd-tabs button').forEach(bt=>bt.addEventListener('click',()=>{mode=bt.dataset.m;document.querySelectorAll('.rd-tabs button').forEach(o=>o.setAttribute('aria-selected',o===bt));draw()}));
+ draw();
 })();
 </script>
 </body>
